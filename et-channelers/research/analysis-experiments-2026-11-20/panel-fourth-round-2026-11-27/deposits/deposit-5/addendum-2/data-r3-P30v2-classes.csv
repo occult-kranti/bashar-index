@@ -1,0 +1,26 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Fourth-round panel, deposit 5, addendum: r3-P30 version 2, the calibration battery for interval methods (f4-Q09 (ii)), run to its public card (r3-P30-v2-card.md, SHA-256 dcf3e7cf...ce4b).
+# Label-free analogues of the seen creators: recognizer output (counts per sentence unit, CAL's seen-only cache) and, for the slope class, the stored upload days of seen recordings; recognizer output and listing metadata are not checked by a person; no label is read. Each simulated data set draws creators (channels for the slope class) with replacement from a pool of seen creators, and the pool is the population; coverage is read at the pool's truth.
+# creators_simulated is a design constant, not a count of any group. An exact count on the grid reads its own row; an exact count off the grid reads the row of the largest grid count at or below it; a printed band reads the band table (interval-choice-v2-bands.csv); below 5: not computed.
+# Data sets per point: 20,000 at the used counts and 2,000 elsewhere (count 8; P_paired_persistence and I_icc at every count). Monte Carlo SE of a coverage near 0.90: about 0.0021 at 20,000 and 0.0067 at 2,000. Resamples: 999 per bootstrap interval of r3-P30's methods, boot_pct_refit and wcb_webb; 2,000 for kb_pct, kb_basic, kb_bca and kb_t. Base seed 2026112771, one stream per cell and count.
+# Pools print only as bands: r3-P30's nine as r3-P30 printed them; the new pools as 'between L and 71' (fixed before any output of the full run was read). sd_in_margins: as r3-P30 printed it (r3-P30's nine; C_standardised's for the cross-fitted class); not printed for the other new classes. No pool truth, regime share, slope, span, spread, upload day or pool kappa is printed.
+choice_cell,what_it_is,margin,pool,sd_in_margins,default_method,data_sets_at_used_counts,data_sets_elsewhere
+A_log_ratio,log ratio of a rate between two parts of a recording; creator means of recordings (r3-P30's class),0.223,between 60 and 71 of the 71 seen creators,0.459,t_cm,20000,2000
+B_share_difference,difference in shares between two parts of a recording; creator means (r3-P30's class),0.05,between 60 and 71 of the 71 seen creators,0.977,t_cm,20000,2000
+B1_share_one_recording,difference in shares; one recording per creator (r3-P30's class),0.05,between 60 and 71 of the 71 seen creators,0.977,t_cm,20000,2000
+C_standardised,standardised difference; creator means of recordings (r3-P30's class),0.20 SD,between 60 and 71 of the 71 seen creators,2.038,t_cm,20000,2000
+D_superiority,probability of superiority within a recording; creator means (r3-P30's class),0.10 from 0.50,between 60 and 71 of the 71 seen creators,0.603,t_cm,20000,2000
+E_rank_correlation,within-creator rank correlation; one value per creator (r3-P30's class),0.10,between 60 and 71 of the 71 seen creators,1.301,t_cm,20000,2000
+F_slope,within-creator slopes with own variance (TL-7.1's design class; r3-P30's class),0.20 between-creator SD of slopes (flagged),between 60 and 71 of the 71 seen creators,5.0,t_cm,20000,2000
+G_few_recordings,per-creator difference of 2 to 5 recordings per class (r3-P30's class),0.223,between 60 and 71 of the 71 seen creators,1.471,t_cm,20000,2000
+H_rare_counts,log rate ratio of rare counts (r3-P30's class),0.223,between 60 and 71 of the 71 seen creators,3.72,t_cm,20000,2000
+F_slope_pw_s30,"precision-weighted slope class: channel slopes on real upload-day designs, residual SD 30 days",1 regime unit,between 50 and 71 of the 71 seen channels,not printed,t_cm,20000,2000
+F_slope_pw_s365,"precision-weighted slope class: channel slopes on real upload-day designs, residual SD 365 days",1 regime unit,between 50 and 71 of the 71 seen channels,not printed,t_cm,20000,2000
+F_slope_pw_s3650,"precision-weighted slope class: channel slopes on real upload-day designs, residual SD 3,650 days",1 regime unit,between 50 and 71 of the 71 seen channels,not printed,t_cm,20000,2000
+K_kappa_diff,"difference of two word-weighted kappas against one reference, pooled over units (f4-Q09's primary analogue)",0.10,between 60 and 71 of the 71 seen creators,not printed,kb_pct,20000,2000
+K_kappa_single,"one word-weighted kappa, pooled over units (single agreement coefficients)",0.10,between 60 and 71 of the 71 seen creators,not printed,kb_pct,20000,2000
+C_standardised_xfit,standardised difference with the standardiser cross-fitted across two folds of creators,0.20 SD,between 60 and 71 of the 71 seen creators,2.038 (C_standardised's),t_cm,20000,2000
+P_paired_persistence,paired persistence: mean of 3 recordings drawn as new minus the creator's others,0.223,between 60 and 71 of the 71 seen creators,not printed,t_cm,2000,no used count
+I_icc_cons,"two-way single-measure ICC, consistency, new set against the others",0.10,between 60 and 71 of the 71 seen creators,not printed,kb_pct,2000,no used count
+I_icc_abs,"two-way single-measure ICC, absolute agreement, new set against the others",0.10,between 60 and 71 of the 71 seen creators,not printed,kb_pct,2000,no used count

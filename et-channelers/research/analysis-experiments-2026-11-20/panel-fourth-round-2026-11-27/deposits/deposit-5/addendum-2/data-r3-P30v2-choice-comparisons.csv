@@ -1,0 +1,460 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Fourth-round panel, deposit 5, addendum: r3-P30 version 2, the calibration battery for interval methods (f4-Q09 (ii)), run to its public card (r3-P30-v2-card.md, SHA-256 dcf3e7cf...ce4b).
+# Label-free analogues of the seen creators: recognizer output (counts per sentence unit, CAL's seen-only cache) and, for the slope class, the stored upload days of seen recordings; recognizer output and listing metadata are not checked by a person; no label is read. Each simulated data set draws creators (channels for the slope class) with replacement from a pool of seen creators, and the pool is the population; coverage is read at the pool's truth.
+# creators_simulated is a design constant, not a count of any group. An exact count on the grid reads its own row; an exact count off the grid reads the row of the largest grid count at or below it; a printed band reads the band table (interval-choice-v2-bands.csv); below 5: not computed.
+# Data sets per point: 20,000 at the used counts and 2,000 elsewhere (count 8; P_paired_persistence and I_icc at every count). Monte Carlo SE of a coverage near 0.90: about 0.0021 at 20,000 and 0.0067 at 2,000. Resamples: 999 per bootstrap interval of r3-P30's methods, boot_pct_refit and wcb_webb; 2,000 for kb_pct, kb_basic, kb_bca and kb_t. Base seed 2026112771, one stream per cell and count.
+# Holds (smoothed, binding): the Monte Carlo 95% interval (Wilson) of the coverage overlaps 0.88 to 0.92 and the lower end of each one-sided miss's Monte Carlo 95% interval is 0.07 or less. r3-P30's deposited rule (coverage within 0.02 of 0.90, each one-sided miss 0.07 or less) prints beside, never binding.
+# Card 7.6's comparisons, added after the run (2026-12-02): whether version 2's choice equals r3-P30's printed choice at the r3-P30 row the count reads, the deposited rule's choice on version 2's data sets, and the choice at the next grid count. Every value is the hashed runner's (private aggregate). note: decision 145.3 (the registered reading rules of deposits 5 and 5a stand unchanged).
+# Written by code/write_after_run_v2.py, hashed after the run; the hashed writers are unchanged.
+choice_cell,creators_simulated,used_count,chosen_method,holds_smoothed,r3_P30_row_read,r3_P30_printed_choice,same_as_r3_P30,deposited_rule_choice,same_as_deposited_rule,next_grid_count,next_grid_count_choice,same_as_next_grid_count,note
+A_log_ratio,5,yes,re_hksj_floor,yes,5,re_hksj_floor,yes,t_cm,no,8,re_hksj_floor,yes,
+A_log_ratio,8,no,re_hksj_floor,yes,8,re_hksj_floor,yes,re_hksj_floor,yes,9,re_hksj,no,
+A_log_ratio,9,yes,re_hksj,yes,8,re_hksj_floor,no,re_hksj_floor,no,10,re_hksj,yes,
+A_log_ratio,10,yes,re_hksj,yes,8,re_hksj_floor,no,re_hksj_floor,no,11,re_hksj,yes,
+A_log_ratio,11,yes,re_hksj,yes,8,re_hksj_floor,no,re_hksj,yes,12,re_hksj,yes,
+A_log_ratio,12,yes,re_hksj,yes,12,re_hksj,yes,re_hksj,yes,14,re_hksj,yes,
+A_log_ratio,14,yes,re_hksj,yes,12,re_hksj,yes,re_hksj,yes,18,re_hksj,yes,
+A_log_ratio,18,yes,re_hksj,yes,18,re_hksj,yes,re_hksj,yes,19,re_hksj,yes,
+A_log_ratio,19,yes,re_hksj,yes,18,re_hksj,yes,re_hksj,yes,20,re_hksj,yes,
+A_log_ratio,20,yes,re_hksj,yes,18,re_hksj,yes,re_hksj,yes,22,re_hksj,yes,
+A_log_ratio,22,yes,re_hksj,yes,18,re_hksj,yes,re_hksj,yes,23,re_hksj,yes,
+A_log_ratio,23,yes,re_hksj,yes,23,re_hksj_floor,no,re_hksj,yes,29,re_hksj,yes,
+A_log_ratio,29,yes,re_hksj,yes,23,re_hksj_floor,no,re_hksj,yes,30,re_hksj,yes,
+A_log_ratio,30,yes,re_hksj,yes,30,re_hksj,yes,re_hksj,yes,39,re_hksj,yes,
+A_log_ratio,39,yes,re_hksj,yes,30,re_hksj,yes,re_hksj,yes,40,re_hksj,yes,
+A_log_ratio,40,yes,re_hksj,yes,40,re_hksj_floor,no,re_hksj,yes,48,re_hksj,yes,
+A_log_ratio,48,yes,re_hksj,yes,40,re_hksj_floor,no,re_hksj,yes,49,re_hksj,yes,
+A_log_ratio,49,yes,re_hksj,yes,40,re_hksj_floor,no,re_hksj,yes,50,re_hksj,yes,
+A_log_ratio,50,yes,re_hksj,yes,50,re_hksj,yes,re_hksj,yes,59,re_hksj,yes,
+A_log_ratio,59,yes,re_hksj,yes,50,re_hksj,yes,re_hksj,yes,60,re_hksj,yes,
+A_log_ratio,60,yes,re_hksj,yes,50,re_hksj,yes,re_hksj,yes,67,re_hksj,yes,
+A_log_ratio,67,yes,re_hksj,yes,50,re_hksj,yes,re_hksj,yes,69,re_hksj,yes,
+A_log_ratio,69,yes,re_hksj,yes,50,re_hksj,yes,re_hksj,yes,70,re_hksj,yes,
+A_log_ratio,70,yes,re_hksj,yes,50,re_hksj,yes,re_hksj,yes,71,re_hksj,yes,
+A_log_ratio,71,yes,re_hksj,yes,71,two_stage,no,re_hksj,yes,,,no next grid count,
+B_share_difference,5,yes,t_cm,yes,5,t_cm,yes,boot_t,no,8,t_cm,yes,
+B_share_difference,8,no,t_cm,yes,8,t_cm,yes,t_cm,yes,9,t_cm,yes,
+B_share_difference,9,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,10,t_cm,yes,
+B_share_difference,10,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,11,t_cm,yes,
+B_share_difference,11,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,12,t_cm,yes,
+B_share_difference,12,yes,t_cm,yes,12,hl,no,t_cm,yes,14,t_cm,yes,
+B_share_difference,14,yes,t_cm,yes,12,hl,no,t_cm,yes,18,t_cm,yes,
+B_share_difference,18,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,19,t_cm,yes,
+B_share_difference,19,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,20,t_cm,yes,
+B_share_difference,20,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,22,t_cm,yes,
+B_share_difference,22,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,23,t_cm,yes,
+B_share_difference,23,yes,t_cm,yes,23,hl,no,t_cm,yes,29,hl,no,
+B_share_difference,29,yes,hl,yes,23,hl,yes,hl,yes,30,t_cm,no,
+B_share_difference,30,yes,t_cm,yes,30,t_cm,yes,hl,no,39,hl,no,
+B_share_difference,39,yes,hl,yes,30,t_cm,no,hl,yes,40,hl,yes,
+B_share_difference,40,yes,hl,yes,40,hl,yes,hl,yes,48,hl,yes,
+B_share_difference,48,yes,hl,yes,40,hl,yes,hl,yes,49,hl,yes,
+B_share_difference,49,yes,hl,yes,40,hl,yes,re_hksj_floor,no,50,hl,yes,
+B_share_difference,50,yes,hl,yes,50,re_hksj_floor,no,hl,yes,59,hl,yes,
+B_share_difference,59,yes,hl,yes,50,re_hksj_floor,no,hl,yes,60,hl,yes,
+B_share_difference,60,yes,hl,yes,50,re_hksj_floor,no,hl,yes,67,hl,yes,
+B_share_difference,67,yes,hl,yes,50,re_hksj_floor,no,re_hksj_floor,no,69,hl,yes,
+B_share_difference,69,yes,hl,yes,50,re_hksj_floor,no,re_hksj_floor,no,70,hl,yes,
+B_share_difference,70,yes,hl,yes,50,re_hksj_floor,no,hl,yes,71,hl,yes,
+B_share_difference,71,yes,hl,yes,71,re_dl,no,re_hksj_floor,no,,,no next grid count,
+B1_share_one_recording,5,yes,t_cm,yes,5,boot_t,no,t_cm,yes,8,t_cm,yes,
+B1_share_one_recording,8,no,t_cm,yes,8,t_cm,yes,t_cm,yes,9,t_cm,yes,
+B1_share_one_recording,9,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,10,t_cm,yes,
+B1_share_one_recording,10,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,11,t_cm,yes,
+B1_share_one_recording,11,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,12,t_cm,yes,
+B1_share_one_recording,12,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,14,t_cm,yes,
+B1_share_one_recording,14,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,18,t_cm,yes,
+B1_share_one_recording,18,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,19,t_cm,yes,
+B1_share_one_recording,19,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,20,t_cm,yes,
+B1_share_one_recording,20,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,22,t_cm,yes,
+B1_share_one_recording,22,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,23,t_cm,yes,
+B1_share_one_recording,23,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,29,t_cm,yes,
+B1_share_one_recording,29,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,30,t_cm,yes,
+B1_share_one_recording,30,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,39,t_cm,yes,
+B1_share_one_recording,39,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,40,t_cm,yes,
+B1_share_one_recording,40,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,48,t_cm,yes,
+B1_share_one_recording,48,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,49,t_cm,yes,
+B1_share_one_recording,49,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,50,t_cm,yes,
+B1_share_one_recording,50,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,59,t_cm,yes,
+B1_share_one_recording,59,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,60,t_cm,yes,
+B1_share_one_recording,60,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,67,t_cm,yes,
+B1_share_one_recording,67,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,69,t_cm,yes,
+B1_share_one_recording,69,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,70,t_cm,yes,
+B1_share_one_recording,70,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,71,t_cm,yes,
+B1_share_one_recording,71,yes,t_cm,yes,71,t_cm,yes,t_cm,yes,,,no next grid count,
+C_standardised,5,yes,hl,yes,5,t_cm,no,hl,yes,8,two_stage,no,
+C_standardised,8,no,two_stage,yes,8,hl,no,hl,no,9,two_stage,yes,
+C_standardised,9,yes,two_stage,no,8,hl,no,two_stage,yes,10,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+C_standardised,10,yes,two_stage,no,8,hl,no,two_stage,yes,11,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+C_standardised,11,yes,two_stage,no,8,hl,no,two_stage,yes,12,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+C_standardised,12,yes,two_stage,yes,12,two_stage,yes,two_stage,yes,14,two_stage,yes,
+C_standardised,14,yes,two_stage,yes,12,two_stage,yes,two_stage,yes,18,boot_t,no,
+C_standardised,18,yes,boot_t,yes,18,two_stage,no,boot_t,yes,19,boot_t,yes,
+C_standardised,19,yes,boot_t,yes,18,two_stage,no,boot_t,yes,20,boot_t,yes,
+C_standardised,20,yes,boot_t,yes,18,two_stage,no,boot_t,yes,22,boot_t,yes,
+C_standardised,22,yes,boot_t,yes,18,two_stage,no,boot_t,yes,23,boot_t,yes,
+C_standardised,23,yes,boot_t,yes,23,boot_t,yes,boot_t,yes,29,t_cm,no,
+C_standardised,29,yes,t_cm,yes,23,boot_t,no,boot_t,no,30,boot_t,no,
+C_standardised,30,yes,boot_t,yes,30,t_cm,no,boot_t,yes,39,t_cm,no,
+C_standardised,39,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,40,t_cm,yes,
+C_standardised,40,yes,t_cm,yes,40,t_cm,yes,boot_t,no,48,t_cm,yes,
+C_standardised,48,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,49,t_cm,yes,
+C_standardised,49,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,50,t_cm,yes,
+C_standardised,50,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,59,t_cm,yes,
+C_standardised,59,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,60,t_cm,yes,
+C_standardised,60,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,67,t_cm,yes,
+C_standardised,67,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,69,t_cm,yes,
+C_standardised,69,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,70,t_cm,yes,
+C_standardised,70,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,71,t_cm,yes,
+C_standardised,71,yes,t_cm,yes,71,t_cm,yes,t_cm,yes,,,no next grid count,
+D_superiority,5,yes,t_cm,no,5,re_hksj_floor,no,t_cm,yes,8,hl,no,no interval method holds at this count in r3-P30 version 2
+D_superiority,8,no,hl,yes,8,hl,yes,t_cm,no,9,t_cm,no,
+D_superiority,9,yes,t_cm,no,8,hl,no,t_cm,yes,10,hl,no,no interval method holds at this count in r3-P30 version 2
+D_superiority,10,yes,hl,no,8,hl,yes,hl,yes,11,hl,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,11,yes,hl,no,8,hl,yes,hl,yes,12,t_cm,no,no interval method holds at this count in r3-P30 version 2
+D_superiority,12,yes,t_cm,no,12,t_cm,yes,t_cm,yes,14,two_stage,no,no interval method holds at this count in r3-P30 version 2
+D_superiority,14,yes,two_stage,no,12,t_cm,no,two_stage,yes,18,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,18,yes,two_stage,no,18,t_cm,no,two_stage,yes,19,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,19,yes,two_stage,no,18,t_cm,no,two_stage,yes,20,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,20,yes,two_stage,no,18,t_cm,no,two_stage,yes,22,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,22,yes,two_stage,no,18,t_cm,no,two_stage,yes,23,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,23,yes,two_stage,no,23,two_stage,yes,two_stage,yes,29,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,29,yes,two_stage,no,23,two_stage,yes,two_stage,yes,30,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,30,yes,two_stage,no,30,two_stage,yes,two_stage,yes,39,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,39,yes,two_stage,no,30,two_stage,yes,two_stage,yes,40,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,40,yes,two_stage,no,40,two_stage,yes,two_stage,yes,48,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,48,yes,two_stage,no,40,two_stage,yes,two_stage,yes,49,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,49,yes,two_stage,no,40,two_stage,yes,two_stage,yes,50,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,50,yes,two_stage,no,50,re_hksj_floor,no,two_stage,yes,59,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,59,yes,two_stage,no,50,re_hksj_floor,no,two_stage,yes,60,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,60,yes,two_stage,no,50,re_hksj_floor,no,two_stage,yes,67,two_stage,yes,no interval method holds at this count in r3-P30 version 2
+D_superiority,67,yes,two_stage,yes,50,re_hksj_floor,no,two_stage,yes,69,two_stage,yes,
+D_superiority,69,yes,two_stage,yes,50,re_hksj_floor,no,two_stage,yes,70,two_stage,yes,
+D_superiority,70,yes,two_stage,yes,50,re_hksj_floor,no,two_stage,yes,71,two_stage,yes,
+D_superiority,71,yes,two_stage,yes,71,two_stage,yes,two_stage,yes,,,no next grid count,
+E_rank_correlation,5,yes,t_cm,yes,5,t_cm,yes,t_cm,yes,8,t_cm,yes,
+E_rank_correlation,8,no,t_cm,yes,8,t_cm,yes,t_cm,yes,9,t_cm,yes,
+E_rank_correlation,9,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,10,t_cm,yes,
+E_rank_correlation,10,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,11,t_cm,yes,
+E_rank_correlation,11,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,12,t_cm,yes,
+E_rank_correlation,12,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,14,t_cm,yes,
+E_rank_correlation,14,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,18,t_cm,yes,
+E_rank_correlation,18,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,19,t_cm,yes,
+E_rank_correlation,19,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,20,t_cm,yes,
+E_rank_correlation,20,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,22,t_cm,yes,
+E_rank_correlation,22,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,23,t_cm,yes,
+E_rank_correlation,23,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,29,t_cm,yes,
+E_rank_correlation,29,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,30,t_cm,yes,
+E_rank_correlation,30,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,39,t_cm,yes,
+E_rank_correlation,39,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,40,t_cm,yes,
+E_rank_correlation,40,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,48,t_cm,yes,
+E_rank_correlation,48,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,49,t_cm,yes,
+E_rank_correlation,49,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,50,t_cm,yes,
+E_rank_correlation,50,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,59,t_cm,yes,
+E_rank_correlation,59,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,60,t_cm,yes,
+E_rank_correlation,60,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,67,t_cm,yes,
+E_rank_correlation,67,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,69,t_cm,yes,
+E_rank_correlation,69,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,70,t_cm,yes,
+E_rank_correlation,70,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,71,t_cm,yes,
+E_rank_correlation,71,yes,t_cm,yes,71,t_cm,yes,t_cm,yes,,,no next grid count,
+F_slope,5,yes,hl,no,5,hl,yes,hl,yes,8,hl,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,8,no,hl,no,8,hl,yes,hl,yes,9,t_cm,no,no interval method holds at this count in r3-P30 version 2
+F_slope,9,yes,t_cm,no,8,hl,no,t_cm,yes,10,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,10,yes,t_cm,no,8,hl,no,t_cm,yes,11,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,11,yes,t_cm,no,8,hl,no,t_cm,yes,12,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,12,yes,t_cm,no,12,t_cm,yes,t_cm,yes,14,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,14,yes,t_cm,no,12,t_cm,yes,t_cm,yes,18,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,18,yes,t_cm,no,18,t_cm,yes,t_cm,yes,19,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,19,yes,t_cm,no,18,t_cm,yes,t_cm,yes,20,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,20,yes,t_cm,no,18,t_cm,yes,t_cm,yes,22,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,22,yes,t_cm,no,18,t_cm,yes,t_cm,yes,23,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,23,yes,t_cm,no,23,t_cm,yes,t_cm,yes,29,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,29,yes,t_cm,no,23,t_cm,yes,t_cm,yes,30,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,30,yes,t_cm,no,30,boot_t,no,t_cm,yes,39,boot_t,no,no interval method holds at this count in r3-P30 version 2
+F_slope,39,yes,boot_t,no,30,boot_t,yes,boot_t,yes,40,boot_t,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,40,yes,boot_t,no,40,boot_t,yes,boot_t,yes,48,boot_t,yes,no interval method holds at this count in r3-P30 version 2
+F_slope,48,yes,boot_t,yes,40,boot_t,yes,boot_t,yes,49,boot_t,yes,
+F_slope,49,yes,boot_t,yes,40,boot_t,yes,boot_t,yes,50,boot_t,yes,
+F_slope,50,yes,boot_t,yes,50,boot_t,yes,boot_t,yes,59,boot_t,yes,
+F_slope,59,yes,boot_t,yes,50,boot_t,yes,boot_t,yes,60,boot_t,yes,
+F_slope,60,yes,boot_t,yes,50,boot_t,yes,boot_t,yes,67,boot_t,yes,
+F_slope,67,yes,boot_t,yes,50,boot_t,yes,boot_t,yes,69,boot_t,yes,
+F_slope,69,yes,boot_t,yes,50,boot_t,yes,boot_t,yes,70,boot_t,yes,
+F_slope,70,yes,boot_t,yes,50,boot_t,yes,boot_t,yes,71,boot_t,yes,
+F_slope,71,yes,boot_t,yes,71,boot_t,yes,boot_t,yes,,,no next grid count,
+G_few_recordings,5,yes,re_hksj,no,5,boot_t,no,re_hksj,yes,8,t_cm,no,no interval method holds at this count in r3-P30 version 2
+G_few_recordings,8,no,t_cm,yes,8,hl,no,hl,no,9,t_cm,yes,
+G_few_recordings,9,yes,t_cm,yes,8,hl,no,hl,no,10,t_cm,yes,
+G_few_recordings,10,yes,t_cm,yes,8,hl,no,t_cm,yes,11,t_cm,yes,
+G_few_recordings,11,yes,t_cm,yes,8,hl,no,t_cm,yes,12,t_cm,yes,
+G_few_recordings,12,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,14,t_cm,yes,
+G_few_recordings,14,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,18,t_cm,yes,
+G_few_recordings,18,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,19,t_cm,yes,
+G_few_recordings,19,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,20,t_cm,yes,
+G_few_recordings,20,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,22,t_cm,yes,
+G_few_recordings,22,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,23,t_cm,yes,
+G_few_recordings,23,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,29,t_cm,yes,
+G_few_recordings,29,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,30,t_cm,yes,
+G_few_recordings,30,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,39,t_cm,yes,
+G_few_recordings,39,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,40,t_cm,yes,
+G_few_recordings,40,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,48,t_cm,yes,
+G_few_recordings,48,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,49,t_cm,yes,
+G_few_recordings,49,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,50,t_cm,yes,
+G_few_recordings,50,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,59,t_cm,yes,
+G_few_recordings,59,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,60,t_cm,yes,
+G_few_recordings,60,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,67,t_cm,yes,
+G_few_recordings,67,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,69,t_cm,yes,
+G_few_recordings,69,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,70,t_cm,yes,
+G_few_recordings,70,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,71,t_cm,yes,
+G_few_recordings,71,yes,t_cm,yes,71,t_cm,yes,t_cm,yes,,,no next grid count,
+H_rare_counts,5,yes,t_cm,yes,5,hl,no,t_cm,yes,8,t_cm,yes,
+H_rare_counts,8,no,t_cm,yes,8,t_cm,yes,t_cm,yes,9,t_cm,yes,
+H_rare_counts,9,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,10,t_cm,yes,
+H_rare_counts,10,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,11,t_cm,yes,
+H_rare_counts,11,yes,t_cm,yes,8,t_cm,yes,t_cm,yes,12,t_cm,yes,
+H_rare_counts,12,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,14,t_cm,yes,
+H_rare_counts,14,yes,t_cm,yes,12,t_cm,yes,t_cm,yes,18,t_cm,yes,
+H_rare_counts,18,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,19,t_cm,yes,
+H_rare_counts,19,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,20,t_cm,yes,
+H_rare_counts,20,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,22,t_cm,yes,
+H_rare_counts,22,yes,t_cm,yes,18,t_cm,yes,t_cm,yes,23,t_cm,yes,
+H_rare_counts,23,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,29,t_cm,yes,
+H_rare_counts,29,yes,t_cm,yes,23,t_cm,yes,t_cm,yes,30,t_cm,yes,
+H_rare_counts,30,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,39,t_cm,yes,
+H_rare_counts,39,yes,t_cm,yes,30,t_cm,yes,t_cm,yes,40,t_cm,yes,
+H_rare_counts,40,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,48,t_cm,yes,
+H_rare_counts,48,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,49,t_cm,yes,
+H_rare_counts,49,yes,t_cm,yes,40,t_cm,yes,t_cm,yes,50,t_cm,yes,
+H_rare_counts,50,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,59,t_cm,yes,
+H_rare_counts,59,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,60,t_cm,yes,
+H_rare_counts,60,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,67,t_cm,yes,
+H_rare_counts,67,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,69,t_cm,yes,
+H_rare_counts,69,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,70,t_cm,yes,
+H_rare_counts,70,yes,t_cm,yes,50,t_cm,yes,t_cm,yes,71,t_cm,yes,
+H_rare_counts,71,yes,t_cm,yes,71,t_cm,yes,t_cm,yes,,,no next grid count,
+F_slope_pw_s30,5,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,8,t_cm,yes,
+F_slope_pw_s30,8,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,9,t_cm,yes,
+F_slope_pw_s30,9,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,10,t_cm,yes,
+F_slope_pw_s30,10,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,11,t_cm,yes,
+F_slope_pw_s30,11,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,12,t_cm,yes,
+F_slope_pw_s30,12,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,14,t_cm,yes,
+F_slope_pw_s30,14,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,18,t_cm,yes,
+F_slope_pw_s30,18,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,19,t_cm,yes,
+F_slope_pw_s30,19,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,20,t_cm,yes,
+F_slope_pw_s30,20,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,22,t_cm,yes,
+F_slope_pw_s30,22,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,23,t_cm,yes,
+F_slope_pw_s30,23,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,29,t_cm,yes,
+F_slope_pw_s30,29,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,30,t_cm,yes,
+F_slope_pw_s30,30,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,39,t_cm,yes,
+F_slope_pw_s30,39,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,40,t_cm,yes,
+F_slope_pw_s30,40,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,48,t_cm,yes,
+F_slope_pw_s30,48,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,49,t_cm,yes,
+F_slope_pw_s30,49,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,50,t_cm,yes,
+F_slope_pw_s30,50,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,59,t_cm,yes,
+F_slope_pw_s30,59,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,60,t_cm,yes,
+F_slope_pw_s30,60,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,67,t_cm,yes,
+F_slope_pw_s30,67,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,69,t_cm,yes,
+F_slope_pw_s30,69,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,70,t_cm,yes,
+F_slope_pw_s30,70,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,71,t_cm,yes,
+F_slope_pw_s30,71,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,,,no next grid count,
+F_slope_pw_s365,5,yes,re_hksj_floor,no,,,no r3-P30 class,re_hksj_floor,yes,8,t_cm,no,no interval method holds at this count in r3-P30 version 2
+F_slope_pw_s365,8,no,t_cm,no,,,no r3-P30 class,t_cm,yes,9,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope_pw_s365,9,yes,t_cm,no,,,no r3-P30 class,t_cm,yes,10,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope_pw_s365,10,yes,t_cm,no,,,no r3-P30 class,t_cm,yes,11,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope_pw_s365,11,yes,t_cm,no,,,no r3-P30 class,t_cm,yes,12,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+F_slope_pw_s365,12,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,14,t_cm,yes,
+F_slope_pw_s365,14,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,18,t_cm,yes,
+F_slope_pw_s365,18,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,19,t_cm,yes,
+F_slope_pw_s365,19,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,20,t_cm,yes,
+F_slope_pw_s365,20,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,22,t_cm,yes,
+F_slope_pw_s365,22,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,23,t_cm,yes,
+F_slope_pw_s365,23,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,29,t_cm,yes,
+F_slope_pw_s365,29,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,30,t_cm,yes,
+F_slope_pw_s365,30,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,39,t_cm,yes,
+F_slope_pw_s365,39,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,40,t_cm,yes,
+F_slope_pw_s365,40,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,48,t_cm,yes,
+F_slope_pw_s365,48,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,49,t_cm,yes,
+F_slope_pw_s365,49,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,50,t_cm,yes,
+F_slope_pw_s365,50,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,59,t_cm,yes,
+F_slope_pw_s365,59,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,60,t_cm,yes,
+F_slope_pw_s365,60,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,67,t_cm,yes,
+F_slope_pw_s365,67,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,69,t_cm,yes,
+F_slope_pw_s365,69,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,70,t_cm,yes,
+F_slope_pw_s365,70,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,71,t_cm,yes,
+F_slope_pw_s365,71,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,,,no next grid count,
+F_slope_pw_s3650,5,yes,re_hksj_floor,no,,,no r3-P30 class,re_hksj_floor,yes,8,re_hksj,no,no interval method holds at this count in r3-P30 version 2
+F_slope_pw_s3650,8,no,re_hksj,yes,,,no r3-P30 class,re_hksj_floor,no,9,re_hksj,yes,
+F_slope_pw_s3650,9,yes,re_hksj,yes,,,no r3-P30 class,re_hksj_floor,no,10,re_hksj,yes,
+F_slope_pw_s3650,10,yes,re_hksj,yes,,,no r3-P30 class,re_hksj,yes,11,re_hksj,yes,
+F_slope_pw_s3650,11,yes,re_hksj,yes,,,no r3-P30 class,re_hksj,yes,12,re_hksj,yes,
+F_slope_pw_s3650,12,yes,re_hksj,yes,,,no r3-P30 class,re_hksj,yes,14,re_hksj,yes,
+F_slope_pw_s3650,14,yes,re_hksj,yes,,,no r3-P30 class,re_hksj,yes,18,t_cm,no,
+F_slope_pw_s3650,18,yes,t_cm,yes,,,no r3-P30 class,re_hksj,no,19,t_cm,yes,
+F_slope_pw_s3650,19,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,20,t_cm,yes,
+F_slope_pw_s3650,20,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,22,t_cm,yes,
+F_slope_pw_s3650,22,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,23,t_cm,yes,
+F_slope_pw_s3650,23,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,29,t_cm,yes,
+F_slope_pw_s3650,29,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,30,t_cm,yes,
+F_slope_pw_s3650,30,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,39,t_cm,yes,
+F_slope_pw_s3650,39,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,40,t_cm,yes,
+F_slope_pw_s3650,40,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,48,t_cm,yes,
+F_slope_pw_s3650,48,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,49,t_cm,yes,
+F_slope_pw_s3650,49,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,50,t_cm,yes,
+F_slope_pw_s3650,50,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,59,t_cm,yes,
+F_slope_pw_s3650,59,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,60,t_cm,yes,
+F_slope_pw_s3650,60,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,67,t_cm,yes,
+F_slope_pw_s3650,67,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,69,t_cm,yes,
+F_slope_pw_s3650,69,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,70,t_cm,yes,
+F_slope_pw_s3650,70,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,71,t_cm,yes,
+F_slope_pw_s3650,71,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,,,no next grid count,
+K_kappa_diff,5,yes,jack_t,yes,,,no r3-P30 class,kb_t,no,8,jack_t,yes,
+K_kappa_diff,8,no,jack_t,yes,,,no r3-P30 class,kb_t,no,9,jack_t,yes,
+K_kappa_diff,9,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,10,jack_t,yes,
+K_kappa_diff,10,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,11,jack_t,yes,
+K_kappa_diff,11,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,12,jack_t,yes,
+K_kappa_diff,12,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,14,jack_t,yes,
+K_kappa_diff,14,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,18,jack_t,yes,
+K_kappa_diff,18,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,19,jack_t,yes,
+K_kappa_diff,19,yes,jack_t,no,,,no r3-P30 class,jack_t,yes,20,jack_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_diff,20,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,22,jack_t,yes,
+K_kappa_diff,22,yes,jack_t,no,,,no r3-P30 class,jack_t,yes,23,jack_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_diff,23,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,29,jack_t,yes,
+K_kappa_diff,29,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,30,jack_t,yes,
+K_kappa_diff,30,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,39,jack_t,yes,
+K_kappa_diff,39,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,40,jack_t,yes,
+K_kappa_diff,40,yes,jack_t,yes,,,no r3-P30 class,jack_t,yes,48,kb_basic,no,
+K_kappa_diff,48,yes,kb_basic,yes,,,no r3-P30 class,jack_t,no,49,kb_basic,yes,
+K_kappa_diff,49,yes,kb_basic,yes,,,no r3-P30 class,jack_t,no,50,kb_basic,yes,
+K_kappa_diff,50,yes,kb_basic,yes,,,no r3-P30 class,jack_t,no,59,kb_basic,yes,
+K_kappa_diff,59,yes,kb_basic,yes,,,no r3-P30 class,jack_t,no,60,kb_pct,no,
+K_kappa_diff,60,yes,kb_pct,yes,,,no r3-P30 class,jack_t,no,67,kb_pct,yes,
+K_kappa_diff,67,yes,kb_pct,yes,,,no r3-P30 class,kb_t,no,69,kb_pct,yes,
+K_kappa_diff,69,yes,kb_pct,yes,,,no r3-P30 class,kb_pct,yes,70,kb_pct,yes,
+K_kappa_diff,70,yes,kb_pct,yes,,,no r3-P30 class,kb_pct,yes,71,kb_basic,no,
+K_kappa_diff,71,yes,kb_basic,yes,,,no r3-P30 class,kb_t,no,,,no next grid count,
+K_kappa_single,5,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,8,jack_t,no,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,8,no,jack_t,no,,,no r3-P30 class,jack_t,yes,9,kb_t,no,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,9,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,10,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,10,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,11,jack_t,no,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,11,yes,jack_t,no,,,no r3-P30 class,jack_t,yes,12,kb_t,no,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,12,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,14,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,14,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,18,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,18,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,19,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,19,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,20,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,20,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,22,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,22,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,23,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,23,yes,kb_t,no,,,no r3-P30 class,kb_t,yes,29,kb_t,yes,no interval method holds at this count in r3-P30 version 2
+K_kappa_single,29,yes,kb_t,yes,,,no r3-P30 class,kb_t,yes,30,kb_t,yes,
+K_kappa_single,30,yes,kb_t,yes,,,no r3-P30 class,kb_t,yes,39,kb_t,yes,
+K_kappa_single,39,yes,kb_t,yes,,,no r3-P30 class,kb_t,yes,40,kb_t,yes,
+K_kappa_single,40,yes,kb_t,yes,,,no r3-P30 class,kb_t,yes,48,kb_bca,no,
+K_kappa_single,48,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,49,kb_bca,yes,
+K_kappa_single,49,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,50,kb_bca,yes,
+K_kappa_single,50,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,59,kb_bca,yes,
+K_kappa_single,59,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,60,kb_bca,yes,
+K_kappa_single,60,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,67,kb_bca,yes,
+K_kappa_single,67,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,69,kb_bca,yes,
+K_kappa_single,69,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,70,kb_bca,yes,
+K_kappa_single,70,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,71,kb_bca,yes,
+K_kappa_single,71,yes,kb_bca,yes,,,no r3-P30 class,kb_t,no,,,no next grid count,
+C_standardised_xfit,5,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,8,two_stage,no,
+C_standardised_xfit,8,no,two_stage,yes,,,no r3-P30 class,hl,no,9,two_stage,yes,
+C_standardised_xfit,9,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,10,two_stage,yes,
+C_standardised_xfit,10,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,11,two_stage,yes,
+C_standardised_xfit,11,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,12,two_stage,yes,
+C_standardised_xfit,12,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,14,two_stage,yes,
+C_standardised_xfit,14,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,18,two_stage,yes,
+C_standardised_xfit,18,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,19,two_stage,yes,
+C_standardised_xfit,19,yes,two_stage,yes,,,no r3-P30 class,two_stage,yes,20,t_cm,no,
+C_standardised_xfit,20,yes,t_cm,yes,,,no r3-P30 class,boot_pct_refit,no,22,t_cm,yes,
+C_standardised_xfit,22,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,23,t_cm,yes,
+C_standardised_xfit,23,yes,t_cm,yes,,,no r3-P30 class,boot_pct_refit,no,29,t_cm,yes,
+C_standardised_xfit,29,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,30,t_cm,yes,
+C_standardised_xfit,30,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,39,t_cm,yes,
+C_standardised_xfit,39,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,40,t_cm,yes,
+C_standardised_xfit,40,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,48,t_cm,yes,
+C_standardised_xfit,48,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,49,t_cm,yes,
+C_standardised_xfit,49,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,50,t_cm,yes,
+C_standardised_xfit,50,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,59,t_cm,yes,
+C_standardised_xfit,59,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,60,t_cm,yes,
+C_standardised_xfit,60,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,67,t_cm,yes,
+C_standardised_xfit,67,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,69,t_cm,yes,
+C_standardised_xfit,69,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,70,t_cm,yes,
+C_standardised_xfit,70,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,71,t_cm,yes,
+C_standardised_xfit,71,yes,t_cm,yes,,,no r3-P30 class,t_cm,yes,,,no next grid count,
+P_paired_persistence,5,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,8,t_cm,yes,
+P_paired_persistence,8,no,t_cm,yes,,,no r3-P30 class,hl,no,9,t_cm,yes,
+P_paired_persistence,9,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,10,t_cm,yes,
+P_paired_persistence,10,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,11,t_cm,yes,
+P_paired_persistence,11,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,12,t_cm,yes,
+P_paired_persistence,12,no,t_cm,yes,,,no r3-P30 class,hl,no,14,t_cm,yes,
+P_paired_persistence,14,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,18,t_cm,yes,
+P_paired_persistence,18,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,19,t_cm,yes,
+P_paired_persistence,19,no,t_cm,no,,,no r3-P30 class,t_cm,yes,20,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+P_paired_persistence,20,no,t_cm,no,,,no r3-P30 class,t_cm,yes,22,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+P_paired_persistence,22,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,23,t_cm,yes,
+P_paired_persistence,23,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,29,t_cm,yes,
+P_paired_persistence,29,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,30,t_cm,yes,
+P_paired_persistence,30,no,t_cm,no,,,no r3-P30 class,t_cm,yes,39,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+P_paired_persistence,39,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,40,t_cm,yes,
+P_paired_persistence,40,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,48,t_cm,yes,
+P_paired_persistence,48,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,49,t_cm,yes,
+P_paired_persistence,49,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,50,t_cm,yes,
+P_paired_persistence,50,no,t_cm,no,,,no r3-P30 class,t_cm,yes,59,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+P_paired_persistence,59,no,t_cm,no,,,no r3-P30 class,t_cm,yes,60,t_cm,yes,no interval method holds at this count in r3-P30 version 2
+P_paired_persistence,60,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,67,t_cm,yes,
+P_paired_persistence,67,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,69,t_cm,yes,
+P_paired_persistence,69,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,70,t_cm,yes,
+P_paired_persistence,70,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,71,t_cm,yes,
+P_paired_persistence,71,no,t_cm,yes,,,no r3-P30 class,t_cm,yes,,,no next grid count,
+I_icc_cons,5,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,8,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,8,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,9,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,9,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,10,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,10,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,11,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,11,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,12,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,12,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,14,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,14,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,18,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,18,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,19,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,19,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,20,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,20,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,22,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,22,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,23,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,23,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,29,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,29,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,30,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,30,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,39,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,39,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,40,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,40,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,48,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,48,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,49,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,49,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,50,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,50,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,59,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,59,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,60,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,60,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,67,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,67,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,69,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,69,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,70,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,70,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,71,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_cons,71,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,,,no next grid count,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,5,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,8,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,8,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,9,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,9,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,10,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,10,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,11,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,11,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,12,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,12,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,14,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,14,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,18,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,18,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,19,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,19,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,20,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,20,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,22,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,22,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,23,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,23,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,29,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,29,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,30,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,30,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,39,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,39,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,40,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,40,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,48,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,48,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,49,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,49,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,50,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,50,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,59,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,59,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,60,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,60,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,67,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,67,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,69,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,69,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,70,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,70,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,71,kb_pct,yes,no interval method holds at this count in r3-P30 version 2
+I_icc_abs,71,no,kb_pct,no,,,no r3-P30 class,kb_pct,yes,,,no next grid count,no interval method holds at this count in r3-P30 version 2

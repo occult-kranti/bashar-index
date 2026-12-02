@@ -102,5 +102,16 @@ The recheck of step 1 led to decision 172; no hashed prespecification changed:
 2. **Wording.** The rule for recoverable values is stated in the public decisions file's general words; f4-Q02's list of
    unprinted rows no longer says where the 23's part held 1 to 4 creators.
 
+## Correction of 2026-12-02 (2026-12-02T20:48:11Z, UTC, from `date -u`)
+
+Two statements printed in step 1 are corrected here in words; no value, reading, count or data file changes.
+1. **Multiplicity.** The sentence "Step 1 holds no reading beyond a margin or outside both bands on any primary" leaves
+   out one row. f4-Q02's table of registered primaries prints r3-P50's shift-vocabulary row as "page denser than speech"
+   (placebo-adjusted 2.94; band 1.62 to 4.50), a reading in a direction; r3-P50's control row is undetermined. No other
+   printed primary of step 1 reads beyond a margin or outside both bands.
+2. **r3-P46's status.** In `f4-Q02/public/data-f4-Q02-reruns.csv` the row of r3-P46 says "name classes and template
+   status: computed". The name classes OPEN and FRANCHISE are not computed (too few terms or creators), as f4-Q02's README
+   and `data-f4-Q02-lists.csv` say; the template status is computed. The CSV's bytes are kept as published.
+
 > No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these
 > recordings and how the creators present it.

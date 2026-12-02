@@ -1,0 +1,42 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Unsplit on all eligible seen creators, as r3-P15 ran, the vocabulary and every standardisation fitted by fold on creators disjoint from those read; by-voice sets passed decision 129.6, and every narrowed set of 5 or more creators was checked by rule G0; a smaller set is not checked and its row reads not computed. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q03: the cross-creator correspondence ladder. Register rows are lexical-subset scores, never Biber's scores; by voice they carry the census note that the labeller reads ordinary English. A reading A would be worded 'a shared claimed-voice register', never 'a shared source'. 'The creator dominates' never prints without the difference-in-differences row beside it. No value is set beside Wahbeh and Glick's on one scale.
+# Intervals: t intervals on creator values for rung distances; the crossed creator-by-creator bootstrap (2,000 resamples, 90% percentile) for standardised differences (fixed in advance).
+# Made 2026-12-02T20:42:26Z (UTC, from the clock) by the step-2 publication code.
+# F-B1a: rung distances (creator-balanced means, 90% t interval); distance is 1 minus the cosine, and for the register the Euclidean distance over (D1, D2, D4, D5) halved. Only the claimed-own within-recording rung prints; it is a description, read against no margin.
+representation,rung,status,creators,distance,low,high
+content TF-IDF (the primary representation),own-own halves within a recording,not printed (privacy rule),,,,
+content TF-IDF (the primary representation),"own-own across creators, topic-matched",not printed (privacy rule),,,,
+content TF-IDF (the primary representation),"claimed-claimed across creators, topic-matched",not printed (privacy rule),,,,
+content TF-IDF (the primary representation),"claimed-claimed across creators, same name class",not printed (privacy rule),,,,
+content TF-IDF (the primary representation),claimed-own within a recording,computed,40 to 49,0.897,0.886,0.907
+"content TF-IDF, widened mask",own-own halves within a recording,not printed (privacy rule),,,,
+"content TF-IDF, widened mask","own-own across creators, topic-matched",not printed (privacy rule),,,,
+"content TF-IDF, widened mask","claimed-claimed across creators, topic-matched",not printed (privacy rule),,,,
+"content TF-IDF, widened mask","claimed-claimed across creators, same name class",not printed (privacy rule),,,,
+"content TF-IDF, widened mask",claimed-own within a recording,computed,40 to 49,0.900,0.891,0.910
+"function-word profile, z-scored by fold (the named control)",own-own halves within a recording,not printed (privacy rule),,,,
+"function-word profile, z-scored by fold (the named control)","own-own across creators, topic-matched",not printed (privacy rule),,,,
+"function-word profile, z-scored by fold (the named control)","claimed-claimed across creators, topic-matched",not printed (privacy rule),,,,
+"function-word profile, z-scored by fold (the named control)","claimed-claimed across creators, same name class",not printed (privacy rule),,,,
+"function-word profile, z-scored by fold (the named control)",claimed-own within a recording,computed,40 to 49,0.912,0.893,0.931
+"function-word profile, unstandardised",own-own halves within a recording,not printed (privacy rule),,,,
+"function-word profile, unstandardised","own-own across creators, topic-matched",not printed (privacy rule),,,,
+"function-word profile, unstandardised","claimed-claimed across creators, topic-matched",not printed (privacy rule),,,,
+"function-word profile, unstandardised","claimed-claimed across creators, same name class",not printed (privacy rule),,,,
+"function-word profile, unstandardised",claimed-own within a recording,computed,40 to 49,0.280,0.268,0.291
+topic shares,own-own halves within a recording,not printed (privacy rule),,,,
+topic shares,"own-own across creators, topic-matched",not printed (privacy rule),,,,
+topic shares,"claimed-claimed across creators, topic-matched",not printed (privacy rule),,,,
+topic shares,"claimed-claimed across creators, same name class",not printed (privacy rule),,,,
+topic shares,claimed-own within a recording,computed,40 to 49,0.351,0.310,0.392
+register (lexical-subset scores),own-own halves within a recording,not printed (privacy rule),,,,
+register (lexical-subset scores),"own-own across creators, topic-matched",not printed (privacy rule),,,,
+register (lexical-subset scores),"claimed-claimed across creators, topic-matched",not printed (privacy rule),,,,
+register (lexical-subset scores),"claimed-claimed across creators, same name class",not printed (privacy rule),,,,
+register (lexical-subset scores),claimed-own within a recording,computed,40 to 49,2.774,2.622,2.927

@@ -1,0 +1,17 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q06: authority placement and discernment, by voice. Families are named by what is said, never as a reply or a sign of anything. Margin log 0.223 (0.80 to 1.25); no direction is named.
+# Made 2026-12-02T20:42:25Z (UTC, from the clock) by the step-2 publication code.
+# F-A4b: claimed-over-own log rate ratio per family (one pseudo-hit split by exposure), unmatched and position-matched (own counts reweighted to the claimed voice's tenths), with the matched-placebo family's central 90% band (K = 200; canonical order; its Monte Carlo spread over 10 reseeded draws).
+family,status,terms_used_by_5,creators_with_hit,unmatched_estimate,unmatched_low,unmatched_high,unmatched_reading,position_matched_estimate,position_matched_low,position_matched_high,position_matched_reading,placebo_band,placebo_band_monte_carlo_spread,against_placebo,placebo_widened_share
+INNER-DIR,computed,6,30 to 39,0.349,-0.044,0.742,undetermined,0.399,0.020,0.779,undetermined,-0.258 to 0.523,low end -0.340 to -0.208; high end 0.472 to 0.599 over 10 reseeds,inside the placebo band (no excess over matched placebos),0.000
+OUTER-DIR,computed,4,20 to 29,0.395,0.107,0.683,undetermined,0.558,0.263,0.853,"more than the own voice, beyond the margin",-0.187 to 0.345,low end -0.284 to -0.150; high end 0.302 to 0.400 over 10 reseeds,outside the placebo band (above),0.000
+LISTENER-AUTH,computed,3,20 to 29,-0.020,-0.320,0.280,undetermined,0.112,-0.179,0.402,undetermined,-0.218 to 0.421,low end -0.307 to -0.199; high end 0.387 to 0.468 over 10 reseeds,inside the placebo band (no excess over matched placebos),0.000
+FILTER,not computed (too few terms or creators),,,,,,not computed (too few terms or creators),,,,,,,,
+AUTONOMY,not computed (too few terms or creators),,,,,,not computed (too few terms or creators),,,,,,,,
+MONEY,not computed (too few terms or creators),,,,,,not computed (too few terms or creators),,,,,,,,

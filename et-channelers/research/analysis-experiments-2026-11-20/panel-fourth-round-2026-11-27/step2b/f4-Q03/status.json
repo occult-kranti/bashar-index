@@ -1,0 +1,25 @@
+{
+ "entry": "f4-Q03",
+ "step": "fourth panel, step 2b (decision 174, item 3): the rows that no step's code covered",
+ "status": "Exploratory; not a test of H1-H10. Final version of step 2b.",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "model_coded": "The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.",
+ "made_utc": "2026-12-02T20:46:09Z",
+ "amendment": {
+  "file": "private/amendment.md (kept privately)",
+  "sha256": "1920eff1fc52fa8b7b1f6343476c7dcd6c867442cd10be7baec97d2f5ccc3fff",
+  "hashed_utc": "2026-11-27T20:32:56Z"
+ },
+ "step_2_prespecification_sha256": "6f8fd1f35f91eb575afdfad7191dae5187a9b76426d5a0a723581dc68865effc",
+ "common_prespecification_sha256": "fc668938a1902b1dbdf5eac1d0158a52c10db14d3e240cdb33429853bb052d44",
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "74b4c15230ebde3c091334cf4f184c987949e5666685693a819637e1f38eb24c",
+  "contacts.md": "8b8f2f30f7ea272d07e2f5e1b3a79fb1433c76446edf1b35838a9b128278948a",
+  "public/data-f4-Q03-variance-shares.csv": "e363d40382f3249e9c16bbd40b3a73e2264a7bc598506c651b79c7f3742efd5a",
+  "public/fig-f4-Q03-variance-shares.pdf": "0f1cde4c351cbbc84a9fd8cedf5ff587d8b99eceede4af78e88c91b49f34a120",
+  "public/fig-f4-Q03-variance-shares.png": "cb132abec55cf3a811f3279a52a8f0dc36f188506be63babac3fe3bf517a733a"
+ }
+}

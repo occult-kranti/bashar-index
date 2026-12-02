@@ -1,0 +1,25 @@
+{
+ "entry": "f4-Q01",
+ "step": "fourth panel, step 2b (decision 174, item 3): the rows that no step's code covered",
+ "status": "Exploratory; not a test of H1-H10. Final version of step 2b.",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "tier": "A second description on a disjoint set: the 48 development creators (primary row); the published 23 as the published reference where main prints them; the 71's values not printed (decision 166). Never 'replication' or 'confirmed'.",
+ "made_utc": "2026-12-02T20:46:09Z",
+ "amendment": {
+  "file": "private/amendment.md (kept privately)",
+  "sha256": "ebb00518a6bc12393dc11cb0a5cb4e3fe93ea779d78b6030f8d11d39b1ce00f7",
+  "hashed_utc": "2026-11-27T20:32:56Z"
+ },
+ "step_2_prespecification_sha256": "none: f4-Q01 had no step-2 prespecification (no by-voice row runs)",
+ "common_prespecification_sha256": "fc668938a1902b1dbdf5eac1d0158a52c10db14d3e240cdb33429853bb052d44",
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "60bcc746e63aec6dd0d17a8a44cfaacdd19a61607e927f2ddc1ede50c34b46de",
+  "contacts.md": "cc0c0b50598945eefa9a2c71b2a08fef97e50831d67ebd0c8bdb6fc5c249d590",
+  "public/data-f4-Q01-prevalence.csv": "1841bea07be5808f9f7be12196239bc2d6142545c6b0ef24323cbae38e867d0a",
+  "public/fig-f4-Q01-prevalence.pdf": "aabf9a593915dfce9d7d15b028d92a80dd4bb3e88ad56ec6de5e3a2ab2356a9c",
+  "public/fig-f4-Q01-prevalence.png": "01826e0a466e5184527c9d9b498ab92656e1bb7a6b0197a8ea3e94740a5f8308"
+ }
+}

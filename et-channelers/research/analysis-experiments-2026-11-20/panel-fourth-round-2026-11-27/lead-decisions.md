@@ -1,14 +1,16 @@
-# Fourth-round expert panel: the lead's decisions 125 to 169 (public wording)
+# Fourth-round expert panel: the lead's decisions 125 to 184 (public wording)
 
 Written 2026-11-27 at 08:50:14Z, revised at 09:16:03Z under decision 132, extended at 12:09:07Z with decisions 133 to
 140 under decision 140.6, at 12:50:44Z with item 138.6 and decision 141 after the independent check, at 16:16:38Z with
 decisions 142 to 150, at 16:51:57Z with decisions 151 to 154 and at 17:28:17Z with decision 155, which also revised
-decisions 144 and 146 to 150, for deposit 5's addendum 1, and at 19:52:12Z with decisions 156 to 169, for step 1 (UTC,
-from `date -u`), by a drafting agent working for the project lead (a model agent, not a person), from the lead's design
-file for the fourth panel. Times of the decisions are those the lead recorded from the clock on 2026-11-27. This file
-gives what was decided and why; it carries no private path, no search log, no withheld documentary title and no name of
-any creator, channeller, contactee, abductee, popular proponent, channelled being or group. Minor process slips are
-recorded privately.
+decisions 144 and 146 to 150, for deposit 5's addendum 1, at 19:52:12Z with decisions 156 to 169, for step 1, and on
+2026-12-02 at 20:22:52Z with decisions 170 to 181, for steps 2 and 2b, and at 20:36:43Z with decisions 182
+to 184 (UTC, from `date -u`), by a drafting agent working
+for the project lead (a model agent, not a person), from the lead's design file for the fourth panel. Times of the
+decisions are those the lead recorded from the clock on 2026-11-27 (decisions 125 to 178) and on 2026-12-02 (decisions
+179 to 184). This file gives what was decided and why; it carries no private path, no search log, no withheld
+documentary title and no name of any creator, channeller, contactee, abductee, popular proponent, channelled being or
+group. Process slips and operational matters are recorded privately.
 
 **Status.** Exploratory; not a test of H1-H10. Labels are model-coded; agreement, never accuracy.
 
@@ -687,6 +689,196 @@ The check found one counting fault and three over-claims; tables, privacy and la
    before its count (decision 147).
 3. **Next.** The paper is fixed and rebuilt, the same checker rechecks the changed lines, and then the pull request
    follows.
+
+## Decision 170: the r3-P42 note is public; step 1 is rechecked; the paper waits for step 1 (19:48 UTC)
+
+1. **The r3-P42 note.** The final look found one wrong time in the pointer headings; it was corrected to decision 154's
+   (16:46 UTC), with the optional r3-P44 wording taken, and every byte was verified. PR #139 merged at
+   2026-11-27T19:47:55Z (`df72a7d`).
+2. **Step 1.** Decision 166 is applied. The step-1 agent's reading of decision 166.2, the more conservative one, is
+   accepted. The same checker rechecks, and public decisions 156 to 169 are drafted for step 1's pull request.
+3. **The paper's appendix C.9** is publishable on recheck. Its pull request follows step 1's, which publishes the
+   decisions it cites.
+4. **Step 2** has its Python window. The long re-decode stays paused until step 2 and the step-1 recheck are done with
+   Python.
+
+## Decision 171: the prespecifications for steps 3 and 4 (19:54 UTC)
+
+Seven prespecifications were hashed at 19:52:48Z, and the draft of f4-Q05a's own deposit at 19:53:07Z. Nothing was run
+and no outcome was read.
+1. **The deposit is renamed deposit 5c** (`deposits/deposit-5c-f4-Q05a/`), because deposit 5's section 8 reserves "5b".
+   The prespecifications that name it are edited and rehashed before anything runs.
+2. **No split read** is needed for r4-P23's reproduction in f4-Q07 or for the new-files round's code in f4-Q13. Accepted.
+3. **Deposit 5a's sets get decision 129.6's check** inside f4-Q07's run, with the printed sets built from the ledger.
+   Accepted.
+4. **Rule G0.** Addendum 1's guard code, imported unchanged through a wrapper, counts as unchanged code, because running
+   it directly would overwrite a hashed file of addendum 1.
+5. **Interpretations that bind readings are accepted as prespecified,** each disclosed in the entry's README:
+   - f4-Q12's position-matched own-talk reference;
+   - U11's positive direction (from the registration's wording) and its identity X+T;
+   - f4-Q05a's slope pass rule (the 90% interval inside 0.9 to 1.1);
+   - f4-Q09 (iv)'s coverage rule and noise model.
+6. **Transcript and input manifests are hashed at run time,** before the first file is opened. This is a disclosed
+   departure from the registration's rule, under which they are hashed in the prespecification: the manifest of the seen
+   recordings alone can only be built at run time.
+7. **The prespecifications' disclosures are accepted,** the published new-files tally and one codec stratum, as the
+   registration names it, among them.
+8. **f4-Q05a** may read the registered excerpts' audio when step 4 starts, after the long re-decode ends. This is the
+   registered use.
+
+## Decision 172: the recheck of step 1 (19:55 UTC)
+
+The recheck found decision 166's fixes correct, the hashes and screens clean, and the public decisions to 169 clean. Its
+corrections are all taken:
+1. **f4-Q04's code departed from its hashed prespecification.** It also dropped passed years within 2 of a class-1 year,
+   which neither r3-P40's published rule nor the prespecification contains. The prespecification binds: the decade bins
+   are recomputed on r3-P40's definition, F-C3b is redrawn, and decision 166's test is rerun on the new bins. The README
+   discloses this as a code fix made to match the prespecification, found by the independent check. Following the
+   registered rule is not a change made because of the result.
+2. **f4-Q02's README** takes one privacy wording fix.
+3. **The privacy notes of three READMEs** take the general wording of this file (decision 166).
+4. **The F-C3c legend** loses its "placebo-year band" swatch, because no band is drawn.
+5. **Next.** The fixes are applied in the open Python window, and the same checker rechecks.
+
+## Decision 173: step 1 is publishable after a one-line fix (20:05 UTC)
+
+The final look asked for one sentence of f4-Q04's README to take the general privacy wording. The lead reworded it, with
+the README's hash refreshed in `status.json` and in the hash records; nothing else changed. Step 2 is done with Python,
+so the long re-decode resumes. Step 1's pull request follows, with the public decisions 125 to 169, and then the paper's
+appendix C.9. Decisions 170 to 173 publish with step 2.
+
+## Decision 174: step 1 is public; step 2 is computed (20:18 UTC)
+
+1. **Step 1** was published by PR #140, merged at 2026-11-27T20:17:40Z (`bedc52e`), with every file staged by its SHA-256
+   and `lead-decisions.md` at decisions 125 to 169.
+2. **Step 2** is computed. Its prespecifications were hashed at 19:26:17Z, and its Python runs went from 19:49:47Z to
+   20:04:15Z. No primary reads beyond a margin:
+   - f4-Q06's primary, f4-Q11's voice rows that are not thin and f4-Q04's class-3 contrasts read undetermined;
+   - f4-Q08's primary reads "not computed" (thin);
+   - f4-Q03's primary reads "not printed (privacy rule)". Its amendment was hashed before any rung, and the row needs
+     nothing more;
+   - f4-Q10 part 1's positive control passes, and the claimed-minus-own flagged share reads "equal to the own voice
+     within the margin (accounted for)";
+   - f4-Q01's by-voice rows and f4-Q10's primary wait for the long re-decode.
+3. **Rows that no step's code covered run as step 2b,** each under an amendment hashed before its outputs are read:
+   - the voice-free prevalence rows of f4-Q01 and f4-Q06 (label-free; they belonged with step 1);
+   - f4-Q06's F-A5a, F-Q06-1 and F-A4c (page text);
+   - f4-Q03's F-B1b;
+   - f4-Q10's F-Q10-3, of which the lead runs any part that needs a split read.
+4. **Next.** The same checker checks step 2's drafts, and the paper's appendix C.9 is rebased on main and published.
+
+## Decision 175: the paper's appendix C.9 is public (20:28 UTC)
+
+The paper's branch was rebuilt on main, with its four paper files byte-identical to the checked version and its registry
+row in time order. PR #141 merged at 2026-11-27T20:27:52Z (`982daf4`). Next come the dashboards' third pass (step 1, the
+r3-P42 note, the paper's appendix C.9, and the fix to fourteen entries in fifteen cards), step 2b's amendments and code,
+and the check of step 2.
+
+## Decision 176: a shared Python window (20:40 UTC)
+
+The check of step 2 and the dashboards' third pass used one Python window, from 20:37:01Z, with the long re-decode
+paused. Step 2b was not ready, so the re-decode resumes, and it pauses again when step 2b asks.
+
+## Decision 177: the independent check of step 2 (20:43 UTC)
+
+The check's recomputed numbers match, its screens are clean, and the tuning-pool guard recomputes "pass". It asked for
+corrections of text, table form and order, and every fix is taken before step 2 is published:
+1. **Final versions.** Draft wording comes out, and the unassigned rows point to step 2b (decision 174.3). The
+   name-classes CSV, which was printed first, keeps its hash row, and a rehash row is appended.
+2. **f4-Q06's economy strata** print their readings without estimates.
+3. **Thin families** print no value beside "not computed", in f4-Q06, f4-Q08 and f4-Q11.
+4. **One name.** Every public file calls the re-decode "the long re-decode".
+5. **f4-Q10's positive control** is rerun on the prespecified rule (kept words of the same recordings) and printed, and
+   the departure as first coded is disclosed. The control still passes, so the by-voice rows stand. fig-f4-Q10-filter is
+   drawn, or its absence explained.
+6. **The order of rule G0's checks is stated exactly,** with their times: f4-Q10's control sets were added after a first
+   run, and f4-Q04's check is formal, because its values come from step 1. The hash record gains the check's output row,
+   and f4-Q10's README a "Sets and rule G0" row.
+7. **f4-Q04's CSV headers** drop a wrong interval line. Its cells on the 71 read "not printed (privacy rule; decision
+   166)".
+8. **Minor.** The hash record's time line and a code row are corrected; a stricter measure tag of f4-Q06 is disclosed;
+   f4-Q08's empty term-influence table gets its "not computed" row; and the private needle files of the identifier scan
+   are deleted after the final scan.
+9. **The dashboards' third pass is published:** the hosted page with step 1's panel and the corrected card count, and
+   PR #142 for the public copy, which merged at 2026-11-27T20:51:14Z (`5a8d662`).
+
+## Decision 178: step 2's corrections and step 2b are computed (20:54 UTC)
+
+A Python window from 20:52:12Z to 20:54:06Z served step 2's corrections and step 2b. f4-Q10's positive control on the
+prespecified rule passes. A lookup fault in step 2b's f4-Q01 (its differing forms, section 6) was found before
+publication and fixed; it changed three f4-Q01 rows (EV-PERCEPT, EV-POOLED and the relay sensitivity row), each lower.
+f4-Q03's F-B1b and f4-Q10's F-Q10-3 are computed, and no row needed a split read. Rows whose set failed rule G0 read "not
+printed (privacy rule)". The long re-decode resumes, and the step-2 checker rechecks step 2 and checks step 2b.
+
+## Decision 179: work resumes (2 December, 20:05 UTC)
+
+1. **State found.** Work stopped on 27 November, at about 20:55 UTC, and resumed on 2 December.
+   - The calibration battery's run finished on 30 November, at 12:59:27Z. Its public writers, hashed before any output of
+     the full run, had not been run.
+   - The long re-decode had stopped, part of the way through, at its own start check.
+   - Step 2's text fixes were mostly applied, and step 2b was computed; their hash records and scans were not finished,
+     and step 2b had not been checked.
+2. **The long re-decode is not restarted yet.** Its start check is part of the hashed run code. The lead neither changes
+   nor bypasses it, and the owner is asked.
+3. **Records gathered after a collection lane had been stopped.** Some records of the title-and-description search were
+   gathered after one of its collection lanes had been stopped. Decision 160 had accepted them, which departed from the
+   owner's collection rules; the owner was told on 2 December.
+4. **Now running.** Steps 2 and 2b are finished, the battery's hashed writers are run, and step 3's entries that are
+   ready are computed; then come their checks, the pull requests, the dashboards and the paper.
+
+## Decision 180: the owner's answers of 2 December, and what was lost (2 December, 20:15 UTC)
+
+1. **The owner's answers.** The owner approved an amendment to the long re-decode's start check, and decided that the
+   records of decision 179.3 are not used.
+2. **What was lost:** time only. Every stored result of the long re-decode was verified against its recorded SHA-256.
+3. **The amendment** is disclosed here and recorded in the re-decode's hash record. It changes the start check only, and
+   no decode setting; it was tested before use, and the earlier code is kept.
+4. **The long re-decode resumed** at 20:12:33Z under that amendment. Every other check of the run stays.
+5. **The records of decision 179.3 are set aside, on the owner's decision.** The candidate list for the owner's review
+   and the civilization counts are rebuilt without them, and the public page is corrected if a cell changes.
+6. **The public dashboards** still print the estimates of 27 November and an older name of the re-decode. Both are
+   corrected in a progress pass, built once the re-decode reports a speed.
+
+## Decision 181: steps 2 and 2b are complete; their check (2 December, 20:17 UTC)
+
+1. **f4-Q01's added header line** ("recognizer deletion of hedges not yet bounded", registration 4.1) is confirmed.
+2. **Registered rows not yet assigned** (f4-Q06's T-Q06-1 and its page-base origin narratives; f4-Q03's rule rows of the
+   register lists) run as **step 2c**, under an amendment hashed before any output, where their set passes rule G0;
+   otherwise they read "not printed (privacy rule)". Until then they read "runs as step 2c".
+3. **A set that failed rule G0 is not named in a public file.** Its rows read "not printed (privacy rule)", in general
+   words, in steps 2 and 2b alike.
+4. **Decisions 170 to 181** publish with steps 2 and 2b, in public wording.
+5. **The check** of steps 2 and 2b has four parts (privacy and recoverability; fidelity to the registration and the
+   prespecifications; numbers; wording, hashes and decisions). Each part's findings are tested by a separate sceptic. The
+   fixes are one pass, followed by a recheck of the changed lines.
+
+## Decision 182: the calibration battery (2 December, 20:20 UTC)
+
+Both hashed writers ran unchanged, and every unit, hash and recomputed choice agrees. The one unit that spanned the long
+interruption was simulated again and came out identical. A script added after the run is accepted as a dated, disclosed
+departure: it adds comparisons and a note that the card asks for and the writers left out. The battery publishes as
+deposit 5's addendum 2.
+
+## Decision 183: the dashboards and the channel index (2 December, 20:33 UTC)
+
+The dashboards' progress pass was published by PR #143, merged at 2026-12-02T20:31:42Z (`ed4b243`). The channel index's
+civilization counts are rebuilt without the records of decision 179.3, and its page now prints the hashes of the files as
+they are stored (PR #144).
+
+## Decision 184: the owner's order of 2 December (20:37 UTC)
+
+The owner asked to complete the current analysis and the download, to update the paper, to leave later steps aside, and
+to spend no more effort on verification.
+1. **No further check is started.** The checks of steps 2 and 2b, the battery and the channel index were stopped before
+   they were complete. What they had already found is corrected where it concerns privacy or an error of fact, in one
+   pass that was not itself checked. Each publication says what was and was not independently checked. This supersedes
+   decision 181.5.
+2. **Published now:** steps 2 and 2b, the battery (addendum 2), and step 3's entries that were being computed: f4-Q07
+   without its slopes, f4-Q12 and f4-Q13.
+3. **Not run in this round:** f4-Q07's slopes; f4-Q09; f4-Q01's by-voice rows and f4-Q10's primary, which need the long
+   re-decode; the rows of decision 181.2; f4-Q05a, f4-Q05b and U11's arm; and the later acts of f4-Q18 to f4-Q20. Their
+   registrations stand. This supersedes decision 181.2's plan.
+4. **The download is complete:** all 2,681 recordings of the latest-50+ batch are on Drive, counted once per recording.
 
 > No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these
 > recordings and how the creators present it.

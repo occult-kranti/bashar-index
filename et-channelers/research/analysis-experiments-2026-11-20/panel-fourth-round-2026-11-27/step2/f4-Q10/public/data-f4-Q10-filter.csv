@@ -1,0 +1,21 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q10, part 1 only: the filter rule (recognized words placed in 1-s blocks flagged as no nucleus, digital silence or near the floor, or sustained voiced tone, instrument-like tone or music-like sound). Acoustic block statistics describe the sound of the recordings, never a speaker's state or a source; no person listened. Parts 2 and 3 and the primary are not computed in this round (they need the long re-decode).
+# The positive control compares the inserted thanks words with the kept words of the same recordings, as prespecified; a first coding compared them with every kept word of the creator's recordings, a departure found by the independent check and corrected (decision 177).
+# Made 2026-12-02T20:42:26Z (UTC, from the clock) by the step-2 publication code.
+# Share differences: margin 5 points; no named direction.
+row,status,creators,estimate,low,high,reading,claimed_share,own_share
+"positive control: inserted thanks words minus the kept words of the same recordings, flagged share (thanks words 0.280; kept words 0.194)",computed,60 to 69,0.086,0.045,0.127,passes,,
+negative control: flagged share of words in blocks with 4 or more nuclei,computed,60 or more of the 71,0.001,0.001,0.001,described,,
+"flagged share, claimed minus own (any clause)",computed,40 to 49,0.004,-0.002,0.010,equal to the own voice within the margin (accounted for),0.043,0.039
+"flagged share, claimed minus own (no nucleus)",computed,40 to 49,0.002,-0.003,0.007,described,0.033,0.030
+"flagged share, claimed minus own (digital silence or near the floor)",computed,40 to 49,0.003,0.000,0.006,described,0.015,0.012
+"flagged share, claimed minus own (sustained voiced tone, instrument-like tone or music-like sound)",computed,40 to 49,0.000,0.000,0.001,described,0.001,0.001
+F-Q10-3 (word-counting contrasts with and without flagged words),runs as step 2b (decision 174.3),,,,,,,
+words within 2 s of vocalisation frames,"not computed (an input to f4-Q15, class c)",,,,,,,
+"the primary, part 2 and part 3",not computed in this round (they need the long re-decode; part 3 also the package ruling),,,,,,,

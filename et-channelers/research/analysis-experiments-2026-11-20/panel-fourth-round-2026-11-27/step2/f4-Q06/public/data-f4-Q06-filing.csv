@@ -1,0 +1,19 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q06: authority placement and discernment, by voice. Families are named by what is said, never as a reply or a sign of anything. Margin log 0.223 (0.80 to 1.25); no direction is named.
+# Made 2026-12-02T20:42:25Z (UTC, from the clock) by the step-2 publication code.
+# F-A5b: per self-described mode (deposit 3's L10), the creator-balanced share of its cues in claimed-voice units against own-voice or no-side units; described.
+mode,status,creators,share_in_claimed_voice_units,low,high
+MODE-CONSCIOUS,not computed (too few terms or creators),,,,
+MODE-DICTATION,not computed (too few terms or creators),,,,
+MODE-HIGHERSELF,computed,20 to 29,0.503,0.362,0.644
+MODE-LIGHTLANG,not computed (too few terms or creators),,,,
+MODE-READALOUD,not computed (too few terms or creators),,,,
+MODE-RECITATION,not computed (too few terms or creators),,,,
+MODE-RELAY,computed,30 to 39,0.714,0.601,0.827
+MODE-TRANCE,not computed (too few terms or creators),,,,

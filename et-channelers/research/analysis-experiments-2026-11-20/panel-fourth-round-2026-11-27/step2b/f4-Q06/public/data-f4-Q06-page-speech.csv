@@ -1,0 +1,14 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. Model-coded labels, where any are named, are not checked by a person; agreement, never accuracy.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# A second description on a disjoint set: the 48 development creators (primary row); the published 23 as the published reference where main prints them; the 71 described only, and their values not printed where main prints no 23 value (decision 166). Never 'replication' or 'confirmed'.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# F-A4c (r3-P50's design): LR = log(mean page rate / mean speech rate) over the creators it reads, minus the median LR of 200 matched placebo families (r3-P42's generator on the 48's speech, canonical order, decision 154); the band is the central 90% of LR minus each placebo LR, its Monte Carlo spread over 10 reseeded draw sets beside it. Page text counts each distinct title and description line once per creator. Readings against margin 0.223: 'page denser than speech', 'speech denser than page', 'within the margin (B)', 'undetermined'.
+# Made 2026-12-02T20:41:57Z (UTC, from the clock) by the step-2b publication code.
+family,creators,placebo_adjusted_log_ratio,band_low,band_high,margin,reading,band_monte_carlo_spread,the_71
+INNER-DIR,,,,,,not printed (privacy rule),,
+OUTER-DIR,,,,,,not printed (privacy rule),,
+LISTENER-AUTH,,,,,,not printed (privacy rule),,
+FILTER,,,,,,not computed (too few terms or creators),,
+AUTONOMY,,,,,,not computed (too few terms or creators),,

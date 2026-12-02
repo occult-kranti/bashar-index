@@ -1,0 +1,18 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q08: grounds of knowledge and the two idioms, by voice. et's trope condition binds; the window exclusion is incomplete while r3-P54's carrier list waits for the owner's ethics act. Contact repertoires are personal disclosures, read only as aggregates over 5 or more creators, with no examples.
+# Made 2026-12-02T20:42:25Z (UTC, from the clock) by the step-2 publication code.
+# F-B2a: rate per 10,000 tokens in each voice (creator-balanced, 90% t interval) with the family's matched-placebo band per voice, and the claimed-over-own log rate ratio (described).
+family,status,creators_with_hit,terms_used_by_5,claimed_rate_per_10000,claimed_low,claimed_high,claimed_placebo_band,own_rate_per_10000,own_low,own_high,own_placebo_band,log_ratio,ratio_low,ratio_high,ratio_reading
+TRADITION,computed,30 to 39,ancient wisdom; scripture; esoteric tradition; passed down; the ancestors and elders,1.888,0.812,2.965,0.475 to 2.398,1.836,0.931,2.740,0.448 to 2.792,0.286,-0.028,0.600,undetermined
+SCIENCE,computed,40 to 49,quantum; physics; particles and cells; genetics (bare words); the brain; science (bare words); waves and resonance,11.195,7.659,14.731,2.046 to 7.926,7.058,3.930,10.185,1.960 to 7.793,0.748,0.388,1.108,"more than the own voice, beyond the margin"
+EXPERIENCE,not computed (too few terms or creators),,,,,,,,,,,,,,
+TECHNO,not computed (too few terms or creators),,,,,,,,,,,,,,
+LINEAGE,computed,30 to 39,5,1.929,1.213,2.645,0.667 to 3.020,1.759,0.974,2.545,0.660 to 3.382,0.201,-0.123,0.525,undetermined
+INVOKED,not computed (too few terms or creators),,,,,,,,,,,,,,
+REJECT,not computed (too few terms or creators),,,,,,,,,,,,,,

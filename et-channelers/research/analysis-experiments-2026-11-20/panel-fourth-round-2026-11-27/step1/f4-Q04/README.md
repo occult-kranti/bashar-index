@@ -36,8 +36,8 @@ moved to step 2 (decision 166); no step-1 row reads it.
 **The within-creator log ratio of mention rates, class-1 years over family A** (per year of each class; the creator's
 tokens cancel), on the 48 creators naming both (5 to 9 of the 48): **-0.845, 90% crossed-bootstrap interval -2.246 to
 0.023: undetermined.** With Holm across families A and B (r3-P40's 95%-first rule): undetermined. The 71's estimate is
-not printed (decision 166: main prints no 23-creator contrast, so the 71's estimate beside the 48's would give the 23's
-part). A primary beyond the margin would also need the named control row (corrected class 3) on the same side; the
+not printed (privacy rule; decision 166).
+A primary beyond the margin would also need the named control row (corrected class 3) on the same side; the
 primary is undetermined, so that rule is not engaged. The B wording ("named about as often as the control years; this roster was not observed when the dates passed")
 does not apply: the interval crosses the margin. The published 23 printed no such contrast (r3-P40's contrasts were
 cue-share differences, all not computed); its timeline is the reference (F-C3b).
