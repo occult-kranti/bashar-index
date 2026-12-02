@@ -1,10 +1,10 @@
 order,row,status,estimate
 1,Step 0,"done: addendum 1 published (PR #135, 17:40 UTC)",done
 2,Step 1,"done: label-free list counts on the 48, published (PR #140, 20:17 UTC)",done
-3,Step 2,by-voice rows; in check; f4-Q01's and f4-Q10's primaries wait for the GPU re-decode,public about 22:00–23:00 UTC on 27 Nov
-4,r3-P30 version 2's battery,card registered in addendum 1 (PR #135); battery running,about 30 Nov
-5,Step 3,prespecified,30 Nov–1 Dec
-6,Step 4,acoustic entries; prespecified,1–2 Dec
-7,Dashboards and paper,,about 2 Dec
+3,Step 2,"by-voice rows, with step 2b's remaining rows; computed, corrections being checked; f4-Q01's and f4-Q10's primaries wait for the GPU re-decode",about 3 Dec
+4,r3-P30 version 2's battery,"card registered in addendum 1 (PR #135); run finished on 30 Nov, 12:59 UTC; results not yet published",about 3 Dec
+5,Step 3,being computed; f4-Q07's slopes and f4-Q09 wait for the battery's publication,3–5 Dec
+6,Step 4,acoustic entries; prespecified; they start after the GPU re-decode,about 6–8 Dec
+7,Dashboards and paper,dashboards with each publication; the paper's next appendix after step 2,3–6 Dec
 8,f4-Q19's windows,,mature in January 2027
-9,GPU re-decode,"C2: 1,284 of 1,284 done, 4 not transcribed; C1 (the teacher pass): 103 of 1,284 at 20:36 UTC on 27 Nov 2026; paused since 20:36 UTC for the steps' compute (progress file read at 20:37 UTC on 27 Nov 2026)",about 29 Nov 08:30 UTC
+9,GPU re-decode,"first phase: 1,284 of 1,284 done, 4 not transcribed; second phase (the larger model): 308 of 1,284 at 00:50 UTC on 30 Nov 2026 (progress file read at 20:19 UTC on 2 Dec 2026); it did not run from 28 Nov to 2 Dec 2026, apart from a short spell on 30 Nov, and runs again since 2 Dec, 20:12 UTC","about 4 Dec 05:00 UTC at its usual speed, if nothing interrupts it (the lead's estimate)"
