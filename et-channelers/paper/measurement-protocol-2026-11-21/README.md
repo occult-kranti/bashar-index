@@ -657,7 +657,7 @@ every numeral the new text prints is copied from a public file of the research f
   C.1 the panel, C.2 the deposits, C.3 margins, readings, intervals, tiers and multiplicity, C.4 step 1, C.5 steps 2 to
   5, C.6 the audio entries and the audio addendum (since phase 3), C.7 the new-files round (since 2026-11-27), C.8 the
   fourth panel's programme (since 2026-11-27), C.9 the fourth panel's deposits and step 0 (since 2026-11-27, evening),
-  C.10 the novelty wordings, C.11 limitations.
+  C.10 the fourth panel's runs (since 2026-12-02), C.11 the novelty wordings, C.12 limitations.
   Appendix D is the paper checklist.
 - **Phase 1 (16:40 to 16:55 UTC).** Section 8, Appendix C with step 1 and the novelty wordings whose newly named works
   passed the bibliography check, `refs-programme.bib`, and the programme paragraph of Section 9.
@@ -770,3 +770,63 @@ no number macro, generated file or builder changed.
   rebuilt the published 11; F6 reads "not computed in step 0"; f4-Q19's return column needs later transcripts (the
   owner's act); the card's class is named "precision-weighted"; and only f4-Q07's expected decidability is printed.
   Rebuilt and checked again; the build state above still holds.
+
+## The fourth panel's runs, stage 1 (2026-12-02, from 20:39 UTC)
+
+Made after the fourth panel's step 1 (pull request 140) and the correction note to r3-P42 (pull request 139) were
+published, from main's public files only (at origin/main `ed4b243`: `panel-fourth-round-2026-11-27/step1/` with its four
+entry folders, `panel-fourth-round-2026-11-27/lead-decisions.md`, and
+`panel-third-round-2026-11-22/step2/r3-P42/README.md`). Appendix C gains C.10, the fourth panel's runs, with step 1: what
+it shows, what was run and on whom (the 48 as a second description on a disjoint set, the published 23 as the published
+reference, the 71 described only), one table of each entry's registered primary (`tab:panel4-step1`), the rows described
+only under decision 129.9, what is not printed, the corrections after the independent check, and what step 1 can and
+cannot say. C.9's commented step-1 placeholder is gone; comments in C.10, Section 8 and Section 9 marked "SLOT" hold the
+places of step 2 and 2b, the battery and step 3, of which nothing is printed. r3-P42's correction (decision 154) is stated
+at its row of Table `tab:panel3-step2`, in C.5's step-2 notes and in C.9. C.8 and the caption of `tab:panel4-primaries` no
+longer say that nothing has run. Section 8's pointer clauses to the fourth panel become three sentences with step 1's
+outcome, and Section 9 gains two sentences. The novelty wordings and the programme's limitations become C.11 and C.12. No
+work is cited; every numeral is copied from those files; no withheld value, fold or half value or list form is printed; no
+number macro, generated file or builder changed.
+- **Build state.** `bash build.sh` (typeset only): 100 pages (98 before); no LaTeX error, no undefined reference, citation
+  or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their column. The
+  main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing citation, no
+  undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no placeholder in the
+  PDF. No independent check of this stage has run yet.
+
+## The fourth panel's runs, stage 2 (2026-12-02; clock at the first build: 20:51 UTC)
+
+Made from the files of pull request 145 (commit `f431374`: `panel-fourth-round-2026-11-27/step2/`, `step2b/`,
+`deposits/deposit-5/addendum-2/`, `lead-decisions.md` to decision 184, and `step1/README.md` with its correction of 2
+December), read before its merge. C.10 gains steps 2 and 2b (`tab:panel4-step2`, with the rows described only), r3-P30
+version 2's battery (`tab:panel4-battery`; no earlier interval changes), the list of what is not computed in this round
+(decision 184) and, in the files' words, what was and was not independently checked. Step 1's closing paragraph takes the
+correction of 2 December (r3-P50's shift row). C.9's guard sentence no longer names a row (decision 181.3) and says that
+the battery has run. Section 8's and Section 9's sentences on the fourth panel are rewritten for the outcome so far; the
+abstract and the conclusion name no outcome of the fourth panel and are unchanged. The step-3 slot stayed a comment until
+stage 3 (below). No work is cited;
+every numeral is copied from those files; no number macro, generated file or builder changed.
+- **Build state.** `bash build.sh` (typeset only): 102 pages (100 before); no LaTeX error, no undefined reference,
+  citation or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their
+  column. The main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing
+  citation, no undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no
+  placeholder in the PDF. No independent check of this stage has run.
+
+## The fourth panel's runs, stage 3 (2026-12-02; clock at the first build: 20:58 UTC)
+
+Made from the public files of step 3's pull request (`panel-fourth-round-2026-11-27/step3/`: the index, the READMEs of
+f4-Q07, f4-Q12 and f4-Q13, and f4-Q12's CSV files), read before its merge. With it C.10 holds step 1, steps 2 and 2b, the
+calibration battery (deposit 5's addendum 2), step 3 (f4-Q12's primary and described rows; f4-Q07's primary and funnel
+without slopes; f4-Q13 not computed), what is not computed in this round (decision 184 and step 3's files; f4-Q02's nine
+label-based reruns among them) and what was checked. Section 8 says that two primaries read in a direction (r3-P50's shift
+vocabulary, f4-Q12's platform frame) and that they are descriptions; Section 9 says what was not checked. The abstract and
+the conclusion are unchanged. No slot is left.
+- **What was and was not checked.** Step 1 had an independent check and a recheck. Step 2 had one independent check, and a
+  second check, of steps 2 and 2b together, was stopped at the owner's request after part of it; step 2b and the battery had
+  no completed independent check, and step 3 none, at the owner's request. Stages 1 to 3 of this paper update had no
+  independent check; a script compared the numerals of the new C.10 text with the public files, and the build and the paper
+  check ran.
+- **Build state.** `bash build.sh` (typeset only): 103 pages (102 before); no LaTeX error, no undefined reference,
+  citation or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their
+  column. The main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing
+  citation, no undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no
+  placeholder in the PDF.
