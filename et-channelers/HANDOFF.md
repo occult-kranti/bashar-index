@@ -7,11 +7,11 @@ Written 2026-11-27 at 19:13 UTC (from `date -u`). The latest-20 download goal is
 - the exploratory release;
 - the third-round panel's programme, its steps 0 to 5 and its audio entries;
 - the new-files round;
-- the fourth panel's programme, its deposits 5a and 5 and addendum 1, all before any count;
+- the fourth panel's programme, its deposits 5a and 5 and addendum 1, all before any count, and its runs: steps 1, 2, 2b and 3 and the calibration battery (PRs #140, #145 and #146; 2 December);
 - the working paper's Appendices C.6 to C.8;
 - the updated dashboards.
 
-The fourth panel's step 1 and the GPU re-decode are under way. The latest-50+ download has finished. Its transcription was stopped by the owner and stays stopped.
+The GPU re-decode runs in the background; what is not run in this round is listed in the fourth panel's decision 184. The latest-50+ download has finished. Its transcription was stopped by the owner and stays stopped.
 
 Read these files for the current state:
 

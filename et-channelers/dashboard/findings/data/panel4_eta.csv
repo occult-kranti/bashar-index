@@ -1,10 +1,10 @@
 order,row,status,estimate
 1,Step 0,"done: addendum 1 published (PR #135, 17:40 UTC)",done
 2,Step 1,"done: label-free list counts on the 48, published (PR #140, 20:17 UTC)",done
-3,Step 2,"by-voice rows, with step 2b's remaining rows; computed, corrections being checked; f4-Q01's and f4-Q10's primaries wait for the GPU re-decode",about 3 Dec
-4,r3-P30 version 2's battery,"card registered in addendum 1 (PR #135); run finished on 30 Nov, 12:59 UTC; results not yet published",about 3 Dec
-5,Step 3,being computed; f4-Q07's slopes and f4-Q09 wait for the battery's publication,3–5 Dec
-6,Step 4,acoustic entries; prespecified; they start after the GPU re-decode,about 6–8 Dec
-7,Dashboards and paper,dashboards with each publication; the paper's next appendix after step 2,3–6 Dec
+3,Steps 2 and 2b,"done: by-voice and label-based rows, published (PR #145, 2 Dec, 20:58 UTC); f4-Q01's by-voice rows and f4-Q10's primary are not computed in this round",done
+4,r3-P30 version 2's battery,"done: run finished on 30 Nov, 12:59 UTC; published as addendum 2 (PR #145, 2 Dec, 20:58 UTC)",done
+5,Step 3,"done: f4-Q07 without its slopes and f4-Q12, published (PR #146, 2 Dec, 21:07 UTC); f4-Q07's slopes, f4-Q09 and f4-Q13 are not computed in this round",done
+6,Step 4,"acoustic entries (f4-Q05a, f4-Q05b, U11's arm); prespecified; not run in this round",no date
+7,Dashboards and paper,this pass; the paper's appendix C.10 (PR #147),2 Dec
 8,f4-Q19's windows,,mature in January 2027
-9,GPU re-decode,"first phase: 1,284 of 1,284 done, 4 not transcribed; second phase (the larger model): 308 of 1,284 at 00:50 UTC on 30 Nov 2026 (progress file read at 20:19 UTC on 2 Dec 2026); it did not run from 28 Nov to 2 Dec 2026, apart from a short spell on 30 Nov, and runs again since 2 Dec, 20:12 UTC","about 4 Dec 05:00 UTC at its usual speed, if nothing interrupts it (the lead's estimate)"
+9,GPU re-decode,"first phase: 1,284 of 1,284 done, 4 not transcribed; second phase (the larger model): 316 of 1,284 at 21:06 UTC on 2 Dec 2026 (progress file read at 21:11 UTC on 2 Dec 2026); it did not run from 28 Nov to 2 Dec 2026, apart from a short spell on 30 Nov, and runs again since 2 Dec, 20:12 UTC","about 8 Dec 07:49 UTC at its speed since 2 Dec (3.2 times real time; the progress file's estimate), about 4 Dec 05:00 UTC at 27 Nov's speed; nothing published in this round waits for it"

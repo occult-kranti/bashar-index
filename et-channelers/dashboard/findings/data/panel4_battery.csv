@@ -1,0 +1,19 @@
+order,cell,choice,earlier
+1,A_log_ratio,5 to 8: re_hksj_floor; 9 to 71: re_hksj,5 to 8: re_hksj_floor; 12 to 18: re_hksj; 23: re_hksj_floor (flagged); 30: re_hksj; 40: re_hksj_floor; 50: re_hksj; 71: two_stage (flagged)
+2,B_share_difference,5 to 23: t_cm; 29: hl; 30: t_cm; 39 to 71: hl,5 to 8: t_cm; 12: hl; 18: t_cm; 23: hl; 30: t_cm (flagged); 40: hl; 50: re_hksj_floor; 71: re_dl
+3,B1_share_one_recording,5 to 71: t_cm,5: boot_t; 8 to 71: t_cm
+4,C_standardised,5: hl; 8: two_stage; 9 to 11: two_stage (none holds); 12 to 14: two_stage; 18 to 23: boot_t; 29: t_cm; 30: boot_t; 39 to 71: t_cm,5: t_cm (flagged); 8: hl (flagged); 12: two_stage (flagged); 18: two_stage; 23: boot_t; 30 to 71: t_cm
+5,D_superiority,5: t_cm (none holds); 8: hl; 9: t_cm (none holds); 10 to 11: hl (none holds); 12: t_cm (none holds); 14 to 60: two_stage (none holds); 67 to 71: two_stage,5: re_hksj_floor (flagged); 8: hl (flagged); 12 to 18: t_cm (flagged); 23 to 40: two_stage (flagged); 50: re_hksj_floor (flagged); 71: two_stage
+6,E_rank_correlation,5 to 71: t_cm,5 to 71: t_cm
+7,F_slope,5 to 8: hl (none holds); 9 to 30: t_cm (none holds); 39 to 40: boot_t (none holds); 48 to 71: boot_t,5 to 8: hl (flagged); 12 to 23: t_cm (flagged); 30 to 50: boot_t (flagged); 71: boot_t
+8,G_few_recordings,5: re_hksj (none holds); 8 to 71: t_cm,5: boot_t; 8: hl; 12 to 71: t_cm
+9,H_rare_counts,5 to 71: t_cm,5: hl; 8 to 71: t_cm
+10,F_slope_pw_s30,5 to 71: t_cm,no r3-P30 class
+11,F_slope_pw_s365,5: re_hksj_floor (none holds); 8 to 11: t_cm (none holds); 12 to 71: t_cm,no r3-P30 class
+12,F_slope_pw_s3650,5: re_hksj_floor (none holds); 8 to 14: re_hksj; 18 to 71: t_cm,no r3-P30 class
+13,K_kappa_diff,5 to 18: jack_t; 19: jack_t (none holds); 20: jack_t; 22: jack_t (none holds); 23 to 40: jack_t; 48 to 59: kb_basic; 60 to 70: kb_pct; 71: kb_basic,no r3-P30 class
+14,K_kappa_single,5: kb_t (none holds); 8: jack_t (none holds); 9 to 10: kb_t (none holds); 11: jack_t (none holds); 12 to 23: kb_t (none holds); 29 to 40: kb_t; 48 to 71: kb_bca,no r3-P30 class
+15,C_standardised_xfit,5: t_cm; 8 to 19: two_stage; 20 to 71: t_cm,no r3-P30 class
+16,P_paired_persistence,5 to 18: t_cm; 19 to 20: t_cm (none holds); 22 to 29: t_cm; 30: t_cm (none holds); 39 to 49: t_cm; 50 to 59: t_cm (none holds); 60 to 71: t_cm,no r3-P30 class
+17,I_icc_cons,5 to 71: kb_pct (none holds),no r3-P30 class
+18,I_icc_abs,5 to 71: kb_pct (none holds),no r3-P30 class

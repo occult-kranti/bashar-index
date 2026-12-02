@@ -41,7 +41,7 @@ Published since 21 November:
   transcribed. It uses label-free measures only and makes no model call. Of its 102 rows, 23 persist, none shifts, 65
   are undetermined and 14 are not computed or not printed. It is descriptive: not a confirmation and not a
   fresh-creator wave. [Round](new-files-round-2026-11-26/README.md)
-- **The fourth panel** (27 November). Nothing in it has been counted yet.
+- **The fourth panel** (27 November to 2 December). Programme, deposits, step 0 and the runs of this round.
   - The programme ([PR #127](https://github.com/occult-kranti/bashar-index/pull/127)) comes from eight model-agent
     members (not people). They read three literature and documentary reviews and deliberated in three moderated rounds.
     It sets five tier-A layered research questions and twenty entries, f4-Q01 to f4-Q20, under the lead's decisions 125
@@ -54,36 +54,44 @@ Published since 21 November:
   - Addendum 1 ([PR #135](https://github.com/occult-kranti/bashar-index/pull/135)) is step 0, outcome-free, under
     decisions 142 to 155. It holds decision 129.6's privacy guard (pass or fail for each by-voice row), the
     reproductions R1 to R13, the feasibility tables F1 to F6 and the card for r3-P30 version 2 (the calibration
-    battery, registered and not run).
+    battery, run since: addendum 2).
+  - Step 1 ([PR #140](https://github.com/occult-kranti/bashar-index/pull/140)): label-free list counts on the 48, decisions 156 to 169. One primary row reads in a
+    direction (r3-P50's shift vocabulary, page denser than speech); no other primary does.
+  - Steps 2 and 2b ([PR #145](https://github.com/occult-kranti/bashar-index/pull/145)): the by-voice and label-based rows, decisions 170 to 184. No primary reads
+    beyond a margin.
+  - Addendum 2 ([PR #145](https://github.com/occult-kranti/bashar-index/pull/145)): the calibration battery for interval methods. No method holds at 115 of its 450
+    rows of cell and count.
+  - Step 3 ([PR #146](https://github.com/occult-kranti/bashar-index/pull/146)): f4-Q07's primary (without its slopes) is undetermined; f4-Q12's reads "less than the
+    reference, beyond the margin", a description and never a finding; f4-Q13 is not computed in this round.
+  - What was checked: step 1 and step 2 had an independent check. A second check, of steps 2 and 2b, and the battery's
+    check were stopped at the owner's request after part of them; step 2b, the battery and step 3 had no completed one.
 
-  [Programme](panel-fourth-round-2026-11-27/programme.md) · [Decisions 125 to 155](panel-fourth-round-2026-11-27/lead-decisions.md) ·
+  [Programme](panel-fourth-round-2026-11-27/programme.md) · [Decisions 125 to 184](panel-fourth-round-2026-11-27/lead-decisions.md) ·
   [Deposit 5a](panel-fourth-round-2026-11-27/deposits/deposit-5a/README.md) · [Deposit 5](panel-fourth-round-2026-11-27/deposits/deposit-5/README.md) ·
-  [Addendum 1](panel-fourth-round-2026-11-27/deposits/deposit-5/addendum-1/README.md)
+  [Addendum 1](panel-fourth-round-2026-11-27/deposits/deposit-5/addendum-1/README.md) ·
+  [Addendum 2](panel-fourth-round-2026-11-27/deposits/deposit-5/addendum-2/README.md) · [Step 1](panel-fourth-round-2026-11-27/step1/README.md) ·
+  [Step 2](panel-fourth-round-2026-11-27/step2/README.md) · [Step 2b](panel-fourth-round-2026-11-27/step2b/README.md) ·
+  [Step 3](panel-fourth-round-2026-11-27/step3/README.md)
 - **Corrections** (27 November). How the gate sample G was drawn (decision 134, PR #128), and a dated note on the stored
   hashes of deposit 2's files (PR #130). Neither changes a number, a reading or a registered rule.
 - **The working paper.** Appendix C.6 covers the audio entries and the audio addendum (PR #123), C.7 the new-files round
-  (PR #126) and C.8 the fourth panel's programme (PR #132). The paper is 95 pages. It is not to be submitted before an
+  (PR #126), C.8 the fourth panel's programme (PR #132), C.9 its deposits and step 0 (PR #141) and C.10 its runs
+  (PR #147). The paper is 103 pages. It is not to be submitted before an
   ethics or exemption determination exists. [Paper](../../paper/measurement-protocol-2026-11-21/README.md)
 - **The dashboards.** The findings dashboard has tabs for the exploratory round, the third-round panel, the new-files
-  round and the fourth panel, brought up to addendum 1 (PRs #111, #116, #119, #122, #125, #131, #134 and #136). The last
+  round and the fourth panel, brought up to step 3 (PRs #111 to #143, and the pass of 2 December after PR #147). The last
   tab has a run-status table of the lead's estimates. The channel index now lists the ET civilizations that
   channellers say they channel (PR #137).
   [Findings dashboard](https://occult-kranti.github.io/bashar-index/et-channelers/dashboard/findings/) ·
   [Its README](../../dashboard/findings/README.md) · [All dashboards](https://occult-kranti.github.io/bashar-index/dashboards/)
 
-**Under way.** The fourth panel's step 1 (label-free list counts on the 48 development creators) and the GPU re-decode.
-The findings dashboard's run-status table shows the re-decode's state.
+**Under way.** The GPU re-decode, in the background; the findings dashboard's run-status table shows its state. Nothing
+published so far waits for it.
 
-**Next, in order.**
-
-1. Step 1's publication.
-2. Step 2, the by-voice rows that pass the guard.
-3. r3-P30 version 2's calibration battery.
-4. The end of the GPU re-decode. f4-Q10's later parts and f4-Q05a's battery wait for it.
-5. Step 3 (f4-Q07, f4-Q12, f4-Q09 and f4-Q13), then step 4 (the acoustic readings, one heavy job at a time). Each
-   entry's prespecification is hashed before its outputs are read.
-6. The dashboards after each publication, and the paper's next appendix.
-7. f4-Q19's forecast windows, which mature in January 2027.
+**Not run in this round** (decision 184, after the owner's order of 2 December; the registrations stand): f4-Q07's
+slopes, f4-Q09, f4-Q13, f4-Q01's by-voice rows and f4-Q10's primary (which need the re-decode), f4-Q02's label-based
+reruns, f4-Q05a, f4-Q05b and U11's arm, and the later acts of f4-Q18 to f4-Q20. f4-Q19's forecast windows mature in
+January 2027.
 
 The status of 21 November follows as history.
 
