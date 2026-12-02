@@ -1,0 +1,16 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5), part (a), session order: model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. RX cues are rule-based. Agreement, never accuracy.
+# Fixed rules with no data-tuned part; one description on all eligible creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# Where the platform frame sits: the share of platform-frame time between the first and the last claimed-voice unit, observed minus its within-recording block-permutation expectation, claimed-voice recordings minus the own-voice-talk reference cut by the same rules (position-matched). Margin 5 points; no direction named.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:55:53Z (UTC, from the clock).
+row,kind,creators,estimate,interval_90,margin,reading,r3_P30_version_2,account_cell
+primary,primary,10 to 19,-0.336,"[-0.575, -0.096]",-0.05 to +0.05,"less than the reference, beyond the margin",not computed in this round (it follows the calibration run's publication),general-talk-shape account: forbids the primary beyond the margin; mark: miss
+template-marked recordings excluded,channel-template row,not printed (privacy rule),not printed (privacy rule),,-0.05 to +0.05,not printed (privacy rule),,channel-template account (doc): forbids an order beyond the null once template-marked recordings are excluded; mark: not readable
+platform frame by asks only,"sensitivity, described",10 to 19,reading only,,-0.05 to +0.05,"less than the reference, beyond the margin",,
+platform frame by J3 cues only,"sensitivity, described",not printed (privacy rule),not printed (privacy rule),,-0.05 to +0.05,not printed (privacy rule),,
+format stratum: solo,"sensitivity, described",not printed (privacy rule),not printed (privacy rule),,-0.05 to +0.05,not printed (privacy rule),,
+format stratum: not solo,"sensitivity, described",not printed (privacy rule),not printed (privacy rule),,-0.05 to +0.05,not printed (privacy rule),,

@@ -1,0 +1,15 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-Q07-1. Creator-balanced share of a creator's statements in each rule class (R resolvable as worded and M mixed, merged: an observable public predicate; NE energetic predicate; NU no closed window; NX other). Creators: 40 to 49.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:41Z (UTC, from the clock).
+panel,rule_class,share,interval_90
+contact class (pooled),an observable public predicate (R or M),0.041,"[0.010, 0.072]"
+contact class (pooled),NE,0.037,"[0.015, 0.059]"
+contact class (pooled),NU,0.784,"[0.711, 0.857]"
+contact class (pooled),NX,0.138,"[0.090, 0.187]"
+world event,every class,not printed (privacy rule),

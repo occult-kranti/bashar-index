@@ -1,0 +1,20 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5), part (a), session order: model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. RX cues are rule-based. Agreement, never accuracy.
+# Fixed rules with no data-tuned part; one description on all eligible creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# T-E1b. Creator-balanced share of claimed-voice recordings whose phase order by first occurrence is the named one (P preparation, M message, R return, F platform frame; non-speech left out); the central 90% of the same share under 1,000 block permutations.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:55:54Z (UTC, from the clock).
+order,share,permutation_band_90
+P-M-R-F,0.198,"[0.000, 0.050]"
+P-M-F-R,pooled for privacy into other orders,
+P-M-R,0.300,"[0.008, 0.092]"
+P-M-F,0.000,"[0.000, 0.000]"
+M-R-F,pooled for privacy into other orders,
+M-R,0.128,"[0.038, 0.106]"
+P-M,pooled for privacy into other orders,
+M-F,0.000,"[0.000, 0.000]"
+M,pooled for privacy into other orders,
+other orders (pooled named orders included),0.374,

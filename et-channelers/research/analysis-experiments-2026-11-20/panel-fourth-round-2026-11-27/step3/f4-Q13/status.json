@@ -1,0 +1,19 @@
+{
+ "entry": "f4-Q13",
+ "step": "fourth panel, step 3 (registration 3.3)",
+ "status": "Exploratory; not a test of H1-H10.",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "made_utc": "2026-12-02T20:55:31Z",
+ "tier": "none (a calibration act); not computed in this round (its inputs cannot be opened in this step)",
+ "prespecification": {
+  "file": "private/prespec.md (kept privately)",
+  "sha256": "5817598e15d16d690ce4acb1e29e040b5c898d12d7b8b95111fce8dfcbb5b520",
+  "hashed_utc": "2026-11-27T19:52:48Z"
+ },
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "dd8dde668d800abc512eb34f3c20f756bd124d85cc20f5d28186b62db0f3ef13"
+ }
+}

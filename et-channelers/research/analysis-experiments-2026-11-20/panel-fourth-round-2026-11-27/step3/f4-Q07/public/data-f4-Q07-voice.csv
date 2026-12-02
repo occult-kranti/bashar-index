@@ -1,0 +1,17 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-C1c. Within creator, the claimed-voice share retained at each step minus the own-voice share; creators with 5 or more forward statements in each voice (a statement's voice: the side holding more than half of its words; voice labels model-coded, the voice prompts developed on the 48). Margin 5 points; only step 2 carries reading words. r3-P30 version 2: not computed in this round (it follows the calibration run's publication).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:41Z (UTC, from the clock).
+voice_form,step,creators,claimed_minus_own,interval_90,reading,account_cell
+first-person claimed voice,steps 2 to 7,not printed (privacy rule),not printed (privacy rule),,not printed (privacy rule),sceptic's expectation: forbids a claimed-minus-own retained share at step 2 whose interval lies wholly above -0.05; mark: not readable
+first-person and reported claimed voice pooled (sensitivity row; no account mark),2. Bounded window,20 to 29,-0.004,"[-0.079, 0.071]",undetermined,
+first-person and reported claimed voice pooled (sensitivity row; no account mark),3. Explicit absolute window,20 to 29,-0.028,"[-0.054, -0.001]",described,
+first-person and reported claimed voice pooled (sensitivity row; no account mark),4. Named observable outcome,20 to 29,not printed (privacy rule),,not printed (privacy rule),
+first-person and reported claimed voice pooled (sensitivity row; no account mark),5. No conditional flag,20 to 29,not printed (privacy rule),,not printed (privacy rule),
+first-person and reported claimed voice pooled (sensitivity row; no account mark),6. No date-refusal flag,20 to 29,not printed (privacy rule),,not printed (privacy rule),
+first-person and reported claimed voice pooled (sensitivity row; no account mark),7. No energetic predicate,20 to 29,not printed (privacy rule),,not printed (privacy rule),
