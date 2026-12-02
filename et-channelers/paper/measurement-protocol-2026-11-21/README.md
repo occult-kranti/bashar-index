@@ -802,11 +802,31 @@ version 2's battery (`tab:panel4-battery`; no earlier interval changes), the lis
 (decision 184) and, in the files' words, what was and was not independently checked. Step 1's closing paragraph takes the
 correction of 2 December (r3-P50's shift row). C.9's guard sentence no longer names a row (decision 181.3) and says that
 the battery has run. Section 8's and Section 9's sentences on the fourth panel are rewritten for the outcome so far; the
-abstract and the conclusion name no outcome of the fourth panel and are unchanged. f4-Q02's label-based reruns, which
-step 1 left to step 2, have no row in steps 2 and 2b, and C.10 says so. The step-3 slot stays a comment. No work is cited;
+abstract and the conclusion name no outcome of the fourth panel and are unchanged. The step-3 slot stayed a comment until
+stage 3 (below). No work is cited;
 every numeral is copied from those files; no number macro, generated file or builder changed.
 - **Build state.** `bash build.sh` (typeset only): 102 pages (100 before); no LaTeX error, no undefined reference,
   citation or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their
   column. The main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing
   citation, no undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no
   placeholder in the PDF. No independent check of this stage has run.
+
+## The fourth panel's runs, stage 3 (2026-12-02; clock at the first build: 20:58 UTC)
+
+Made from the public files of step 3's pull request (`panel-fourth-round-2026-11-27/step3/`: the index, the READMEs of
+f4-Q07, f4-Q12 and f4-Q13, and f4-Q12's CSV files), read before its merge. With it C.10 holds step 1, steps 2 and 2b, the
+calibration battery (deposit 5's addendum 2), step 3 (f4-Q12's primary and described rows; f4-Q07's primary and funnel
+without slopes; f4-Q13 not computed), what is not computed in this round (decision 184 and step 3's files; f4-Q02's nine
+label-based reruns among them) and what was checked. Section 8 says that two primaries read in a direction (r3-P50's shift
+vocabulary, f4-Q12's platform frame) and that they are descriptions; Section 9 says what was not checked. The abstract and
+the conclusion are unchanged. No slot is left.
+- **What was and was not checked.** Step 1 had an independent check and a recheck. Step 2 had one independent check, and a
+  second check, of steps 2 and 2b together, was stopped at the owner's request after part of it; step 2b and the battery had
+  no completed independent check, and step 3 none, at the owner's request. Stages 1 to 3 of this paper update had no
+  independent check; a script compared the numerals of the new C.10 text with the public files, and the build and the paper
+  check ran.
+- **Build state.** `bash build.sh` (typeset only): 103 pages (102 before); no LaTeX error, no undefined reference,
+  citation or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their
+  column. The main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing
+  citation, no undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no
+  placeholder in the PDF.
