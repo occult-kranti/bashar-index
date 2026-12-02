@@ -22,7 +22,8 @@ def build(directory=DIRECTORY):
     directory = Path(directory)
     payload = {"sources": {}, "tables": {}}
     for name in SOURCES:
-        raw = (directory / "data" / f"{name}.csv").read_bytes()
+        # SHA-256 of the committed bytes: a Windows checkout may hold CRLF copies of what Git stores with LF
+        raw = (directory / "data" / f"{name}.csv").read_bytes().replace(bytes((13, 10)), bytes((10,)))
         rows = list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
         payload["tables"][name] = rows
         payload["sources"][name] = {"file": f"data/{name}.csv", "rows": len(rows),
