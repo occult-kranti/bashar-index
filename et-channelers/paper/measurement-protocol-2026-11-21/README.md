@@ -657,7 +657,7 @@ every numeral the new text prints is copied from a public file of the research f
   C.1 the panel, C.2 the deposits, C.3 margins, readings, intervals, tiers and multiplicity, C.4 step 1, C.5 steps 2 to
   5, C.6 the audio entries and the audio addendum (since phase 3), C.7 the new-files round (since 2026-11-27), C.8 the
   fourth panel's programme (since 2026-11-27), C.9 the fourth panel's deposits and step 0 (since 2026-11-27, evening),
-  C.10 the novelty wordings, C.11 limitations.
+  C.10 the fourth panel's runs (since 2026-12-02), C.11 the novelty wordings, C.12 limitations.
   Appendix D is the paper checklist.
 - **Phase 1 (16:40 to 16:55 UTC).** Section 8, Appendix C with step 1 and the novelty wordings whose newly named works
   passed the bibliography check, `refs-programme.bib`, and the programme paragraph of Section 9.
@@ -770,3 +770,25 @@ no number macro, generated file or builder changed.
   rebuilt the published 11; F6 reads "not computed in step 0"; f4-Q19's return column needs later transcripts (the
   owner's act); the card's class is named "precision-weighted"; and only f4-Q07's expected decidability is printed.
   Rebuilt and checked again; the build state above still holds.
+
+## The fourth panel's runs, stage 1 (2026-12-02, from 20:39 UTC)
+
+Made after the fourth panel's step 1 (pull request 140) and the correction note to r3-P42 (pull request 139) were
+published, from main's public files only (at origin/main `ed4b243`: `panel-fourth-round-2026-11-27/step1/` with its four
+entry folders, `panel-fourth-round-2026-11-27/lead-decisions.md`, and
+`panel-third-round-2026-11-22/step2/r3-P42/README.md`). Appendix C gains C.10, the fourth panel's runs, with step 1: what
+it shows, what was run and on whom (the 48 as a second description on a disjoint set, the published 23 as the published
+reference, the 71 described only), one table of each entry's registered primary (`tab:panel4-step1`), the rows described
+only under decision 129.9, what is not printed, the corrections after the independent check, and what step 1 can and
+cannot say. C.9's commented step-1 placeholder is gone; comments in C.10, Section 8 and Section 9 marked "SLOT" hold the
+places of step 2 and 2b, the battery and step 3, of which nothing is printed. r3-P42's correction (decision 154) is stated
+at its row of Table `tab:panel3-step2`, in C.5's step-2 notes and in C.9. C.8 and the caption of `tab:panel4-primaries` no
+longer say that nothing has run. Section 8's pointer clauses to the fourth panel become three sentences with step 1's
+outcome, and Section 9 gains two sentences. The novelty wordings and the programme's limitations become C.11 and C.12. No
+work is cited; every numeral is copied from those files; no withheld value, fold or half value or list form is printed; no
+number macro, generated file or builder changed.
+- **Build state.** `bash build.sh` (typeset only): 100 pages (98 before); no LaTeX error, no undefined reference, citation
+  or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their column. The
+  main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing citation, no
+  undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no placeholder in the
+  PDF. No independent check of this stage has run yet.
