@@ -1,0 +1,45 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-C1a. Cumulative creator-balanced share of a creator's model-found forward statements retained after each step, with its 90% t interval; creators with one or more statement in the panel (contact class: 40 to 49). r3-P23's caveat: finder recall is optimistic. The coder check on the 39 placebo statements: kept; the window shift changes no rule field by construction. Inclusion-probability form: LAB-F's convention (1/p within creator). From step 3 on the 'any bounded time expression' form equals the primary form (step 3 itself requires a closed window).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:40Z (UTC, from the clock).
+panel,form,step,retained_share,interval_90
+contact class,primary form,1. Model-found forward statements,1.000,
+contact class,primary form,2. Bounded window,0.216,"[0.143, 0.289]"
+contact class,primary form,3. Explicit absolute window,0.036,"[0.013, 0.059]"
+contact class,primary form,4. Named observable outcome,not printed (privacy rule),
+contact class,primary form,5. No conditional flag,not printed (privacy rule),
+contact class,primary form,6. No date-refusal flag,not printed (privacy rule),
+contact class,primary form,7. No energetic predicate,not printed (privacy rule),
+contact class,any bounded time expression at step 2,1. Model-found forward statements,1.000,
+contact class,any bounded time expression at step 2,2. Bounded window,0.259,"[0.186, 0.332]"
+contact class,any bounded time expression at step 2,3. Explicit absolute window,0.036,"[0.013, 0.059]"
+contact class,any bounded time expression at step 2,4. Named observable outcome,not printed (privacy rule),
+contact class,any bounded time expression at step 2,5. No conditional flag,not printed (privacy rule),
+contact class,any bounded time expression at step 2,6. No date-refusal flag,not printed (privacy rule),
+contact class,any bounded time expression at step 2,7. No energetic predicate,not printed (privacy rule),
+contact class,inclusion-probability weighted,1. Model-found forward statements,1.000,
+contact class,inclusion-probability weighted,2. Bounded window,0.214,"[0.141, 0.286]"
+contact class,inclusion-probability weighted,3. Explicit absolute window,0.035,"[0.012, 0.057]"
+contact class,inclusion-probability weighted,4. Named observable outcome,not printed (privacy rule),
+contact class,inclusion-probability weighted,5. No conditional flag,not printed (privacy rule),
+contact class,inclusion-probability weighted,6. No date-refusal flag,not printed (privacy rule),
+contact class,inclusion-probability weighted,7. No energetic predicate,not printed (privacy rule),
+world event,every form,1. Model-found forward statements,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",1. Model-found forward statements,not printed (privacy rule),
+world event,every form,2. Bounded window,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",2. Bounded window,not printed (privacy rule),
+world event,every form,3. Explicit absolute window,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",3. Explicit absolute window,not printed (privacy rule),
+world event,every form,4. Named observable outcome,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",4. Named observable outcome,not printed (privacy rule),
+world event,every form,5. No conditional flag,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",5. No conditional flag,not printed (privacy rule),
+world event,every form,6. No date-refusal flag,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",6. No date-refusal flag,not printed (privacy rule),
+world event,every form,7. No energetic predicate,not printed (privacy rule),
+contact class and world event,"placebo statements (39, the ledger's seeded draw; check of the coder)",7. No energetic predicate,not printed (privacy rule),

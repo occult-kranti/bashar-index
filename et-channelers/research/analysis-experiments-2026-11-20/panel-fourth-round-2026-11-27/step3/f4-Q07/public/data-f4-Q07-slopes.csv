@@ -1,0 +1,21 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-C2a. Not computed in this round. Tier D, described, no reading words (deposit 5a, section 3.7).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:42Z (UTC, from the clock).
+row,estimate,interval_90,status
+"pooled, unweighted t on channel slopes",,,not computed in this round (they follow the calibration run's publication)
+"pooled within channel, version 2's method",,,not computed in this round (they follow the calibration run's publication)
+between channel,,,not computed in this round (they follow the calibration run's publication)
+year-unit names,,,not computed in this round (they follow the calibration run's publication)
+month-unit names,,,not computed in this round (they follow the calibration run's publication)
+dated days,,,not computed in this round (they follow the calibration run's publication)
+doubly absolute,,,not computed in this round (they follow the calibration run's publication)
+contact class,,,not computed in this round (they follow the calibration run's publication)
+world event,,,not computed in this round (they follow the calibration run's publication)
+control row (year-flagged statements left out),,,not computed in this round (they follow the calibration run's publication)
+permutation reference band,,,not computed in this round (they follow the calibration run's publication)

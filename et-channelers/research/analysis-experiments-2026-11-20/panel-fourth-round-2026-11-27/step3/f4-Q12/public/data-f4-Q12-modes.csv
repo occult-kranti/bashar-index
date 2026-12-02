@@ -1,0 +1,14 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5): model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. Cue counts, sense not resolved, precision unknown. Agreement, never accuracy.
+# Tier L (lists) on the larger voice-eligible sets under decision 129.6 and the private tuning-pool guard. 90% t interval on creator values, fixed in advance, unless the row says otherwise. Version 2's choice: not computed in this round (it follows the calibration run's publication).
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# T-E2a. LAB-K's main kind by duration band: the creator-balanced share of a creator's recordings in each cell.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:56Z (UTC, from the clock).
+main_kind,under 20 minutes,20 to 60 minutes,over 60 minutes
+claimed_voice,0.165,0.122,0.009
+conversation,0.046,0.091,0.049
+own_talk,0.185,0.104,0.008
+other kinds (pooled for privacy),0.152,0.051,0.017

@@ -1,0 +1,19 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5): model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. Cue counts, sense not resolved, precision unknown. Agreement, never accuracy.
+# Tier L (lists) on the larger voice-eligible sets under decision 129.6 and the private tuning-pool guard. 90% t interval on creator values, fixed in advance, unless the row says otherwise. Version 2's choice: not computed in this round (it follows the calibration run's publication).
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# Account cells (registration 4.12), marked after the count. No account is called confirmed or refuted.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:57Z (UTC, from the clock).
+account,forbids,row,mark
+general-talk-shape account,platform-frame placement beyond the margin from the own-voice-talk reference,the primary,miss
+taught-format account,transition matrices no more fixed than the null and no different from the reference,F-E1b,not readable (no reading words are registered on these rows)
+channel-template account,an order beyond the null once template-marked recordings are excluded,the channel-template row,not readable
+stock-spiel account,claimed-voice specificity of address at or above the own voice at matched positions,SPEC-NUM at matched positions,miss
+stock-spiel account,claimed-voice specificity of address at or above the own voice at matched positions,SPEC-DATE at matched positions,miss
+stock-spiel account,claimed-voice specificity of address at or above the own voice at matched positions,SPEC-CAP at matched positions,not readable
+platform-formula account,providential-reach talk in the claimed voice beyond own-voice openings and page templates,PROVIDENTIAL,not readable (thin)
+market account,claimed-voice reassurance no denser where offers are,the economy row,not readable
+insider norm against fear-based content,resolution after fear in the claimed voice inside the placebo-base band and no denser than in the own voice,F-E5c,miss

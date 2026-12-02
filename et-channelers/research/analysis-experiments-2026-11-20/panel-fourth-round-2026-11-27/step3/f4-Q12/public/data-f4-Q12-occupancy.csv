@@ -1,0 +1,49 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5), part (a), session order: model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. RX cues are rule-based. Agreement, never accuracy.
+# Fixed rules with no data-tuned part; one description on all eligible creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-E1a. Creator-balanced share of time in each phase by tenth of running time (masked time removed).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:55:54Z (UTC, from the clock).
+panel,tenth,phase,share
+claimed-voice recordings,1,every phase,not printed (privacy rule)
+claimed-voice recordings,2,every phase,not printed (privacy rule)
+claimed-voice recordings,3,every phase,not printed (privacy rule)
+claimed-voice recordings,4,every phase,not printed (privacy rule)
+claimed-voice recordings,5,preparation,0.106
+claimed-voice recordings,5,message,0.837
+claimed-voice recordings,5,pooled for privacy: return + platform frame + non-speech,0.057
+claimed-voice recordings,6,preparation,0.049
+claimed-voice recordings,6,message,0.886
+claimed-voice recordings,6,pooled for privacy: return + platform frame + non-speech,0.064
+claimed-voice recordings,7,message,0.893
+claimed-voice recordings,7,non-speech,0.017
+claimed-voice recordings,7,pooled for privacy: preparation + return + platform frame,0.091
+claimed-voice recordings,8,preparation,0.000
+claimed-voice recordings,8,message,0.886
+claimed-voice recordings,8,return,0.098
+claimed-voice recordings,8,pooled for privacy: platform frame + non-speech,0.016
+claimed-voice recordings,9,preparation,0.000
+claimed-voice recordings,9,message,0.803
+claimed-voice recordings,9,return,0.161
+claimed-voice recordings,9,platform frame,0.017
+claimed-voice recordings,9,non-speech,0.019
+claimed-voice recordings,10,preparation,0.000
+claimed-voice recordings,10,message,0.452
+claimed-voice recordings,10,return,0.414
+claimed-voice recordings,10,platform frame,0.124
+claimed-voice recordings,10,non-speech,0.010
+own-voice talks,1,every phase,not printed (privacy rule)
+own-voice talks,2,every phase,not printed (privacy rule)
+own-voice talks,3,every phase,not printed (privacy rule)
+own-voice talks,4,every phase,not printed (privacy rule)
+own-voice talks,5,message,0.920
+own-voice talks,5,non-speech,0.018
+own-voice talks,5,pooled for privacy: preparation + return + platform frame,0.063
+own-voice talks,6,every phase,not printed (privacy rule)
+own-voice talks,7,every phase,not printed (privacy rule)
+own-voice talks,8,every phase,not printed (privacy rule)
+own-voice talks,9,every phase,not printed (privacy rule)
+own-voice talks,10,every phase,not printed (privacy rule)

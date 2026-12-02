@@ -1,0 +1,20 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# T-C1a. The creator-balanced share lost at each step; Cohen's kappa between the step's rule and its second instrument (all creators pooled, 90% creator-bootstrap interval, 2,000 resamples, seed 2026112751) against the project's gate floor; the step's label. The checkability parts inherit a two-model gate that did not pass. Kappa at step 4: statements entering step 4, creators 40 to 49.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:40Z (UTC, from the clock).
+panel,step,share_lost,second_instrument,kappa_interval_90,floor,label,talk_period_share
+contact class,1. Model-found forward statements,,none,,0.60,"the starting set (finder recall is optimistic, r3-P23)",
+contact class,2. Bounded window,"0.784 [0.711, 0.857]",LAB-F's model-coded part 'time window',not printed (privacy rule),0.60,not read (agreement: not printed (privacy rule)),"0.617 [0.473, 0.760] (creators with a closed window in the panel: 20 to 29)"
+contact class,3. Explicit absolute window,"0.180 [0.113, 0.248]",the coder's rule-based deixis form,not printed (privacy rule),0.60,not read (agreement: not printed (privacy rule)),0 (by definition)
+contact class,4. Named observable outcome,not printed (privacy rule),LAB-F's model-coded part 'observable outcome',"0.069 [-0.004, 0.166]",0.60,instrument-defined,not printed (privacy rule)
+contact class,5. No conditional flag,not printed (privacy rule),the rule parts against LAB-F's stored condition,not printed (privacy rule),0.60,agreement: not printed (privacy rule); below an instrument-defined step,not printed (privacy rule)
+contact class,6. No date-refusal flag,not printed (privacy rule),none,not defined,0.60,one instrument only (agreement not defined); below an instrument-defined step,not printed (privacy rule)
+contact class,7. No energetic predicate,not printed (privacy rule),none,not defined,0.60,one instrument only (agreement not defined); below an instrument-defined step,not printed (privacy rule)
+world event,every step,not printed (privacy rule),,as above (the agreement pools both classes),0.60,,not printed (privacy rule)
+contact class,exit at step 2: dated without a closed window,"0.043 [0.019, 0.067]",,,,,
+contact class,exits at step 2: undated imminent statements and other undated statements (pooled for privacy),0.741,,,,,

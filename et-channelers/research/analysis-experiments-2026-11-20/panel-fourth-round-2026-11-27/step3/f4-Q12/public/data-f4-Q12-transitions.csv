@@ -1,0 +1,22 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5), part (a), session order: model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. RX cues are rule-based. Agreement, never accuracy.
+# Fixed rules with no data-tuned part; one description on all eligible creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-E1b. Transition probability between consecutive blocks, observed minus the block-permutation expectation (1,000 permutations per recording), creator-balanced, with its 90% t interval; form: three phases (own, claimed, frame). Taught-format account: no reading words are registered on these rows; mark: not readable.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:55:54Z (UTC, from the clock).
+panel,from_phase,to_phase,observed_minus_null,interval_90
+claimed-voice recordings,own (preparation and return),claimed (message),-0.005,"[-0.035, 0.025]"
+claimed-voice recordings,own (preparation and return),frame (platform frame),0.005,"[-0.025, 0.035]"
+claimed-voice recordings,claimed (message),own (preparation and return),0.107,"[0.049, 0.165]"
+claimed-voice recordings,claimed (message),frame (platform frame),-0.107,"[-0.165, -0.049]"
+claimed-voice recordings,frame (platform frame),own (preparation and return),0.111,"[0.038, 0.184]"
+claimed-voice recordings,frame (platform frame),claimed (message),-0.111,"[-0.184, -0.038]"
+own-voice talks,own (preparation and return),claimed (message),0.060,"[-0.027, 0.148]"
+own-voice talks,own (preparation and return),frame (platform frame),-0.060,"[-0.148, 0.027]"
+own-voice talks,claimed (message),own (preparation and return),-0.126,"[-0.217, -0.034]"
+own-voice talks,claimed (message),frame (platform frame),0.126,"[0.034, 0.217]"
+own-voice talks,frame (platform frame),own (preparation and return),0.038,"[-0.042, 0.118]"
+own-voice talks,frame (platform frame),claimed (message),-0.038,"[-0.118, 0.042]"

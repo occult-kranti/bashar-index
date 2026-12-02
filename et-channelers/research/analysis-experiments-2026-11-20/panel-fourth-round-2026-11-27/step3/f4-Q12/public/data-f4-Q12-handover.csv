@@ -1,0 +1,15 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5): model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. Cue counts, sense not resolved, precision unknown. Agreement, never accuracy.
+# Tier L (lists) on the larger voice-eligible sets under decision 129.6 and the private tuning-pool guard. 90% t interval on creator values, fixed in advance, unless the row says otherwise. Version 2's choice: not computed in this round (it follows the calibration run's publication).
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-E2c. Among claimed-voice onsets in recordings with another participant, the creator-balanced share by the preceding unit's label (the label only; no other participant's timing or words are read).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:56Z (UTC, from the clock).
+preceding_label,share,interval_90
+own voice,0.367,"[0.249, 0.485]"
+another participant,0.542,"[0.434, 0.649]"
+other material,0.000,"[0.000, 0.000]"
+recording start,0.023,"[0.000, 0.045]"
+cannot tell,0.069,"[0.003, 0.135]"

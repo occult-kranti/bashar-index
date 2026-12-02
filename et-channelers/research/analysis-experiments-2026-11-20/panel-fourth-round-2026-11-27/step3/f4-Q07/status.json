@@ -1,0 +1,38 @@
+{
+ "entry": "f4-Q07",
+ "step": "fourth panel, step 3 (registration 3.3)",
+ "status": "Exploratory; not a test of H1-H10.",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "made_utc": "2026-12-02T20:55:31Z",
+ "tier": "L (the frozen rule coder) over model-coded candidates (L+T, no split); the slopes are not computed in this round",
+ "prespecification": {
+  "file": "private/prespec.md (kept privately)",
+  "sha256": "ffcdb6d52c62fbd6240c37df665df4fafb548eb8a0b0cf1c6a8281d8c0a1cb11",
+  "hashed_utc": "2026-11-27T19:52:48Z"
+ },
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "1584b5fb9dd019c01feba36f7153771eca4269681c7e55b60799b267192d6d52",
+  "public/data-f4-Q07-classes.csv": "23e42625a113b21f754ab9ca58b3c71c34236e627e3257b0a42c0b6689fc1cfe",
+  "public/data-f4-Q07-exits.csv": "b8aa6d3715e1e97bd8e4899a10f3a9a67677c32852b5f56a83f7b1120e2222de",
+  "public/data-f4-Q07-funnel.csv": "83b20fc386761e605e9188ce23147d21eb9ff36156e5f6030c82660e2dd59d3b",
+  "public/data-f4-Q07-leverage.csv": "430f5766cf94b0fd3372186022aac1928e349fa47366012e69cd5bc6305e5274",
+  "public/data-f4-Q07-maturity.csv": "a1eb44f90ca000f2ee15397895cda3601b559ce71ada12169e7402fad3a39363",
+  "public/data-f4-Q07-rows.csv": "76a5088f14002f1dd5f0d784300f320a656975b01ea8f8674ca558942d7d5573",
+  "public/data-f4-Q07-sets.csv": "392ae0694cb674037dd6e1987d5c140ee3f493ef7ae09031cc9a261f1132cdea",
+  "public/data-f4-Q07-slopes.csv": "296aae6f2189f3588e7bc9880f22339bbb65418c859f7732673fddc6639a47a8",
+  "public/data-f4-Q07-voice.csv": "7c01878be736a1194e0e531ec3c609fecb746b1e5dc58e56bf0ee116fbdf662c",
+  "public/fig-f4-Q07-classes.pdf": "a9e92e0d7151f7d42d27f08f8b2b148292111efa537f62c6ce96a25ae40c74bd",
+  "public/fig-f4-Q07-classes.png": "9f34f8007ac41a2680245ec8a360f8429a765c94741e2741151cdbb88d5d0a35",
+  "public/fig-f4-Q07-contact.pdf": "d22abd8b1f4cd28f02634369e2448af6548716a27e95d2df72440464acd0994c",
+  "public/fig-f4-Q07-contact.png": "127afac597537482163ae115cbdd927e1c40c1fd12876b10f4009fb7dbf8cd48",
+  "public/fig-f4-Q07-funnel.pdf": "1d461593d5dba97b98163afe30ddf5a4711fb35a549b4ff216e1195003206aac",
+  "public/fig-f4-Q07-funnel.png": "e609fc746b1198ec7a288e0a9a41daf65d71a6eaaede4b32a3f5ace2157c2c2a",
+  "public/fig-f4-Q07-leverage.pdf": "eacf8e6ddc3a08348e2a994e5e5b5328af447f874481de22cd74122da1380a51",
+  "public/fig-f4-Q07-leverage.png": "ac4beb1e9e3cb4589dbb017e1d2ae93f653d267cb4ab37384e466e29d1dc4583",
+  "public/fig-f4-Q07-voice.pdf": "e904978a833757acad02d36960e4ba14f3ea38354cf6caaf8c47832f40d48dae",
+  "public/fig-f4-Q07-voice.png": "28b3713b989284d5a7fe452b98fa583d7ff206da416208db52a4f0a653d3d769"
+ }
+}

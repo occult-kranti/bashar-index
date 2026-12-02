@@ -1,0 +1,22 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5): model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. Cue counts, sense not resolved, precision unknown. Agreement, never accuracy.
+# Tier L (lists) on the larger voice-eligible sets under decision 129.6 and the private tuning-pool guard. 90% t interval on creator values, fixed in advance, unless the row says otherwise. Version 2's choice: not computed in this round (it follows the calibration run's publication).
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# Part (e). et's trope condition: cues inside deposit 3's trope windows are set aside before any count; the window exclusion is incomplete while r3-P54's carrier list waits for the owner's ethics act. Guided practice is left out of the main rows and forms its own row. Placebo base: each FEAR form replaced by 200 matched placebo terms (r3-P42's generator, canonical order).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:57Z (UTC, from the clock).
+row,marker,margin_or_band,estimate,interval_90,reading,monte_carlo,share_of_creators_above_base
+F-E5a FEAR,unmatched,0.223 (log ratio),0.207,"[-0.114, 0.528]",undetermined,,
+F-E5a FEAR,position-matched,0.223 (log ratio),0.200,"[-0.068, 0.469]",undetermined,,
+F-E5a FEAR,guided practice,0.223 (log ratio),,,not printed (privacy rule),,
+F-E5a REASSURE,unmatched,0.223 (log ratio),0.470,"[0.189, 0.752]",undetermined,,
+F-E5a REASSURE,position-matched,0.223 (log ratio),0.482,"[0.273, 0.692]","more than the reference, beyond the margin",,
+F-E5a REASSURE,guided practice,0.223 (log ratio),,,not printed (privacy rule),,
+F-E5c resolution after fear,claimed voice,"placebo-base band [0.0004, 0.0125]",0.0074,"[0.0028, 0.0121]",inside the placebo-base band,10 of 10 reseeds give the same reading; lower edge 0.0000 to 0.0008; upper edge 0.0110 to 0.0162 over the 11 draws,under a quarter
+F-E5c resolution after fear,own voice,placebo-base band,,,not printed (privacy rule),,
+F-E5c resolution after fear,claimed minus own,0.05 (share difference),reading only,,equal to the reference within the margin (accounted for),,
+"inner means against an outside agent, resolved hits",claimed voice,0.05 (share difference),,,not printed (privacy rule),,
+"reassurance by economy type (spoken asks only), with client offers over without",claimed voice,0.223 (log ratio),reading only,,undetermined,,
+F-E5b reassurance by tenth,both voices,,,,not computed in this round,,

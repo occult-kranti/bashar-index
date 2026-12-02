@@ -1,0 +1,29 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5): model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. Cue counts, sense not resolved, precision unknown. Agreement, never accuracy.
+# Tier L (lists) on the larger voice-eligible sets under decision 129.6 and the private tuning-pool guard. 90% t interval on creator values, fixed in advance, unless the row says otherwise. Version 2's choice: not computed in this round (it follows the calibration run's publication).
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# T-Q12-3. Each family's status on its row's set in speech: computed where 3 or more agreed forms are used by 5 or more creators (the thin rule). No form is named.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:57Z (UTC, from the clock).
+family,status
+VOC-AFFECT,computed
+VOC-IDENTITY,not computed (too few terms or creators)
+VOC-NEUTRAL,computed
+VOC-SINGULAR,computed
+ROLE-MISSION,computed
+PROVIDENTIAL,not computed (too few terms or creators)
+PLATFORM,computed
+IDENT-YOU,not computed (too few terms or creators)
+REP-ORIGIN,not computed (too few terms or creators)
+FEAR,computed
+REASSURE,computed
+RES-INNER,deposit 3's crosswalk rows
+RES-OUTSIDE,deposit 3's crosswalk rows
+FED-STRAND,deposit 3's crosswalk rows
+DISCLAIM,not computed (too few terms or creators)
+TRUTH,not computed (too few terms or creators)
+GENRE-NAME,computed
+LIVE,not computed (too few terms or creators)
+LISTENER-AUTH,computed

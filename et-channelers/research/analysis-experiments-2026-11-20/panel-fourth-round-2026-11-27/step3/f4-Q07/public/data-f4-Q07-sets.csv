@@ -1,0 +1,17 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# The sets of the printed rows: the printed form of each count; formed and checked under decision 129.6 and rule G0 before any outcome of f4-Q07 was read.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:40Z (UTC, from the clock).
+set,creators,check
+funnel panel: contact class,40 to 49,pass
+row 0,10 to 19,pass
+row 0s,30 to 39,pass
+row 1,10 to 19,pass
+by-voice funnel (pooled claimed voice),20 to 29,pass
+"talk-period share, step 2: contact class",20 to 29,pass
+"agreement, statements entering step 4",40 to 49,pass

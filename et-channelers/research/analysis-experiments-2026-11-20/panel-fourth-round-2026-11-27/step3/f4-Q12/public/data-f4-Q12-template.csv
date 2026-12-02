@@ -1,0 +1,13 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5), part (a), session order: model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. RX cues are rule-based. Agreement, never accuracy.
+# Fixed rules with no data-tuned part; one description on all eligible creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# T-E1a, printed before any other row: the creator-balanced share of a creator's eligible claimed-voice recordings whose spoken intro (outro) is shared with 2 or more other uploads of the same creator (first, last 30 tokens; ratio 0.90 or more). Creators: 40 to 49.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:55:53Z (UTC, from the clock).
+marker,share,interval_90
+spoken intro,0.061,"[0.019, 0.104]"
+spoken outro,0.059,"[0.016, 0.101]"
+edge music,not computed (no identity rule),

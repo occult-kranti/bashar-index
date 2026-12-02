@@ -1,0 +1,64 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q07 (deposit 5a): model-coded candidates (LAB-F, TL-BUILD); rule-based fields; not checked by a person. Agreement, never accuracy. No statement is scored; "scorable as worded" is the only wording for what could be checked.
+# Tier L over model-coded candidates (L+T, no split). Tuning-exposure note: the forecast labels' prompts were developed on the development creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# F-C2c. Design span (days) for a slope standard error of 0.5 regime units, for m units evenly spaced over D days, D = sigma x sqrt(12 (m - 1) / (m (m + 1))) / 0.5; design constants only. The mean within-channel span and the share of channels above the design span: not printed (privacy rule).
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:51:41Z (UTC, from the clock).
+sigma_days,units,design_span_days
+30,3,84.9
+30,4,80.5
+30,5,75.9
+30,6,71.7
+30,7,68.0
+30,8,64.8
+30,9,62.0
+30,10,59.5
+30,11,57.2
+30,12,55.2
+30,13,53.4
+30,14,51.7
+30,15,50.2
+30,16,48.8
+30,17,47.5
+30,18,46.3
+30,19,45.2
+30,20,44.2
+365,3,1032.4
+365,4,979.4
+365,5,923.4
+365,6,872.5
+365,7,827.7
+365,8,788.5
+365,9,753.9
+365,10,723.3
+365,11,696.0
+365,12,671.5
+365,13,649.3
+365,14,629.2
+365,15,610.8
+365,16,593.8
+365,17,578.2
+365,18,563.8
+365,19,550.4
+365,20,537.9
+3650,3,10323.8
+3650,4,9794.0
+3650,5,9233.9
+3650,6,8725.2
+3650,7,8277.4
+3650,8,7884.9
+3650,9,7539.4
+3650,10,7233.3
+3650,11,6960.3
+3650,12,6715.0
+3650,13,6493.3
+3650,14,6291.8
+3650,15,6107.6
+3650,16,5938.5
+3650,17,5782.5
+3650,18,5638.0
+3650,19,5503.7
+3650,20,5378.6

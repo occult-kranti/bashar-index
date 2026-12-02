@@ -1,0 +1,21 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# f4-Q12 (deposit 5), part (a), session order: model-coded voice, kind and ask labels, not checked by a person; the voice prompts were developed on the 48, the asks prompts likewise. RX cues are rule-based. Agreement, never accuracy.
+# Fixed rules with no data-tuned part; one description on all eligible creators. Interval: 90% t interval on creator values, fixed in advance.
+# Rows below 5 creators and rows withheld by the privacy rule carry one label: "not printed (privacy rule)".
+# The sets of part (a)'s printed rows: the printed form of each count; formed and checked under decision 129.6 and rule G0 before any outcome.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; some values are not printed under the privacy rule.
+# Made 2026-12-02T20:55:53Z (UTC, from the clock).
+set,creators
+(a) eligible creators (G15; T-E1a),40 to 49
+(a) after the splice exclusion,unchanged
+"(a) described rows (F-E1a, T-E1b, F-Q12-1)",20 to 29
+(a) primary,10 to 19
+(a) platform frame by asks only,10 to 19
+"F-E1b, claimed-voice recordings, from own",20 to 29
+"F-E1b, claimed-voice recordings, from claimed",20 to 29
+"F-E1b, claimed-voice recordings, from frame",10 to 19
+"F-E1b, own-voice talks, from own",20 to 29
+"F-E1b, own-voice talks, from claimed",20 to 29
+"F-E1b, own-voice talks, from frame",20 to 29
