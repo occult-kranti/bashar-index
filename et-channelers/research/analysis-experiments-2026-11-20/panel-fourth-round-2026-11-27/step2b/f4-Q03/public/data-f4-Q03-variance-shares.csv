@@ -1,0 +1,17 @@
+# Exploratory; not a test of H1-H10.
+# The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators. Register rows are lexical-subset scores, never Biber's scores.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Unsplit on all eligible seen creators (the block set that passed decision 129.6), the vocabulary and every standardisation fitted by fold on creators disjoint from those read.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# F-B1b: the share of block-pair distance carried by same creator, same name class and same topic (Shapley shares of R-squared of a main-effects regression over block pairs of one voice, in points of 100), and the residual; 90% creator-bootstrap interval on the creator share (2,000 resamples) and the creator-level permutation band (200). Read against 5 points or the null band, never against 0.20 SD. 'The creator dominates' never prints without the difference-in-differences row beside it: that row, f4-Q03's primary, reads 'not printed (privacy rule)', so no reading here is about a shared register.
+# Made 2026-12-02T20:41:57Z (UTC, from the clock) by the step-2b publication code.
+representation,voice,status,creator_share_points,creator_low,creator_high,creator_permutation_band,creator_reading,creator_share_5_points_or_more,name_class_share_points,topic_share_points,residual_points
+content,claimed,computed,7.3,5.7,9.4,0.00 to 0.00,outside the creator-permutation band (above),yes,0.4,1.6,90.7
+content,own,computed,5.3,4.1,7.7,0.00 to 0.01,outside the creator-permutation band (above),yes,0.1,0.8,93.8
+function words,claimed,computed,4.7,1.8,9.9,0.00 to 0.01,outside the creator-permutation band (above),no,0.0,0.3,94.9
+function words,own,computed,1.2,0.9,1.8,0.00 to 0.00,outside the creator-permutation band (above),no,0.0,0.2,98.6
+topic shares,claimed,computed,5.0,2.6,9.1,0.00 to 0.01,outside the creator-permutation band (above),no,2.9,8.2,83.9
+topic shares,own,computed,6.7,2.4,12.7,0.01 to 0.03,outside the creator-permutation band (above),yes,0.1,7.2,86.0
+register,claimed,computed,0.1,0.1,0.2,0.00 to 0.00,outside the creator-permutation band (above),no,0.1,0.1,99.8
+register,own,computed,0.1,0.1,0.4,0.00 to 0.01,outside the creator-permutation band (above),no,0.0,0.0,99.8

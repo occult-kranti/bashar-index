@@ -1,0 +1,30 @@
+{
+ "entry": "f4-Q03",
+ "step": "fourth panel, step 2 (registration 3.3): the by-voice and label-based rows",
+ "status": "Exploratory; not a test of H1-H10. Final version of step 2 (the lead's decision 177).",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "model_coded": "The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.",
+ "made_utc": "2026-12-02T20:46:08Z",
+ "prespecification": {
+  "file": "private/prespec.md (kept privately)",
+  "sha256": "6f8fd1f35f91eb575afdfad7191dae5187a9b76426d5a0a723581dc68865effc",
+  "hashed_utc": "2026-11-27T19:26:17Z"
+ },
+ "amendments": {
+  "prespec-amendment-1.md": "8a5202521834060852cff3adc8aeed6d46aded8547510fb5a73b26209370bd57"
+ },
+ "common_prespecification_sha256": "fc668938a1902b1dbdf5eac1d0158a52c10db14d3e240cdb33429853bb052d44",
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "a323ca8e69fc87cde778fd7f39f522101283215965fcbd849a4fe6c406a4200e",
+  "contacts.md": "c2c4941c28e18410f1a174f0ec9c414f97ab1c4e65cd4466bc828e907cf6badd",
+  "public/data-f4-Q03-accounts.csv": "d12e9260164c2e08eeb79d5c80fe6cff59b19fc50935b60960abfcac8e9b7fe9",
+  "public/data-f4-Q03-did.csv": "eeada3af0354ddba5e6fe4d472f696f78d04ff8b296e2dce5f288a1aeb3305c2",
+  "public/data-f4-Q03-ladder.csv": "a342a7b649559bc3b92924a2f4e0f85ad34d09d522339979c784297a8174dc62",
+  "public/data-f4-Q03-name-classes.csv": "fff5aaafed18a3adf6c2e4e6f20a912156cd6f036ac72919cafa5a50123b2d35",
+  "public/data-f4-Q03-name.csv": "e4119bcd558b656c29c35b34aa86345b27eba028a1db283ad4c98651c9e88f03",
+  "public/data-f4-Q03-register-map.csv": "d4e5bccf0ef01a121dff402a7e6cd8032c7c503afd2d98fbe1e60f9ff8f3689e"
+ }
+}

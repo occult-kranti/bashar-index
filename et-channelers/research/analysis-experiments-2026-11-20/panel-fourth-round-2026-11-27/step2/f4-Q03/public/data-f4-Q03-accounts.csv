@@ -1,0 +1,16 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Unsplit on all eligible seen creators, as r3-P15 ran, the vocabulary and every standardisation fitted by fold on creators disjoint from those read; by-voice sets passed decision 129.6, and every narrowed set of 5 or more creators was checked by rule G0; a smaller set is not checked and its row reads not computed. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q03: the cross-creator correspondence ladder. Register rows are lexical-subset scores, never Biber's scores; by voice they carry the census note that the labeller reads ordinary English. A reading A would be worded 'a shared claimed-voice register', never 'a shared source'. 'The creator dominates' never prints without the difference-in-differences row beside it. No value is set beside Wahbeh and Glick's on one scale.
+# Intervals: t intervals on creator values for rung distances; the crossed creator-by-creator bootstrap (2,000 resamples, 90% percentile) for standardised differences (fixed in advance).
+# Made 2026-12-02T20:42:26Z (UTC, from the clock) by the step-2 publication code.
+account,forbids,cell
+shared milieu,claimed-claimed distances nearer than own-own beyond the margin,not readable (not printed: privacy rule)
+"name convergence (Tressoldi 2024, a proponent preprint)","Delta-name inside the margin or below zero, where a name class is computable",not readable
+claimed-voice style,an own-voice Delta-creator as large as the claimed-voice Delta-creator,not readable
+calendar,forbids nothing,absorbed
+market,forbids nothing,absorbed

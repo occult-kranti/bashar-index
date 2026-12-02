@@ -1,0 +1,370 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Fourth-round panel, deposit 5, addendum: r3-P30 version 2, the calibration battery for interval methods (f4-Q09 (ii)), run to its public card (r3-P30-v2-card.md, SHA-256 dcf3e7cf...ce4b).
+# Label-free analogues of the seen creators: recognizer output (counts per sentence unit, CAL's seen-only cache) and, for the slope class, the stored upload days of seen recordings; recognizer output and listing metadata are not checked by a person; no label is read. Each simulated data set draws creators (channels for the slope class) with replacement from a pool of seen creators, and the pool is the population; coverage is read at the pool's truth.
+# creators_simulated is a design constant, not a count of any group. An exact count on the grid reads its own row; an exact count off the grid reads the row of the largest grid count at or below it; a printed band reads the band table (interval-choice-v2-bands.csv); below 5: not computed.
+# Data sets per point: 20,000 at the used counts and 2,000 elsewhere (count 8; P_paired_persistence and I_icc at every count). Monte Carlo SE of a coverage near 0.90: about 0.0021 at 20,000 and 0.0067 at 2,000. Resamples: 999 per bootstrap interval of r3-P30's methods, boot_pct_refit and wcb_webb; 2,000 for kb_pct, kb_basic, kb_bca and kb_t. Base seed 2026112771, one stream per cell and count.
+# Holds (smoothed, binding): the Monte Carlo 95% interval (Wilson) of the coverage overlaps 0.88 to 0.92 and the lower end of each one-sided miss's Monte Carlo 95% interval is 0.07 or less. r3-P30's deposited rule (coverage within 0.02 of 0.90, each one-sided miss 0.07 or less) prints beside, never binding.
+# Choice (fixed before the run): the cell's default if it holds; else the narrowest holding selectable method (mean width in margins; equal to four decimals: the smaller coverage error, then the card's method order); if none holds, the selectable method with the smallest coverage error is named and flagged. rec_t and t_creator are shown, never selectable. reml_satt and reml_kr: not run (package ruling pending).
+# f4-Q09's T-Q09-1: version 2's choice at each used count beside r3-P30's printed choice at the r3-P30 row the count reads (r3-P30: 2,000 data sets, its own rule). New classes: no r3-P30 class.
+choice_cell,creators_simulated,v2_choice,v2_coverage_90,v2_coverage_mc95_low,v2_coverage_mc95_high,v2_holds_smoothed,v2_mean_width_in_margins,r3_P30_row_read,r3_P30_choice,r3_P30_coverage_90,r3_P30_holds,same_as_r3_P30
+A_log_ratio,5,re_hksj_floor,0.8971,0.8928,0.9012,yes,0.619,5,re_hksj_floor,0.9065,yes,yes
+A_log_ratio,9,re_hksj,0.8955,0.8912,0.8997,yes,0.416,8,re_hksj_floor,0.909,yes,no
+A_log_ratio,10,re_hksj,0.8969,0.8926,0.901,yes,0.395,8,re_hksj_floor,0.909,yes,no
+A_log_ratio,11,re_hksj,0.9038,0.8996,0.9078,yes,0.373,8,re_hksj_floor,0.909,yes,no
+A_log_ratio,12,re_hksj,0.9031,0.8989,0.9071,yes,0.357,12,re_hksj,0.909,yes,yes
+A_log_ratio,14,re_hksj,0.9061,0.9019,0.91,yes,0.329,12,re_hksj,0.909,yes,yes
+A_log_ratio,18,re_hksj,0.9054,0.9013,0.9094,yes,0.292,18,re_hksj,0.906,yes,yes
+A_log_ratio,19,re_hksj,0.9054,0.9013,0.9094,yes,0.283,18,re_hksj,0.906,yes,yes
+A_log_ratio,20,re_hksj,0.9104,0.9064,0.9143,yes,0.277,18,re_hksj,0.906,yes,yes
+A_log_ratio,22,re_hksj,0.911,0.9069,0.9148,yes,0.264,18,re_hksj,0.906,yes,yes
+A_log_ratio,23,re_hksj,0.9101,0.906,0.9139,yes,0.258,23,re_hksj_floor,0.9015,no,no
+A_log_ratio,29,re_hksj,0.9059,0.9017,0.9098,yes,0.231,23,re_hksj_floor,0.9015,no,no
+A_log_ratio,30,re_hksj,0.9089,0.9048,0.9128,yes,0.228,30,re_hksj,0.916,yes,yes
+A_log_ratio,39,re_hksj,0.9073,0.9032,0.9112,yes,0.201,30,re_hksj,0.916,yes,yes
+A_log_ratio,40,re_hksj,0.907,0.9029,0.9109,yes,0.198,40,re_hksj_floor,0.8985,yes,no
+A_log_ratio,48,re_hksj,0.9089,0.9048,0.9128,yes,0.181,40,re_hksj_floor,0.8985,yes,no
+A_log_ratio,49,re_hksj,0.9077,0.9036,0.9116,yes,0.18,40,re_hksj_floor,0.8985,yes,no
+A_log_ratio,50,re_hksj,0.9121,0.9081,0.9159,yes,0.178,50,re_hksj,0.9165,yes,yes
+A_log_ratio,59,re_hksj,0.9068,0.9027,0.9108,yes,0.164,50,re_hksj,0.9165,yes,yes
+A_log_ratio,60,re_hksj,0.9097,0.9056,0.9136,yes,0.163,50,re_hksj,0.9165,yes,yes
+A_log_ratio,67,re_hksj,0.9096,0.9055,0.9135,yes,0.155,50,re_hksj,0.9165,yes,yes
+A_log_ratio,69,re_hksj,0.91,0.9059,0.9138,yes,0.152,50,re_hksj,0.9165,yes,yes
+A_log_ratio,70,re_hksj,0.9078,0.9037,0.9117,yes,0.152,50,re_hksj,0.9165,yes,yes
+A_log_ratio,71,re_hksj,0.9076,0.9035,0.9115,yes,0.15,71,two_stage,0.891,no,no
+B_share_difference,5,t_cm,0.9207,0.9169,0.9244,yes,1.453,5,t_cm,0.9195,yes,yes
+B_share_difference,9,t_cm,0.9155,0.9116,0.9193,yes,1.02,8,t_cm,0.9155,yes,yes
+B_share_difference,10,t_cm,0.9113,0.9073,0.9152,yes,0.967,8,t_cm,0.9155,yes,yes
+B_share_difference,11,t_cm,0.9113,0.9073,0.9152,yes,0.916,8,t_cm,0.9155,yes,yes
+B_share_difference,12,t_cm,0.9123,0.9084,0.9162,yes,0.883,12,hl,0.9095,yes,no
+B_share_difference,14,t_cm,0.9115,0.9075,0.9154,yes,0.813,12,hl,0.9095,yes,no
+B_share_difference,18,t_cm,0.9057,0.9016,0.9097,yes,0.718,18,t_cm,0.9145,yes,yes
+B_share_difference,19,t_cm,0.9024,0.8983,0.9065,yes,0.702,18,t_cm,0.9145,yes,yes
+B_share_difference,20,t_cm,0.9037,0.8995,0.9077,yes,0.683,18,t_cm,0.9145,yes,yes
+B_share_difference,22,t_cm,0.9044,0.9002,0.9084,yes,0.652,18,t_cm,0.9145,yes,yes
+B_share_difference,23,t_cm,0.9066,0.9025,0.9106,yes,0.64,23,hl,0.8965,yes,no
+B_share_difference,29,hl,0.9019,0.8977,0.9059,yes,0.387,23,hl,0.8965,yes,yes
+B_share_difference,30,t_cm,0.8986,0.8944,0.9028,yes,0.566,30,t_cm,0.9035,no,yes
+B_share_difference,39,hl,0.8974,0.8932,0.9016,yes,0.323,30,t_cm,0.9035,no,no
+B_share_difference,40,hl,0.8953,0.891,0.8995,yes,0.319,40,hl,0.907,yes,yes
+B_share_difference,48,hl,0.8978,0.8935,0.9019,yes,0.288,40,hl,0.907,yes,yes
+B_share_difference,49,hl,0.8956,0.8913,0.8998,yes,0.284,40,hl,0.907,yes,yes
+B_share_difference,50,hl,0.9009,0.8966,0.9049,yes,0.28,50,re_hksj_floor,0.9055,yes,no
+B_share_difference,59,hl,0.894,0.8896,0.8981,yes,0.255,50,re_hksj_floor,0.9055,yes,no
+B_share_difference,60,hl,0.8983,0.8941,0.9025,yes,0.254,50,re_hksj_floor,0.9055,yes,no
+B_share_difference,67,hl,0.8958,0.8915,0.9,yes,0.238,50,re_hksj_floor,0.9055,yes,no
+B_share_difference,69,hl,0.8942,0.8899,0.8984,yes,0.235,50,re_hksj_floor,0.9055,yes,no
+B_share_difference,70,hl,0.9008,0.8965,0.9048,yes,0.233,50,re_hksj_floor,0.9055,yes,no
+B_share_difference,71,hl,0.9006,0.8964,0.9047,yes,0.231,71,re_dl,0.898,yes,no
+B1_share_one_recording,5,t_cm,0.9112,0.9071,0.915,yes,3.171,5,boot_t,0.8975,yes,no
+B1_share_one_recording,9,t_cm,0.9022,0.898,0.9062,yes,2.151,8,t_cm,0.9065,yes,yes
+B1_share_one_recording,10,t_cm,0.9059,0.9018,0.9099,yes,2.031,8,t_cm,0.9065,yes,yes
+B1_share_one_recording,11,t_cm,0.9029,0.8987,0.9069,yes,1.926,8,t_cm,0.9065,yes,yes
+B1_share_one_recording,12,t_cm,0.901,0.8967,0.905,yes,1.837,12,t_cm,0.903,yes,yes
+B1_share_one_recording,14,t_cm,0.8986,0.8943,0.9027,yes,1.685,12,t_cm,0.903,yes,yes
+B1_share_one_recording,18,t_cm,0.9033,0.8991,0.9073,yes,1.47,18,t_cm,0.904,yes,yes
+B1_share_one_recording,19,t_cm,0.8987,0.8944,0.9028,yes,1.43,18,t_cm,0.904,yes,yes
+B1_share_one_recording,20,t_cm,0.8993,0.8951,0.9034,yes,1.388,18,t_cm,0.904,yes,yes
+B1_share_one_recording,22,t_cm,0.9007,0.8965,0.9048,yes,1.321,18,t_cm,0.904,yes,yes
+B1_share_one_recording,23,t_cm,0.9022,0.898,0.9062,yes,1.289,23,t_cm,0.897,yes,yes
+B1_share_one_recording,29,t_cm,0.8982,0.894,0.9024,yes,1.143,23,t_cm,0.897,yes,yes
+B1_share_one_recording,30,t_cm,0.9021,0.8979,0.9061,yes,1.124,30,t_cm,0.9035,yes,yes
+B1_share_one_recording,39,t_cm,0.9003,0.8961,0.9044,yes,0.98,30,t_cm,0.9035,yes,yes
+B1_share_one_recording,40,t_cm,0.901,0.8968,0.9051,yes,0.969,40,t_cm,0.8925,yes,yes
+B1_share_one_recording,48,t_cm,0.8985,0.8942,0.9026,yes,0.882,40,t_cm,0.8925,yes,yes
+B1_share_one_recording,49,t_cm,0.8992,0.8949,0.9032,yes,0.873,40,t_cm,0.8925,yes,yes
+B1_share_one_recording,50,t_cm,0.8963,0.892,0.9005,yes,0.862,50,t_cm,0.9,yes,yes
+B1_share_one_recording,59,t_cm,0.9016,0.8974,0.9057,yes,0.793,50,t_cm,0.9,yes,yes
+B1_share_one_recording,60,t_cm,0.8989,0.8946,0.903,yes,0.787,50,t_cm,0.9,yes,yes
+B1_share_one_recording,67,t_cm,0.905,0.9008,0.9089,yes,0.744,50,t_cm,0.9,yes,yes
+B1_share_one_recording,69,t_cm,0.899,0.8947,0.9031,yes,0.733,50,t_cm,0.9,yes,yes
+B1_share_one_recording,70,t_cm,0.9022,0.898,0.9062,yes,0.728,50,t_cm,0.9,yes,yes
+B1_share_one_recording,71,t_cm,0.8994,0.8952,0.9035,yes,0.722,71,t_cm,0.9085,yes,yes
+C_standardised,5,hl,0.9176,0.9137,0.9213,yes,4.569,5,t_cm,0.88,no,no
+C_standardised,9,two_stage,0.8851,0.8806,0.8894,no,2.353,8,hl,0.8915,no,no
+C_standardised,10,two_stage,0.8908,0.8864,0.895,no,2.251,8,hl,0.8915,no,no
+C_standardised,11,two_stage,0.894,0.8897,0.8982,no,2.162,8,hl,0.8915,no,no
+C_standardised,12,two_stage,0.899,0.8947,0.9031,yes,2.078,12,two_stage,0.897,no,yes
+C_standardised,14,two_stage,0.9057,0.9016,0.9097,yes,1.947,12,two_stage,0.897,no,yes
+C_standardised,18,boot_t,0.8869,0.8824,0.8912,yes,1.707,18,two_stage,0.911,yes,no
+C_standardised,19,boot_t,0.889,0.8846,0.8933,yes,1.649,18,two_stage,0.911,yes,no
+C_standardised,20,boot_t,0.8877,0.8832,0.892,yes,1.6,18,two_stage,0.911,yes,no
+C_standardised,22,boot_t,0.8901,0.8857,0.8944,yes,1.517,18,two_stage,0.911,yes,no
+C_standardised,23,boot_t,0.8909,0.8865,0.8951,yes,1.472,23,boot_t,0.892,yes,yes
+C_standardised,29,t_cm,0.8966,0.8923,0.9007,yes,1.264,23,boot_t,0.892,yes,no
+C_standardised,30,boot_t,0.8905,0.8861,0.8948,yes,1.266,30,t_cm,0.907,yes,no
+C_standardised,39,t_cm,0.8984,0.8942,0.9026,yes,1.08,30,t_cm,0.907,yes,yes
+C_standardised,40,t_cm,0.8923,0.888,0.8966,yes,1.066,40,t_cm,0.893,yes,yes
+C_standardised,48,t_cm,0.8979,0.8936,0.902,yes,0.973,40,t_cm,0.893,yes,yes
+C_standardised,49,t_cm,0.8955,0.8912,0.8997,yes,0.96,40,t_cm,0.893,yes,yes
+C_standardised,50,t_cm,0.8961,0.8917,0.9002,yes,0.952,50,t_cm,0.9005,yes,yes
+C_standardised,59,t_cm,0.8942,0.8898,0.8983,yes,0.875,50,t_cm,0.9005,yes,yes
+C_standardised,60,t_cm,0.8945,0.8902,0.8987,yes,0.867,50,t_cm,0.9005,yes,yes
+C_standardised,67,t_cm,0.8935,0.8892,0.8977,yes,0.82,50,t_cm,0.9005,yes,yes
+C_standardised,69,t_cm,0.899,0.8947,0.9031,yes,0.807,50,t_cm,0.9005,yes,yes
+C_standardised,70,t_cm,0.9,0.8958,0.9041,yes,0.802,50,t_cm,0.9005,yes,yes
+C_standardised,71,t_cm,0.8973,0.8931,0.9015,yes,0.796,71,t_cm,0.896,yes,yes
+D_superiority,5,t_cm,0.8983,0.8941,0.9025,no,0.925,5,re_hksj_floor,0.9005,no,no
+D_superiority,9,t_cm,0.8869,0.8824,0.8912,no,0.646,8,hl,0.9045,no,no
+D_superiority,10,hl,0.8911,0.8868,0.8954,no,0.57,8,hl,0.9045,no,yes
+D_superiority,11,hl,0.8914,0.8871,0.8957,no,0.527,8,hl,0.9045,no,yes
+D_superiority,12,t_cm,0.8873,0.8829,0.8917,no,0.553,12,t_cm,0.888,no,yes
+D_superiority,14,two_stage,0.8814,0.8769,0.8859,no,0.498,12,t_cm,0.888,no,no
+D_superiority,18,two_stage,0.881,0.8764,0.8854,no,0.45,18,t_cm,0.876,no,no
+D_superiority,19,two_stage,0.8855,0.881,0.8898,no,0.439,18,t_cm,0.876,no,no
+D_superiority,20,two_stage,0.8845,0.88,0.8889,no,0.43,18,t_cm,0.876,no,no
+D_superiority,22,two_stage,0.8912,0.8868,0.8954,no,0.413,18,t_cm,0.876,no,no
+D_superiority,23,two_stage,0.8847,0.8801,0.889,no,0.405,23,two_stage,0.896,no,yes
+D_superiority,29,two_stage,0.8863,0.8819,0.8907,no,0.365,23,two_stage,0.896,no,yes
+D_superiority,30,two_stage,0.8912,0.8869,0.8955,no,0.359,30,two_stage,0.8825,no,yes
+D_superiority,39,two_stage,0.8974,0.8931,0.9015,no,0.321,30,two_stage,0.8825,no,yes
+D_superiority,40,two_stage,0.8853,0.8809,0.8897,no,0.316,40,two_stage,0.9015,no,yes
+D_superiority,48,two_stage,0.893,0.8886,0.8972,no,0.29,40,two_stage,0.9015,no,yes
+D_superiority,49,two_stage,0.8969,0.8926,0.901,no,0.288,40,two_stage,0.9015,no,yes
+D_superiority,50,two_stage,0.8935,0.8892,0.8977,no,0.286,50,re_hksj_floor,0.8985,no,no
+D_superiority,59,two_stage,0.8959,0.8916,0.9001,no,0.264,50,re_hksj_floor,0.8985,no,no
+D_superiority,60,two_stage,0.8951,0.8907,0.8992,no,0.262,50,re_hksj_floor,0.8985,no,no
+D_superiority,67,two_stage,0.8991,0.8948,0.9031,yes,0.248,50,re_hksj_floor,0.8985,no,no
+D_superiority,69,two_stage,0.8986,0.8943,0.9027,yes,0.246,50,re_hksj_floor,0.8985,no,no
+D_superiority,70,two_stage,0.897,0.8927,0.9011,yes,0.243,50,re_hksj_floor,0.8985,no,no
+D_superiority,71,two_stage,0.9019,0.8976,0.9059,yes,0.242,71,two_stage,0.8975,yes,yes
+E_rank_correlation,5,t_cm,0.8994,0.8952,0.9035,yes,2.303,5,t_cm,0.8965,yes,yes
+E_rank_correlation,9,t_cm,0.9005,0.8963,0.9046,yes,1.546,8,t_cm,0.8955,yes,yes
+E_rank_correlation,10,t_cm,0.8984,0.8942,0.9026,yes,1.449,8,t_cm,0.8955,yes,yes
+E_rank_correlation,11,t_cm,0.8974,0.8932,0.9016,yes,1.369,8,t_cm,0.8955,yes,yes
+E_rank_correlation,12,t_cm,0.9017,0.8975,0.9057,yes,1.306,12,t_cm,0.895,yes,yes
+E_rank_correlation,14,t_cm,0.8979,0.8936,0.902,yes,1.196,12,t_cm,0.895,yes,yes
+E_rank_correlation,18,t_cm,0.8965,0.8922,0.9006,yes,1.041,18,t_cm,0.893,yes,yes
+E_rank_correlation,19,t_cm,0.8956,0.8913,0.8998,yes,1.01,18,t_cm,0.893,yes,yes
+E_rank_correlation,20,t_cm,0.9011,0.8969,0.9052,yes,0.984,18,t_cm,0.893,yes,yes
+E_rank_correlation,22,t_cm,0.903,0.8988,0.907,yes,0.934,18,t_cm,0.893,yes,yes
+E_rank_correlation,23,t_cm,0.8986,0.8943,0.9027,yes,0.912,23,t_cm,0.895,yes,yes
+E_rank_correlation,29,t_cm,0.8979,0.8936,0.902,yes,0.806,23,t_cm,0.895,yes,yes
+E_rank_correlation,30,t_cm,0.897,0.8927,0.9011,yes,0.793,30,t_cm,0.909,yes,yes
+E_rank_correlation,39,t_cm,0.8975,0.8933,0.9017,yes,0.692,30,t_cm,0.909,yes,yes
+E_rank_correlation,40,t_cm,0.9021,0.8979,0.9061,yes,0.683,40,t_cm,0.8965,yes,yes
+E_rank_correlation,48,t_cm,0.9029,0.8987,0.9069,yes,0.621,40,t_cm,0.8965,yes,yes
+E_rank_correlation,49,t_cm,0.8978,0.8935,0.9019,yes,0.615,40,t_cm,0.8965,yes,yes
+E_rank_correlation,50,t_cm,0.9007,0.8965,0.9048,yes,0.608,50,t_cm,0.904,yes,yes
+E_rank_correlation,59,t_cm,0.8982,0.8939,0.9023,yes,0.56,50,t_cm,0.904,yes,yes
+E_rank_correlation,60,t_cm,0.8995,0.8953,0.9036,yes,0.553,50,t_cm,0.904,yes,yes
+E_rank_correlation,67,t_cm,0.8975,0.8933,0.9017,yes,0.524,50,t_cm,0.904,yes,yes
+E_rank_correlation,69,t_cm,0.9003,0.8961,0.9044,yes,0.517,50,t_cm,0.904,yes,yes
+E_rank_correlation,70,t_cm,0.8965,0.8923,0.9007,yes,0.512,50,t_cm,0.904,yes,yes
+E_rank_correlation,71,t_cm,0.8998,0.8956,0.9039,yes,0.508,71,t_cm,0.8985,yes,yes
+F_slope,5,hl,0.7538,0.7477,0.7597,no,9.496,5,hl,0.745,no,yes
+F_slope,9,t_cm,0.7639,0.758,0.7697,no,5.319,8,hl,0.763,no,no
+F_slope,10,t_cm,0.7673,0.7614,0.7732,no,5.039,8,hl,0.763,no,no
+F_slope,11,t_cm,0.7772,0.7714,0.783,no,4.805,8,hl,0.763,no,no
+F_slope,12,t_cm,0.7871,0.7813,0.7927,no,4.603,12,t_cm,0.7935,no,yes
+F_slope,14,t_cm,0.8007,0.7951,0.8062,no,4.284,12,t_cm,0.7935,no,yes
+F_slope,18,t_cm,0.8163,0.8109,0.8216,no,3.78,18,t_cm,0.825,no,yes
+F_slope,19,t_cm,0.823,0.8177,0.8283,no,3.678,18,t_cm,0.825,no,yes
+F_slope,20,t_cm,0.8226,0.8172,0.8278,no,3.592,18,t_cm,0.825,no,yes
+F_slope,22,t_cm,0.829,0.8237,0.8342,no,3.429,18,t_cm,0.825,no,yes
+F_slope,23,t_cm,0.8305,0.8252,0.8356,no,3.343,23,t_cm,0.8365,no,yes
+F_slope,29,t_cm,0.8492,0.8442,0.8541,no,2.996,23,t_cm,0.8365,no,yes
+F_slope,30,t_cm,0.8492,0.8442,0.8541,no,2.952,30,boot_t,0.8495,no,no
+F_slope,39,boot_t,0.8656,0.8608,0.8702,no,2.962,30,boot_t,0.8495,no,yes
+F_slope,40,boot_t,0.8699,0.8651,0.8744,no,2.908,40,boot_t,0.8765,no,yes
+F_slope,48,boot_t,0.8824,0.8779,0.8868,yes,2.599,40,boot_t,0.8765,no,yes
+F_slope,49,boot_t,0.8821,0.8776,0.8865,yes,2.561,40,boot_t,0.8765,no,yes
+F_slope,50,boot_t,0.8796,0.875,0.884,yes,2.54,50,boot_t,0.8805,no,yes
+F_slope,59,boot_t,0.8891,0.8847,0.8934,yes,2.289,50,boot_t,0.8805,no,yes
+F_slope,60,boot_t,0.8883,0.8839,0.8926,yes,2.268,50,boot_t,0.8805,no,yes
+F_slope,67,boot_t,0.8923,0.8879,0.8965,yes,2.126,50,boot_t,0.8805,no,yes
+F_slope,69,boot_t,0.897,0.8927,0.9011,yes,2.095,50,boot_t,0.8805,no,yes
+F_slope,70,boot_t,0.8959,0.8916,0.9001,yes,2.074,50,boot_t,0.8805,no,yes
+F_slope,71,boot_t,0.8969,0.8926,0.901,yes,2.059,71,boot_t,0.9025,yes,yes
+G_few_recordings,5,re_hksj,0.8914,0.8871,0.8957,no,1.258,5,boot_t,0.8865,yes,no
+G_few_recordings,9,t_cm,0.9214,0.9176,0.925,yes,1.66,8,hl,0.9125,yes,no
+G_few_recordings,10,t_cm,0.9186,0.9148,0.9224,yes,1.566,8,hl,0.9125,yes,no
+G_few_recordings,11,t_cm,0.9124,0.9085,0.9163,yes,1.49,8,hl,0.9125,yes,no
+G_few_recordings,12,t_cm,0.9095,0.9054,0.9134,yes,1.421,12,t_cm,0.9115,yes,yes
+G_few_recordings,14,t_cm,0.9075,0.9034,0.9114,yes,1.314,12,t_cm,0.9115,yes,yes
+G_few_recordings,18,t_cm,0.9019,0.8977,0.9059,yes,1.153,18,t_cm,0.8995,yes,yes
+G_few_recordings,19,t_cm,0.8982,0.894,0.9024,yes,1.117,18,t_cm,0.8995,yes,yes
+G_few_recordings,20,t_cm,0.9001,0.8959,0.9042,yes,1.094,18,t_cm,0.8995,yes,yes
+G_few_recordings,22,t_cm,0.8983,0.8941,0.9025,yes,1.037,18,t_cm,0.8995,yes,yes
+G_few_recordings,23,t_cm,0.8969,0.8926,0.901,yes,1.014,23,t_cm,0.903,yes,yes
+G_few_recordings,29,t_cm,0.8956,0.8913,0.8998,yes,0.901,23,t_cm,0.903,yes,yes
+G_few_recordings,30,t_cm,0.8997,0.8955,0.9038,yes,0.883,30,t_cm,0.886,yes,yes
+G_few_recordings,39,t_cm,0.8986,0.8943,0.9027,yes,0.774,30,t_cm,0.886,yes,yes
+G_few_recordings,40,t_cm,0.8984,0.8941,0.9025,yes,0.762,40,t_cm,0.896,yes,yes
+G_few_recordings,48,t_cm,0.8996,0.8954,0.9037,yes,0.697,40,t_cm,0.896,yes,yes
+G_few_recordings,49,t_cm,0.8993,0.8951,0.9034,yes,0.691,40,t_cm,0.896,yes,yes
+G_few_recordings,50,t_cm,0.9033,0.8991,0.9073,yes,0.683,50,t_cm,0.892,yes,yes
+G_few_recordings,59,t_cm,0.8997,0.8955,0.9038,yes,0.63,50,t_cm,0.892,yes,yes
+G_few_recordings,60,t_cm,0.8985,0.8942,0.9026,yes,0.624,50,t_cm,0.892,yes,yes
+G_few_recordings,67,t_cm,0.896,0.8917,0.9002,yes,0.589,50,t_cm,0.892,yes,yes
+G_few_recordings,69,t_cm,0.8968,0.8925,0.9009,yes,0.58,50,t_cm,0.892,yes,yes
+G_few_recordings,70,t_cm,0.8967,0.8924,0.9008,yes,0.576,50,t_cm,0.892,yes,yes
+G_few_recordings,71,t_cm,0.8971,0.8928,0.9012,yes,0.572,71,t_cm,0.8915,yes,yes
+H_rare_counts,5,t_cm,0.9019,0.8977,0.9059,yes,6.514,5,hl,0.918,yes,no
+H_rare_counts,9,t_cm,0.9018,0.8976,0.9058,yes,4.381,8,t_cm,0.898,yes,yes
+H_rare_counts,10,t_cm,0.9027,0.8985,0.9067,yes,4.122,8,t_cm,0.898,yes,yes
+H_rare_counts,11,t_cm,0.8993,0.8951,0.9034,yes,3.906,8,t_cm,0.898,yes,yes
+H_rare_counts,12,t_cm,0.8979,0.8936,0.902,yes,3.715,12,t_cm,0.903,yes,yes
+H_rare_counts,14,t_cm,0.8959,0.8915,0.9,yes,3.404,12,t_cm,0.903,yes,yes
+H_rare_counts,18,t_cm,0.9033,0.8992,0.9074,yes,2.962,18,t_cm,0.903,yes,yes
+H_rare_counts,19,t_cm,0.8997,0.8955,0.9038,yes,2.878,18,t_cm,0.903,yes,yes
+H_rare_counts,20,t_cm,0.8996,0.8954,0.9037,yes,2.795,18,t_cm,0.903,yes,yes
+H_rare_counts,22,t_cm,0.8987,0.8944,0.9028,yes,2.67,18,t_cm,0.903,yes,yes
+H_rare_counts,23,t_cm,0.8995,0.8953,0.9036,yes,2.6,23,t_cm,0.8945,yes,yes
+H_rare_counts,29,t_cm,0.9005,0.8963,0.9046,yes,2.299,23,t_cm,0.8945,yes,yes
+H_rare_counts,30,t_cm,0.8988,0.8945,0.9029,yes,2.262,30,t_cm,0.897,yes,yes
+H_rare_counts,39,t_cm,0.8967,0.8924,0.9008,yes,1.974,30,t_cm,0.897,yes,yes
+H_rare_counts,40,t_cm,0.901,0.8967,0.905,yes,1.949,40,t_cm,0.896,yes,yes
+H_rare_counts,48,t_cm,0.8975,0.8933,0.9017,yes,1.775,40,t_cm,0.896,yes,yes
+H_rare_counts,49,t_cm,0.8987,0.8944,0.9028,yes,1.756,40,t_cm,0.896,yes,yes
+H_rare_counts,50,t_cm,0.9043,0.9001,0.9083,yes,1.739,50,t_cm,0.902,yes,yes
+H_rare_counts,59,t_cm,0.9002,0.8959,0.9042,yes,1.595,50,t_cm,0.902,yes,yes
+H_rare_counts,60,t_cm,0.8969,0.8926,0.901,yes,1.582,50,t_cm,0.902,yes,yes
+H_rare_counts,67,t_cm,0.8992,0.8949,0.9032,yes,1.497,50,t_cm,0.902,yes,yes
+H_rare_counts,69,t_cm,0.8967,0.8924,0.9008,yes,1.472,50,t_cm,0.902,yes,yes
+H_rare_counts,70,t_cm,0.9002,0.896,0.9043,yes,1.462,50,t_cm,0.902,yes,yes
+H_rare_counts,71,t_cm,0.8972,0.8929,0.9013,yes,1.451,71,t_cm,0.901,yes,yes
+F_slope_pw_s30,5,t_cm,0.9033,0.8992,0.9074,yes,1.324,,,,,no r3-P30 class
+F_slope_pw_s30,9,t_cm,0.8993,0.8951,0.9034,yes,0.888,,,,,no r3-P30 class
+F_slope_pw_s30,10,t_cm,0.8957,0.8914,0.8999,yes,0.84,,,,,no r3-P30 class
+F_slope_pw_s30,11,t_cm,0.8982,0.8939,0.9023,yes,0.793,,,,,no r3-P30 class
+F_slope_pw_s30,12,t_cm,0.9028,0.8986,0.9068,yes,0.756,,,,,no r3-P30 class
+F_slope_pw_s30,14,t_cm,0.9039,0.8997,0.9079,yes,0.697,,,,,no r3-P30 class
+F_slope_pw_s30,18,t_cm,0.9014,0.8972,0.9055,yes,0.607,,,,,no r3-P30 class
+F_slope_pw_s30,19,t_cm,0.9028,0.8986,0.9068,yes,0.591,,,,,no r3-P30 class
+F_slope_pw_s30,20,t_cm,0.9001,0.8959,0.9042,yes,0.576,,,,,no r3-P30 class
+F_slope_pw_s30,22,t_cm,0.8963,0.892,0.9004,yes,0.546,,,,,no r3-P30 class
+F_slope_pw_s30,23,t_cm,0.8948,0.8905,0.899,yes,0.534,,,,,no r3-P30 class
+F_slope_pw_s30,29,t_cm,0.8995,0.8953,0.9036,yes,0.474,,,,,no r3-P30 class
+F_slope_pw_s30,30,t_cm,0.9036,0.8995,0.9077,yes,0.467,,,,,no r3-P30 class
+F_slope_pw_s30,39,t_cm,0.898,0.8937,0.9021,yes,0.407,,,,,no r3-P30 class
+F_slope_pw_s30,40,t_cm,0.8953,0.891,0.8995,yes,0.403,,,,,no r3-P30 class
+F_slope_pw_s30,48,t_cm,0.8993,0.8951,0.9034,yes,0.368,,,,,no r3-P30 class
+F_slope_pw_s30,49,t_cm,0.8953,0.891,0.8995,yes,0.364,,,,,no r3-P30 class
+F_slope_pw_s30,50,t_cm,0.8999,0.8956,0.9039,yes,0.36,,,,,no r3-P30 class
+F_slope_pw_s30,59,t_cm,0.8977,0.8934,0.9018,yes,0.331,,,,,no r3-P30 class
+F_slope_pw_s30,60,t_cm,0.8997,0.8955,0.9038,yes,0.328,,,,,no r3-P30 class
+F_slope_pw_s30,67,t_cm,0.9001,0.8959,0.9042,yes,0.311,,,,,no r3-P30 class
+F_slope_pw_s30,69,t_cm,0.8955,0.8912,0.8997,yes,0.306,,,,,no r3-P30 class
+F_slope_pw_s30,70,t_cm,0.9002,0.8959,0.9042,yes,0.304,,,,,no r3-P30 class
+F_slope_pw_s30,71,t_cm,0.9,0.8957,0.904,yes,0.302,,,,,no r3-P30 class
+F_slope_pw_s365,5,re_hksj_floor,0.8564,0.8515,0.8612,no,5.265,,,,,no r3-P30 class
+F_slope_pw_s365,9,t_cm,0.9291,0.9255,0.9326,no,7.398,,,,,no r3-P30 class
+F_slope_pw_s365,10,t_cm,0.9264,0.9227,0.93,no,7.063,,,,,no r3-P30 class
+F_slope_pw_s365,11,t_cm,0.9278,0.9241,0.9313,no,6.727,,,,,no r3-P30 class
+F_slope_pw_s365,12,t_cm,0.9234,0.9197,0.9271,yes,6.414,,,,,no r3-P30 class
+F_slope_pw_s365,14,t_cm,0.9237,0.9199,0.9273,yes,6.02,,,,,no r3-P30 class
+F_slope_pw_s365,18,t_cm,0.9214,0.9176,0.925,yes,5.298,,,,,no r3-P30 class
+F_slope_pw_s365,19,t_cm,0.9178,0.9139,0.9215,yes,5.176,,,,,no r3-P30 class
+F_slope_pw_s365,20,t_cm,0.9168,0.9129,0.9205,yes,5.056,,,,,no r3-P30 class
+F_slope_pw_s365,22,t_cm,0.9142,0.9102,0.918,yes,4.817,,,,,no r3-P30 class
+F_slope_pw_s365,23,t_cm,0.9124,0.9085,0.9163,yes,4.723,,,,,no r3-P30 class
+F_slope_pw_s365,29,t_cm,0.9073,0.9033,0.9113,yes,4.23,,,,,no r3-P30 class
+F_slope_pw_s365,30,t_cm,0.9088,0.9047,0.9127,yes,4.17,,,,,no r3-P30 class
+F_slope_pw_s365,39,t_cm,0.907,0.9029,0.9109,yes,3.666,,,,,no r3-P30 class
+F_slope_pw_s365,40,t_cm,0.9038,0.8996,0.9078,yes,3.632,,,,,no r3-P30 class
+F_slope_pw_s365,48,t_cm,0.9028,0.8986,0.9068,yes,3.339,,,,,no r3-P30 class
+F_slope_pw_s365,49,t_cm,0.9006,0.8964,0.9047,yes,3.294,,,,,no r3-P30 class
+F_slope_pw_s365,50,t_cm,0.9016,0.8974,0.9057,yes,3.262,,,,,no r3-P30 class
+F_slope_pw_s365,59,t_cm,0.8998,0.8956,0.9039,yes,3.007,,,,,no r3-P30 class
+F_slope_pw_s365,60,t_cm,0.9047,0.9006,0.9087,yes,2.99,,,,,no r3-P30 class
+F_slope_pw_s365,67,t_cm,0.9017,0.8975,0.9057,yes,2.838,,,,,no r3-P30 class
+F_slope_pw_s365,69,t_cm,0.8986,0.8944,0.9028,yes,2.794,,,,,no r3-P30 class
+F_slope_pw_s365,70,t_cm,0.9036,0.8995,0.9077,yes,2.784,,,,,no r3-P30 class
+F_slope_pw_s365,71,t_cm,0.9026,0.8985,0.9067,yes,2.765,,,,,no r3-P30 class
+F_slope_pw_s3650,5,re_hksj_floor,0.9288,0.9252,0.9323,no,50.948,,,,,no r3-P30 class
+F_slope_pw_s3650,9,re_hksj,0.8822,0.8777,0.8866,yes,27.364,,,,,no r3-P30 class
+F_slope_pw_s3650,10,re_hksj,0.8883,0.8839,0.8926,yes,25.684,,,,,no r3-P30 class
+F_slope_pw_s3650,11,re_hksj,0.8902,0.8858,0.8945,yes,24.034,,,,,no r3-P30 class
+F_slope_pw_s3650,12,re_hksj,0.8933,0.889,0.8976,yes,22.574,,,,,no r3-P30 class
+F_slope_pw_s3650,14,re_hksj,0.902,0.8978,0.906,yes,20.629,,,,,no r3-P30 class
+F_slope_pw_s3650,18,t_cm,0.9206,0.9168,0.9243,yes,52.8,,,,,no r3-P30 class
+F_slope_pw_s3650,19,t_cm,0.9186,0.9147,0.9223,yes,51.576,,,,,no r3-P30 class
+F_slope_pw_s3650,20,t_cm,0.9163,0.9124,0.9201,yes,50.388,,,,,no r3-P30 class
+F_slope_pw_s3650,22,t_cm,0.9154,0.9115,0.9192,yes,48.021,,,,,no r3-P30 class
+F_slope_pw_s3650,23,t_cm,0.9133,0.9094,0.9172,yes,47.081,,,,,no r3-P30 class
+F_slope_pw_s3650,29,t_cm,0.9083,0.9043,0.9123,yes,42.178,,,,,no r3-P30 class
+F_slope_pw_s3650,30,t_cm,0.91,0.9059,0.9138,yes,41.567,,,,,no r3-P30 class
+F_slope_pw_s3650,39,t_cm,0.9076,0.9036,0.9116,yes,36.552,,,,,no r3-P30 class
+F_slope_pw_s3650,40,t_cm,0.9055,0.9014,0.9095,yes,36.212,,,,,no r3-P30 class
+F_slope_pw_s3650,48,t_cm,0.902,0.8978,0.906,yes,33.302,,,,,no r3-P30 class
+F_slope_pw_s3650,49,t_cm,0.9001,0.8958,0.9041,yes,32.854,,,,,no r3-P30 class
+F_slope_pw_s3650,50,t_cm,0.9015,0.8973,0.9056,yes,32.529,,,,,no r3-P30 class
+F_slope_pw_s3650,59,t_cm,0.9002,0.896,0.9043,yes,29.993,,,,,no r3-P30 class
+F_slope_pw_s3650,60,t_cm,0.9042,0.9001,0.9083,yes,29.814,,,,,no r3-P30 class
+F_slope_pw_s3650,67,t_cm,0.9006,0.8964,0.9047,yes,28.305,,,,,no r3-P30 class
+F_slope_pw_s3650,69,t_cm,0.8992,0.895,0.9033,yes,27.868,,,,,no r3-P30 class
+F_slope_pw_s3650,70,t_cm,0.9032,0.899,0.9072,yes,27.763,,,,,no r3-P30 class
+F_slope_pw_s3650,71,t_cm,0.9032,0.899,0.9072,yes,27.57,,,,,no r3-P30 class
+K_kappa_diff,5,jack_t,0.912,0.908,0.9158,yes,0.484,,,,,no r3-P30 class
+K_kappa_diff,9,jack_t,0.9024,0.8983,0.9065,yes,0.309,,,,,no r3-P30 class
+K_kappa_diff,10,jack_t,0.897,0.8927,0.9011,yes,0.29,,,,,no r3-P30 class
+K_kappa_diff,11,jack_t,0.9022,0.8981,0.9063,yes,0.272,,,,,no r3-P30 class
+K_kappa_diff,12,jack_t,0.8965,0.8922,0.9006,yes,0.258,,,,,no r3-P30 class
+K_kappa_diff,14,jack_t,0.8921,0.8877,0.8963,yes,0.237,,,,,no r3-P30 class
+K_kappa_diff,18,jack_t,0.8899,0.8855,0.8942,yes,0.204,,,,,no r3-P30 class
+K_kappa_diff,19,jack_t,0.8899,0.8854,0.8941,no,0.198,,,,,no r3-P30 class
+K_kappa_diff,20,jack_t,0.8924,0.8881,0.8967,yes,0.192,,,,,no r3-P30 class
+K_kappa_diff,22,jack_t,0.8885,0.8841,0.8928,no,0.183,,,,,no r3-P30 class
+K_kappa_diff,23,jack_t,0.8918,0.8874,0.896,yes,0.178,,,,,no r3-P30 class
+K_kappa_diff,29,jack_t,0.8924,0.888,0.8966,yes,0.157,,,,,no r3-P30 class
+K_kappa_diff,30,jack_t,0.8914,0.887,0.8956,yes,0.155,,,,,no r3-P30 class
+K_kappa_diff,39,jack_t,0.8914,0.887,0.8956,yes,0.135,,,,,no r3-P30 class
+K_kappa_diff,40,jack_t,0.8903,0.8859,0.8946,yes,0.133,,,,,no r3-P30 class
+K_kappa_diff,48,kb_basic,0.8756,0.871,0.8801,yes,0.116,,,,,no r3-P30 class
+K_kappa_diff,49,kb_basic,0.8767,0.872,0.8811,yes,0.114,,,,,no r3-P30 class
+K_kappa_diff,50,kb_basic,0.8806,0.876,0.885,yes,0.113,,,,,no r3-P30 class
+K_kappa_diff,59,kb_basic,0.8774,0.8728,0.8819,yes,0.104,,,,,no r3-P30 class
+K_kappa_diff,60,kb_pct,0.8845,0.88,0.8889,yes,0.104,,,,,no r3-P30 class
+K_kappa_diff,67,kb_pct,0.8844,0.8799,0.8888,yes,0.098,,,,,no r3-P30 class
+K_kappa_diff,69,kb_pct,0.8841,0.8796,0.8885,yes,0.097,,,,,no r3-P30 class
+K_kappa_diff,70,kb_pct,0.8875,0.8831,0.8919,yes,0.096,,,,,no r3-P30 class
+K_kappa_diff,71,kb_basic,0.8812,0.8767,0.8857,yes,0.096,,,,,no r3-P30 class
+K_kappa_single,5,kb_t,0.8581,0.8532,0.8629,no,6976517065.606,,,,,no r3-P30 class
+K_kappa_single,9,kb_t,0.8552,0.8503,0.86,no,0.641,,,,,no r3-P30 class
+K_kappa_single,10,kb_t,0.8539,0.8489,0.8587,no,0.58,,,,,no r3-P30 class
+K_kappa_single,11,jack_t,0.8629,0.858,0.8675,no,0.438,,,,,no r3-P30 class
+K_kappa_single,12,kb_t,0.858,0.8531,0.8628,no,0.5,,,,,no r3-P30 class
+K_kappa_single,14,kb_t,0.8622,0.8574,0.867,no,0.447,,,,,no r3-P30 class
+K_kappa_single,18,kb_t,0.8725,0.8678,0.8771,no,0.374,,,,,no r3-P30 class
+K_kappa_single,19,kb_t,0.8771,0.8725,0.8816,no,0.36,,,,,no r3-P30 class
+K_kappa_single,20,kb_t,0.8801,0.8756,0.8846,no,0.349,,,,,no r3-P30 class
+K_kappa_single,22,kb_t,0.8782,0.8736,0.8827,no,0.329,,,,,no r3-P30 class
+K_kappa_single,23,kb_t,0.8815,0.8769,0.8859,no,0.321,,,,,no r3-P30 class
+K_kappa_single,29,kb_t,0.8921,0.8877,0.8963,yes,0.278,,,,,no r3-P30 class
+K_kappa_single,30,kb_t,0.8883,0.8839,0.8926,yes,0.272,,,,,no r3-P30 class
+K_kappa_single,39,kb_t,0.8949,0.8906,0.8991,yes,0.234,,,,,no r3-P30 class
+K_kappa_single,40,kb_t,0.8939,0.8895,0.898,yes,0.23,,,,,no r3-P30 class
+K_kappa_single,48,kb_bca,0.8769,0.8722,0.8813,yes,0.19,,,,,no r3-P30 class
+K_kappa_single,49,kb_bca,0.8799,0.8753,0.8843,yes,0.188,,,,,no r3-P30 class
+K_kappa_single,50,kb_bca,0.8781,0.8735,0.8826,yes,0.187,,,,,no r3-P30 class
+K_kappa_single,59,kb_bca,0.8809,0.8763,0.8853,yes,0.172,,,,,no r3-P30 class
+K_kappa_single,60,kb_bca,0.8833,0.8788,0.8877,yes,0.171,,,,,no r3-P30 class
+K_kappa_single,67,kb_bca,0.8833,0.8788,0.8877,yes,0.162,,,,,no r3-P30 class
+K_kappa_single,69,kb_bca,0.8835,0.879,0.8879,yes,0.16,,,,,no r3-P30 class
+K_kappa_single,70,kb_bca,0.8868,0.8823,0.8911,yes,0.159,,,,,no r3-P30 class
+K_kappa_single,71,kb_bca,0.8801,0.8756,0.8846,yes,0.158,,,,,no r3-P30 class
+C_standardised_xfit,5,t_cm,0.9031,0.8989,0.9071,yes,25.645,,,,,no r3-P30 class
+C_standardised_xfit,9,two_stage,0.8831,0.8785,0.8874,yes,3.691,,,,,no r3-P30 class
+C_standardised_xfit,10,two_stage,0.8877,0.8832,0.892,yes,3.314,,,,,no r3-P30 class
+C_standardised_xfit,11,two_stage,0.889,0.8846,0.8933,yes,3.018,,,,,no r3-P30 class
+C_standardised_xfit,12,two_stage,0.8919,0.8875,0.8961,yes,2.782,,,,,no r3-P30 class
+C_standardised_xfit,14,two_stage,0.8986,0.8944,0.9028,yes,2.466,,,,,no r3-P30 class
+C_standardised_xfit,18,two_stage,0.901,0.8967,0.905,yes,2.048,,,,,no r3-P30 class
+C_standardised_xfit,19,two_stage,0.9058,0.9017,0.9098,yes,1.981,,,,,no r3-P30 class
+C_standardised_xfit,20,t_cm,0.8875,0.883,0.8918,yes,1.776,,,,,no r3-P30 class
+C_standardised_xfit,22,t_cm,0.8868,0.8823,0.8911,yes,1.662,,,,,no r3-P30 class
+C_standardised_xfit,23,t_cm,0.883,0.8785,0.8874,yes,1.613,,,,,no r3-P30 class
+C_standardised_xfit,29,t_cm,0.8874,0.883,0.8918,yes,1.392,,,,,no r3-P30 class
+C_standardised_xfit,30,t_cm,0.8864,0.8819,0.8907,yes,1.36,,,,,no r3-P30 class
+C_standardised_xfit,39,t_cm,0.8881,0.8836,0.8923,yes,1.161,,,,,no r3-P30 class
+C_standardised_xfit,40,t_cm,0.8872,0.8828,0.8916,yes,1.145,,,,,no r3-P30 class
+C_standardised_xfit,48,t_cm,0.8874,0.883,0.8918,yes,1.031,,,,,no r3-P30 class
+C_standardised_xfit,49,t_cm,0.8862,0.8817,0.8905,yes,1.019,,,,,no r3-P30 class
+C_standardised_xfit,50,t_cm,0.8875,0.8831,0.8919,yes,1.004,,,,,no r3-P30 class
+C_standardised_xfit,59,t_cm,0.8861,0.8816,0.8904,yes,0.917,,,,,no r3-P30 class
+C_standardised_xfit,60,t_cm,0.8888,0.8843,0.893,yes,0.907,,,,,no r3-P30 class
+C_standardised_xfit,67,t_cm,0.8878,0.8833,0.8921,yes,0.854,,,,,no r3-P30 class
+C_standardised_xfit,69,t_cm,0.8893,0.8849,0.8936,yes,0.841,,,,,no r3-P30 class
+C_standardised_xfit,70,t_cm,0.8909,0.8865,0.8951,yes,0.835,,,,,no r3-P30 class
+C_standardised_xfit,71,t_cm,0.8858,0.8813,0.8901,yes,0.826,,,,,no r3-P30 class

@@ -1,0 +1,19 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q06: authority placement and discernment, by voice. Families are named by what is said, never as a reply or a sign of anything. Margin log 0.223 (0.80 to 1.25); no direction is named.
+# Made 2026-12-02T20:42:25Z (UTC, from the clock) by the step-2 publication code.
+# F-A4a: LISTENER-AUTH hits per 1,000 second-person tokens (E3's control) by tenth of running time and voice; tenths merged by one fixed rule until each bin has 5 or more creators with a hit in each voice; described, no reading.
+voice,tenths,status,creators,listener_authority_per_1000_second_person_tokens,low,high,placebo_band
+claimed,1 to 4,computed,40 to 49,0.638,-0.022,1.299,0.306 to 6.597
+claimed,5 to 6,computed,40 to 49,1.304,0.482,2.127,0.276 to 6.048
+claimed,7 to 8,computed,40 to 49,1.437,0.871,2.003,0.245 to 3.829
+claimed,9 to 10,computed,40 to 49,0.811,0.243,1.379,0.124 to 3.953
+own,1 to 4,computed,40 to 49,3.560,0.672,6.447,0.503 to 6.308
+own,5 to 6,computed,30 to 39,1.518,0.072,2.963,0.035 to 10.159
+own,7 to 8,computed,30 to 39,1.413,0.302,2.525,0.089 to 9.306
+own,9 to 10,computed,40 to 49,3.584,0.991,6.178,0.097 to 3.515

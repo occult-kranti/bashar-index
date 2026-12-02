@@ -1,0 +1,32 @@
+{
+ "entry": "f4-Q08",
+ "step": "fourth panel, step 2 (registration 3.3): the by-voice and label-based rows",
+ "status": "Exploratory; not a test of H1-H10. Final version of step 2 (the lead's decision 177).",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "model_coded": "The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.",
+ "made_utc": "2026-12-02T20:46:08Z",
+ "prespecification": {
+  "file": "private/prespec.md (kept privately)",
+  "sha256": "244000d109281fadfac6df6eb0cd0482f480d76e57c5aef5de1f15e34d5df782",
+  "hashed_utc": "2026-11-27T19:26:17Z"
+ },
+ "amendments": {},
+ "common_prespecification_sha256": "fc668938a1902b1dbdf5eac1d0158a52c10db14d3e240cdb33429853bb052d44",
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "71584411fe208b4de98d1d893bbd10802d7a3a30c30b723c2e95d34f65e77246",
+  "contacts.md": "35ec24c27ac38be6fd32e9c21d6703ff76310699717b2fe431d477397a33758d",
+  "public/data-f4-Q08-accounts.csv": "7695f3d101a23ec1507e01fb341b079378c95856d210358f424c3b47fe1c97c8",
+  "public/data-f4-Q08-balance.csv": "cb93d4a29c76b21ef3161c52835d4f9beed42e6996b8599d98a05d6ddf4c9f73",
+  "public/data-f4-Q08-co-use-by-voice.csv": "0bff32b3433a4b75e92f0a74f6088ef6d5a2669f1bb411f587e61a72bffdcc1a",
+  "public/data-f4-Q08-families-by-voice.csv": "936379cee6b652d250e057ae422aee9e3581ac477445ee6820c379976e672a6a",
+  "public/data-f4-Q08-primary.csv": "81bb070023e77dd424ae2e9d9fad57f96135d69e8eea34497ad8f54303741e08",
+  "public/data-f4-Q08-repertoires.csv": "38cb6cd4430c061606ade5e16a008f4d7eea681c82894078ed559fb01c1b2598",
+  "public/data-f4-Q08-strands.csv": "1774785aebee6a280f8b00b6e4f021fd4938390c2d02c93c4db1b596186b990f",
+  "public/data-f4-Q08-term-influence-primary.csv": "48cd8061f58aff060d610a96ebc4cd2fd8fad3a8f321c01b8fd3906760a67b94",
+  "public/fig-f4-Q08-families-by-voice.pdf": "c43896d139d21e2b5cb7d4c5c42611f882bb03b69c0b7522bcc1e42d660c2df1",
+  "public/fig-f4-Q08-families-by-voice.png": "8b1990568ef116d305ad3384901e1a67e15a3367895c84b9f2bf5684cffed25a"
+ }
+}

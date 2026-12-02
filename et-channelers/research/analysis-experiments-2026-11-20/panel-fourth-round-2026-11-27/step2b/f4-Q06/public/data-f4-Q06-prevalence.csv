@@ -1,0 +1,21 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. Model-coded labels, where any are named, are not checked by a person; agreement, never accuracy.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# A second description on a disjoint set: the 48 development creators (primary row); the published 23 as the published reference where main prints them; the 71 described only, and their values not printed where main prints no 23 value (decision 166). Never 'replication' or 'confirmed'.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# f4-Q06, T-A4a and T-A5a's family status, voice-free: per family, the thin-rule status on the 48 on the family's base (speech; TEACH-OFFER on the page base: distinct titles and description lines per creator, so a repeated template weighs once), creators using it as a band of the 48, the creator-balanced rate per 10,000 tokens, and the terms used by 5 or more of the 48. 'Self-described awareness', never a clinical or memory claim; families named by what is said.
+# Made 2026-12-02T20:41:57Z (UTC, from the clock) by the step-2b publication code.
+family,base,status_48,creators_using_48,rate_per_10k_48,terms_used_by_5_of_48,rate_71_described,reference_23
+INNER-DIR,speech,computed,30 or more of the 48,1.420,trust yourself; go within; listen to your heart; follow your heart; ask your heart; the answers are within you; your own authority,not printed (privacy rule; decision 166),no published 23-creator value (the list is new in deposit 5)
+OUTER-DIR,speech,computed,30 or more of the 48,0.944,"listen to us; receive this; allow us; trust us, heed our words; we ask you",not printed (privacy rule; decision 166),no published 23-creator value (the list is new in deposit 5)
+LISTENER-AUTH,speech,computed,30 or more of the 48,0.846,use your discernment; if it resonates; decide for yourself,not printed (privacy rule; decision 166),no published 23-creator value (the list is new in deposit 5)
+FILTER,speech,not computed (too few terms or creators),,,,,no published 23-creator value (the list is new in deposit 5)
+AUTONOMY,speech,not computed (too few terms or creators),,,,,no published 23-creator value (the list is new in deposit 5)
+MONEY,speech,not computed (too few terms or creators),,,,,no published 23-creator value (the list is new in deposit 5)
+AWARE,speech,computed,20 to 29 of the 48,0.302,i don't remember; i was aware; i was away or stepped aside; i'm back,not printed (privacy rule; decision 166),no published 23-creator value (the list is new in deposit 5)
+ORIGIN-LEARNED,speech,computed,10 to 19 of the 48,0.122,learned practice,not printed (privacy rule; decision 166),no published 23-creator value (the list is new in deposit 5)
+ORIGIN-SPONT,speech,not computed (too few terms or creators),,,,,no published 23-creator value (the list is new in deposit 5)
+ORIGIN-CALLING,speech,not computed (too few terms or creators),,,,,no published 23-creator value (the list is new in deposit 5)
+ORIGIN-SPONT (sensitivity: 'f4-Q06: all listed forms'),speech,not computed (too few terms or creators),,,,,no published 23-creator value (the list is new in deposit 5)
+TEACH-OFFER,page (distinct titles and description lines),not printed (privacy rule),,,,,no published 23-creator value (the list is new in deposit 5)

@@ -1,0 +1,18 @@
+{
+ "entry": "f4-Q01",
+ "step": "fourth panel, step 2 (registration 3.3): the by-voice and label-based rows",
+ "status": "Exploratory; not a test of H1-H10. Final version of step 2 (the lead's decision 177).",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "model_coded": "The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.",
+ "made_utc": "2026-12-02T20:46:08Z",
+ "prespecification": "none: nothing of this entry runs in step 2",
+ "amendments": {},
+ "common_prespecification_sha256": "fc668938a1902b1dbdf5eac1d0158a52c10db14d3e240cdb33429853bb052d44",
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "866d1727c27f26160de7bd1e3cd52693ddb2bfada89deda33b300e2d61006900",
+  "contacts.md": "87a4289fd88b89d00d865337da5fbd10ac848c1b680e97a17dacd9f92858267c"
+ }
+}

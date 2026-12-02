@@ -1,0 +1,159 @@
+# Exploratory; not a test of H1-H10.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# Fourth-round panel, deposit 5, addendum: r3-P30 version 2, the calibration battery for interval methods (f4-Q09 (ii)), run to its public card (r3-P30-v2-card.md, SHA-256 dcf3e7cf...ce4b).
+# Label-free analogues of the seen creators: recognizer output (counts per sentence unit, CAL's seen-only cache) and, for the slope class, the stored upload days of seen recordings; recognizer output and listing metadata are not checked by a person; no label is read. Each simulated data set draws creators (channels for the slope class) with replacement from a pool of seen creators, and the pool is the population; coverage is read at the pool's truth.
+# creators_simulated is a design constant, not a count of any group. An exact count on the grid reads its own row; an exact count off the grid reads the row of the largest grid count at or below it; a printed band reads the band table (interval-choice-v2-bands.csv); below 5: not computed.
+# Data sets per point: 20,000 at the used counts and 2,000 elsewhere (count 8; P_paired_persistence and I_icc at every count). Monte Carlo SE of a coverage near 0.90: about 0.0021 at 20,000 and 0.0067 at 2,000. Resamples: 999 per bootstrap interval of r3-P30's methods, boot_pct_refit and wcb_webb; 2,000 for kb_pct, kb_basic, kb_bca and kb_t. Base seed 2026112771, one stream per cell and count.
+# Holds (smoothed, binding): the Monte Carlo 95% interval (Wilson) of the coverage overlaps 0.88 to 0.92 and the lower end of each one-sided miss's Monte Carlo 95% interval is 0.07 or less. r3-P30's deposited rule (coverage within 0.02 of 0.90, each one-sided miss 0.07 or less) prints beside, never binding.
+# Band rule (card 7.5): a printed band reads the grid counts from the largest grid count at or below its lowest possible count to the largest at or below its highest. Its choice: the cell's default if it holds (smoothed) at every one; else the selectable method that holds at every one with the smallest mean of its mean widths in margins; else 'no method holds across the band', naming the method with the smallest largest coverage error. Lowest coverage, largest one-sided miss and the width range are the chosen method's over the band's counts.
+choice_cell,band,grid_counts_read,band_choice,band_choice_name,holds_across_band,lowest_coverage,largest_one_sided_miss,mean_width_in_margins_min,mean_width_in_margins_max,note
+A_log_ratio,5 to 9,5 8 9,re_hksj_floor,"HKSJ, DL-floored",yes,0.8971,0.0728,0.433,0.619,
+A_log_ratio,10 to 19,10 11 12 14 18 19,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.8969,0.0722,0.283,0.395,
+A_log_ratio,20 to 29,20 22 23 29,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.9059,0.0663,0.231,0.277,
+A_log_ratio,30 to 39,30 39,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.9073,0.0663,0.201,0.228,
+A_log_ratio,40 to 49,40 48 49,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.907,0.0675,0.18,0.198,
+A_log_ratio,50 to 59,50 59,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.9068,0.066,0.164,0.178,
+A_log_ratio,60 to 69,60 67 69,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.9096,0.0664,0.152,0.163,
+A_log_ratio,all but fewer than 5 of the 71,67 69 70,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.9078,0.0668,0.152,0.155,
+B_share_difference,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),yes,0.904,0.0515,1.02,1.453,
+B_share_difference,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),yes,0.9024,0.0686,0.702,0.967,
+B_share_difference,20 to 29,20 22 23 29,hl,"Hodges-Lehmann, exact signed-rank interval",yes,0.8965,0.0609,0.387,0.483,
+B_share_difference,30 to 39,30 39,hl,"Hodges-Lehmann, exact signed-rank interval",yes,0.8974,0.0615,0.323,0.38,
+B_share_difference,40 to 49,40 48 49,hl,"Hodges-Lehmann, exact signed-rank interval",yes,0.8953,0.0609,0.284,0.319,
+B_share_difference,50 to 59,50 59,hl,"Hodges-Lehmann, exact signed-rank interval",yes,0.894,0.0619,0.255,0.28,
+B_share_difference,60 to 69,60 67 69,hl,"Hodges-Lehmann, exact signed-rank interval",yes,0.8942,0.0624,0.235,0.254,
+B_share_difference,all but fewer than 5 of the 71,67 69 70,hl,"Hodges-Lehmann, exact signed-rank interval",yes,0.8942,0.0624,0.233,0.238,
+B1_share_one_recording,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),yes,0.9022,0.0579,2.151,3.171,
+B1_share_one_recording,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),yes,0.8986,0.0581,1.43,2.031,
+B1_share_one_recording,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.8982,0.0581,1.143,1.388,
+B1_share_one_recording,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.9003,0.0544,0.98,1.124,
+B1_share_one_recording,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8985,0.0557,0.873,0.969,
+B1_share_one_recording,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8963,0.0568,0.793,0.862,
+B1_share_one_recording,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8989,0.0572,0.733,0.787,
+B1_share_one_recording,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.899,0.0556,0.728,0.744,
+C_standardised,5 to 9,5 8 9,hl,"Hodges-Lehmann, exact signed-rank interval",no,0.8778,0.1057,2.414,4.569,no method holds across the band
+C_standardised,10 to 19,10 11 12 14 18 19,two_stage,"two-stage bootstrap (creators, then recordings)",no,0.8908,0.0781,1.686,2.251,no method holds across the band
+C_standardised,20 to 29,20 22 23 29,boot_t,creator bootstrap-t,yes,0.8877,0.0653,1.295,1.6,
+C_standardised,30 to 39,30 39,boot_t,creator bootstrap-t,yes,0.8905,0.0597,1.097,1.266,
+C_standardised,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8923,0.072,0.96,1.066,
+C_standardised,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8942,0.0654,0.875,0.952,
+C_standardised,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8935,0.068,0.807,0.867,
+C_standardised,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8935,0.0671,0.802,0.82,
+D_superiority,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),no,0.8869,0.097,0.646,0.925,no method holds across the band
+D_superiority,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),no,0.8792,0.1031,0.439,0.61,no method holds across the band
+D_superiority,20 to 29,20 22 23 29,two_stage,"two-stage bootstrap (creators, then recordings)",no,0.8845,0.0902,0.365,0.43,no method holds across the band
+D_superiority,30 to 39,30 39,two_stage,"two-stage bootstrap (creators, then recordings)",no,0.8912,0.0806,0.321,0.359,no method holds across the band
+D_superiority,40 to 49,40 48 49,two_stage,"two-stage bootstrap (creators, then recordings)",no,0.8853,0.0864,0.288,0.316,no method holds across the band
+D_superiority,50 to 59,50 59,two_stage,"two-stage bootstrap (creators, then recordings)",no,0.8935,0.0774,0.264,0.286,no method holds across the band
+D_superiority,60 to 69,60 67 69,two_stage,"two-stage bootstrap (creators, then recordings)",no,0.8951,0.0742,0.246,0.262,no method holds across the band
+D_superiority,all but fewer than 5 of the 71,67 69 70,two_stage,"two-stage bootstrap (creators, then recordings)",yes,0.897,0.0735,0.243,0.248,
+E_rank_correlation,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),yes,0.894,0.06,1.546,2.303,
+E_rank_correlation,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),yes,0.8956,0.0593,1.01,1.449,
+E_rank_correlation,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.8979,0.058,0.806,0.984,
+E_rank_correlation,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.897,0.0584,0.692,0.793,
+E_rank_correlation,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8978,0.0559,0.615,0.683,
+E_rank_correlation,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8982,0.0549,0.56,0.608,
+E_rank_correlation,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8975,0.0569,0.517,0.553,
+E_rank_correlation,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8965,0.0569,0.512,0.524,
+F_slope,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),no,0.7319,0.2653,5.319,7.415,no method holds across the band
+F_slope,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),no,0.7673,0.2268,3.678,5.039,no method holds across the band
+F_slope,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),no,0.8226,0.1657,2.996,3.592,no method holds across the band
+F_slope,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),no,0.8492,0.1333,2.592,2.952,no method holds across the band
+F_slope,40 to 49,40 48 49,boot_t,creator bootstrap-t,no,0.8699,0.0863,2.561,2.908,no method holds across the band
+F_slope,50 to 59,50 59,boot_t,creator bootstrap-t,yes,0.8796,0.073,2.289,2.54,
+F_slope,60 to 69,60 67 69,boot_t,creator bootstrap-t,yes,0.8883,0.0643,2.095,2.268,
+F_slope,all but fewer than 5 of the 71,67 69 70,boot_t,creator bootstrap-t,yes,0.8923,0.0603,2.074,2.126,
+G_few_recordings,5 to 9,5 8 9,re_hksj,Hartung-Knapp-Sidik-Jonkman,no,0.877,0.1124,0.781,1.258,no method holds across the band
+G_few_recordings,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),yes,0.8982,0.064,1.117,1.566,
+G_few_recordings,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.8956,0.0633,0.901,1.094,
+G_few_recordings,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.8986,0.06,0.774,0.883,
+G_few_recordings,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8984,0.059,0.691,0.762,
+G_few_recordings,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8997,0.0546,0.63,0.683,
+G_few_recordings,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.896,0.0575,0.58,0.624,
+G_few_recordings,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.896,0.0586,0.576,0.589,
+H_rare_counts,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),yes,0.893,0.059,4.381,6.514,
+H_rare_counts,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),yes,0.8959,0.0619,2.878,4.122,
+H_rare_counts,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.8987,0.0567,2.299,2.795,
+H_rare_counts,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.8967,0.0576,1.974,2.262,
+H_rare_counts,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8975,0.0566,1.756,1.949,
+H_rare_counts,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.9002,0.0539,1.595,1.739,
+H_rare_counts,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8967,0.057,1.472,1.582,
+H_rare_counts,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8967,0.057,1.462,1.497,
+F_slope_pw_s30,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),yes,0.8993,0.0707,0.888,1.324,
+F_slope_pw_s30,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),yes,0.8957,0.0711,0.591,0.84,
+F_slope_pw_s30,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.8948,0.0703,0.474,0.576,
+F_slope_pw_s30,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.898,0.0634,0.407,0.467,
+F_slope_pw_s30,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8953,0.0666,0.364,0.403,
+F_slope_pw_s30,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8977,0.0642,0.331,0.36,
+F_slope_pw_s30,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8955,0.0629,0.306,0.328,
+F_slope_pw_s30,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8955,0.0629,0.304,0.311,
+F_slope_pw_s30,10-14 (TL-7.1's printed channel band),10 11 12 14,t_cm,t on creator values (channel slopes for the slope class),yes,0.8957,0.0711,0.697,0.84,
+F_slope_pw_s30,all but fewer than 5 of TL-7.1's 10-14 (r3-P36),5 8 9 10 11 12,t_cm,t on creator values (channel slopes for the slope class),yes,0.8957,0.0711,0.756,1.324,
+F_slope_pw_s365,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),no,0.9291,0.0396,7.398,10.558,no method holds across the band
+F_slope_pw_s365,10 to 19,10 11 12 14 18 19,t_cm,t on creator values (channel slopes for the slope class),no,0.9178,0.0436,5.176,7.063,no method holds across the band
+F_slope_pw_s365,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.9073,0.0498,4.23,5.056,
+F_slope_pw_s365,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.907,0.0493,3.666,4.17,
+F_slope_pw_s365,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.9006,0.0508,3.294,3.632,
+F_slope_pw_s365,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8998,0.0522,3.007,3.262,
+F_slope_pw_s365,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8986,0.0534,2.794,2.99,
+F_slope_pw_s365,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8986,0.0534,2.784,2.838,
+F_slope_pw_s365,10-14 (TL-7.1's printed channel band),10 11 12 14,t_cm,t on creator values (channel slopes for the slope class),no,0.9234,0.0415,6.02,7.063,no method holds across the band
+F_slope_pw_s365,all but fewer than 5 of TL-7.1's 10-14 (r3-P36),5 8 9 10 11 12,t_cm,t on creator values (channel slopes for the slope class),no,0.9234,0.0415,6.414,10.558,no method holds across the band
+F_slope_pw_s3650,5 to 9,5 8 9,re_hksj_floor,"HKSJ, DL-floored",no,0.9085,0.0475,29.159,50.948,no method holds across the band
+F_slope_pw_s3650,10 to 19,10 11 12 14 18 19,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.8883,0.0617,17.367,25.684,
+F_slope_pw_s3650,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.9083,0.0467,42.178,50.388,
+F_slope_pw_s3650,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.9076,0.0462,36.552,41.567,
+F_slope_pw_s3650,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.9001,0.0518,32.854,36.212,
+F_slope_pw_s3650,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.9002,0.0502,29.993,32.529,
+F_slope_pw_s3650,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8992,0.051,27.868,29.814,
+F_slope_pw_s3650,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8992,0.051,27.763,28.305,
+F_slope_pw_s3650,10-14 (TL-7.1's printed channel band),10 11 12 14,re_hksj,Hartung-Knapp-Sidik-Jonkman,yes,0.8883,0.0617,20.629,25.684,
+F_slope_pw_s3650,all but fewer than 5 of TL-7.1's 10-14 (r3-P36),5 8 9 10 11 12,re_hksj_floor,"HKSJ, DL-floored",no,0.9085,0.0475,23.881,50.948,no method holds across the band
+K_kappa_diff,5 to 9,5 8 9,jack_t,delete-one-creator jackknife t,yes,0.9024,0.0608,0.309,0.484,
+K_kappa_diff,10 to 19,10 11 12 14 18 19,jack_t,delete-one-creator jackknife t,no,0.8899,0.0736,0.198,0.29,no method holds across the band
+K_kappa_diff,20 to 29,20 22 23 29,jack_t,delete-one-creator jackknife t,no,0.8885,0.0751,0.157,0.192,no method holds across the band
+K_kappa_diff,30 to 39,30 39,jack_t,delete-one-creator jackknife t,yes,0.8914,0.0711,0.135,0.155,
+K_kappa_diff,40 to 49,40 48 49,jack_t,delete-one-creator jackknife t,yes,0.8903,0.0673,0.12,0.133,
+K_kappa_diff,50 to 59,50 59,kb_basic,"basic bootstrap (2,000)",yes,0.8774,0.0675,0.104,0.113,
+K_kappa_diff,60 to 69,60 67 69,kb_pct,"creator bootstrap percentile (2,000)",yes,0.8841,0.0721,0.097,0.104,
+K_kappa_diff,all but fewer than 5 of the 71,67 69 70,kb_pct,"creator bootstrap percentile (2,000)",yes,0.8841,0.0721,0.096,0.098,
+K_kappa_single,5 to 9,5 8 9,kb_t,"bootstrap-t with jackknife SEs (2,000)",no,0.854,0.1006,0.641,6976517065.606,no method holds across the band
+K_kappa_single,10 to 19,10 11 12 14 18 19,kb_t,"bootstrap-t with jackknife SEs (2,000)",no,0.8539,0.1024,0.36,0.58,no method holds across the band
+K_kappa_single,20 to 29,20 22 23 29,kb_t,"bootstrap-t with jackknife SEs (2,000)",no,0.8782,0.0798,0.278,0.349,no method holds across the band
+K_kappa_single,30 to 39,30 39,kb_t,"bootstrap-t with jackknife SEs (2,000)",yes,0.8883,0.0692,0.234,0.272,
+K_kappa_single,40 to 49,40 48 49,kb_t,"bootstrap-t with jackknife SEs (2,000)",yes,0.8939,0.063,0.205,0.23,
+K_kappa_single,50 to 59,50 59,kb_bca,"BCa bootstrap (2,000)",yes,0.8781,0.0664,0.172,0.187,
+K_kappa_single,60 to 69,60 67 69,kb_bca,"BCa bootstrap (2,000)",yes,0.8833,0.0628,0.16,0.171,
+K_kappa_single,all but fewer than 5 of the 71,67 69 70,kb_bca,"BCa bootstrap (2,000)",yes,0.8833,0.0628,0.159,0.162,
+C_standardised_xfit,5 to 9,5 8 9,hl,"Hodges-Lehmann, exact signed-rank interval",no,0.8843,0.0838,3.778,32.8,no method holds across the band
+C_standardised_xfit,10 to 19,10 11 12 14 18 19,two_stage,"two-stage bootstrap (creators, then recordings)",yes,0.8877,0.0627,1.981,3.314,
+C_standardised_xfit,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),yes,0.883,0.0712,1.392,1.776,
+C_standardised_xfit,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),yes,0.8864,0.0654,1.161,1.36,
+C_standardised_xfit,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8862,0.064,1.019,1.145,
+C_standardised_xfit,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),yes,0.8861,0.0632,0.917,1.004,
+C_standardised_xfit,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8878,0.0614,0.841,0.907,
+C_standardised_xfit,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8878,0.0614,0.835,0.854,
+P_paired_persistence,5 to 9,5 8 9,t_cm,t on creator values (channel slopes for the slope class),yes,0.9015,0.073,0.947,1.297,
+P_paired_persistence,10 to 19,10 11 12 14 18 19,hl,"Hodges-Lehmann, exact signed-rank interval",no,0.8875,0.094,0.457,0.82,no method holds across the band
+P_paired_persistence,20 to 29,20 22 23 29,t_cm,t on creator values (channel slopes for the slope class),no,0.8835,0.0895,0.546,0.651,no method holds across the band
+P_paired_persistence,30 to 39,30 39,t_cm,t on creator values (channel slopes for the slope class),no,0.886,0.089,0.479,0.536,no method holds across the band
+P_paired_persistence,40 to 49,40 48 49,t_cm,t on creator values (channel slopes for the slope class),yes,0.8855,0.081,0.421,0.463,
+P_paired_persistence,50 to 59,50 59,t_cm,t on creator values (channel slopes for the slope class),no,0.8795,0.0875,0.383,0.415,no method holds across the band
+P_paired_persistence,60 to 69,60 67 69,t_cm,t on creator values (channel slopes for the slope class),yes,0.8875,0.081,0.357,0.382,
+P_paired_persistence,all but fewer than 5 of the 71,67 69 70,t_cm,t on creator values (channel slopes for the slope class),yes,0.8875,0.0775,0.352,0.36,
+I_icc_cons,5 to 9,5 8 9,kb_pct,"creator bootstrap percentile (2,000)",no,0.7485,0.203,6.084,9.265,no method holds across the band
+I_icc_cons,10 to 19,10 11 12 14 18 19,kb_pct,"creator bootstrap percentile (2,000)",no,0.7595,0.197,4.778,6.035,no method holds across the band
+I_icc_cons,20 to 29,20 22 23 29,kb_pct,"creator bootstrap percentile (2,000)",no,0.778,0.1795,4.247,4.738,no method holds across the band
+I_icc_cons,30 to 39,30 39,kb_pct,"creator bootstrap percentile (2,000)",no,0.803,0.1545,3.859,4.19,no method holds across the band
+I_icc_cons,40 to 49,40 48 49,kb_pct,"creator bootstrap percentile (2,000)",no,0.8195,0.142,3.673,3.895,no method holds across the band
+I_icc_cons,50 to 59,50 59,kb_pct,"creator bootstrap percentile (2,000)",no,0.827,0.138,3.5,3.649,no method holds across the band
+I_icc_cons,60 to 69,60 67 69,kb_pct,"creator bootstrap percentile (2,000)",no,0.8415,0.118,3.276,3.43,no method holds across the band
+I_icc_cons,all but fewer than 5 of the 71,67 69 70,kb_pct,"creator bootstrap percentile (2,000)",no,0.8405,0.117,3.262,3.303,no method holds across the band
+I_icc_abs,5 to 9,5 8 9,kb_pct,"creator bootstrap percentile (2,000)",no,0.7725,0.1685,6.122,8.788,no method holds across the band
+I_icc_abs,10 to 19,10 11 12 14 18 19,kb_pct,"creator bootstrap percentile (2,000)",no,0.7765,0.174,4.838,6.063,no method holds across the band
+I_icc_abs,20 to 29,20 22 23 29,kb_pct,"creator bootstrap percentile (2,000)",no,0.795,0.1595,4.287,4.798,no method holds across the band
+I_icc_abs,30 to 39,30 39,kb_pct,"creator bootstrap percentile (2,000)",no,0.8075,0.143,3.889,4.228,no method holds across the band
+I_icc_abs,40 to 49,40 48 49,kb_pct,"creator bootstrap percentile (2,000)",no,0.827,0.129,3.697,3.926,no method holds across the band
+I_icc_abs,50 to 59,50 59,kb_pct,"creator bootstrap percentile (2,000)",no,0.8365,0.127,3.516,3.674,no method holds across the band
+I_icc_abs,60 to 69,60 67 69,kb_pct,"creator bootstrap percentile (2,000)",no,0.8445,0.111,3.291,3.447,no method holds across the band
+I_icc_abs,all but fewer than 5 of the 71,67 69 70,kb_pct,"creator bootstrap percentile (2,000)",no,0.841,0.1085,3.276,3.321,no method holds across the band

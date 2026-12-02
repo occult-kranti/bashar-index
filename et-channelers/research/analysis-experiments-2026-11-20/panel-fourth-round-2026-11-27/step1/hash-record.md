@@ -893,3 +893,7 @@ f4-Q04/README.md, decision-172 amendment item 1: the sentence that stated the re
 |---|---|
 | f4-Q04/README.md | 596b9db97acfaca79cfb61117e57af5430533fc17c6f9cbd3fd1e3ca5a832646 |
 | f4-Q04/status.json | 2f081db4b20f45a211836a3e2fc9c56cc665263aee7a98ce551b51b6741c6430 |
+
+2026-12-02T20:46:48Z (UTC, from `date -u`): f4-Q04/README.md, the primary's paragraph: the reason the 71's estimate is not printed now reads in general words ("not printed (privacy rule; decision 166)"); no value changed. `f4-Q04/README.md` is now `d108e6c493140ee496a7a69443c3f36dada5e95a8f8b0f2bde6e96d520dda09e`, `f4-Q04/status.json` is now `a53558d553fba09d8a0b1d42c887a14c3befcb9973edf61492bc19d213a53515`.
+
+2026-12-02T20:48:11Z (UTC, from `date -u`): README.md, a dated correction in words appended (the multiplicity sentence; r3-P46's status cell); no value changed. `README.md` is now `c5bd59bfb89de7068a3ea7d889d129eaa5521e6b7ae33e09a0065ece8062a491`.

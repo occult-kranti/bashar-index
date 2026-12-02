@@ -1,0 +1,34 @@
+{
+ "entry": "f4-Q06",
+ "step": "fourth panel, step 2 (registration 3.3): the by-voice and label-based rows",
+ "status": "Exploratory; not a test of H1-H10. Final version of step 2 (the lead's decision 177).",
+ "agnosticism": "No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.",
+ "model_coded": "The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.",
+ "made_utc": "2026-12-02T20:46:08Z",
+ "prespecification": {
+  "file": "private/prespec.md (kept privately)",
+  "sha256": "f49b856d1c16d629b511e75262b4f7e85c8b7e6880a0f66473fbc46f06d8ffb9",
+  "hashed_utc": "2026-11-27T19:26:17Z"
+ },
+ "amendments": {},
+ "common_prespecification_sha256": "fc668938a1902b1dbdf5eac1d0158a52c10db14d3e240cdb33429853bb052d44",
+ "model_or_api_calls": 0,
+ "commits": 0,
+ "hold_out_contacts": 0,
+ "files": {
+  "README.md": "6fcb9690793acd2512dfe88d2ee2c54c2763a88ced86b7e9826b23d3dbc790f1",
+  "contacts.md": "42fadc32dc1af83eda0ae6df00926ded9fd63b73fd5e37bcf649b791231054bc",
+  "public/data-f4-Q06-accounts.csv": "a53d3350e61ed8b93bc9afa87497072ca8e2cfe1b8fb5e330194a374f3761797",
+  "public/data-f4-Q06-awareness.csv": "706ce7a0252e4d25e496f0e18ca8e1f8d1259c64530ed693a0a00e9db4e9c7d9",
+  "public/data-f4-Q06-filing.csv": "f9484f2845964b8764bc3b069bdb09808236162afbcaff051fce7eaacca867f0",
+  "public/data-f4-Q06-forest.csv": "7562f41814b586a926c21bae03f64178eedd32c0e7caa9a163e93ec1ffb30f1d",
+  "public/data-f4-Q06-position.csv": "7e6df9118d6e94f6a96bde55cd349751e73d4f8ab41df9de09a8dc3ca52a5e8c",
+  "public/data-f4-Q06-primary.csv": "9bda74a1fca38c12b74783161b75983a18230ea2f36efae0c06e189d59125bc5",
+  "public/fig-f4-Q06-filing.pdf": "78ae2b029f066475c9a9c3f4f7adaaefcefeeabf0ac28a0d4ed39544f131c22f",
+  "public/fig-f4-Q06-filing.png": "7267b7a38fb499866d4752d68230f8b2c1e560e2975d629c8c6aa5659af30a8c",
+  "public/fig-f4-Q06-forest.pdf": "dccc5cf6cefcd47e23fa917c5119ee144af4b72b2cf2e580982994664681a687",
+  "public/fig-f4-Q06-forest.png": "667a0a44b12872ba6ca22bf8d4a8653a34a99501f0c5ff75b271eb83eb568020",
+  "public/fig-f4-Q06-position.pdf": "2f07fe86def29a7d0fc3e5deda79d1e08450aa5da4427734f3ad7daa90a5c4a0",
+  "public/fig-f4-Q06-position.png": "31cbc3f6a0007fa6be3b1ccc99dc6699f2b67f4ec4773decf8c989eb74480e9b"
+ }
+}

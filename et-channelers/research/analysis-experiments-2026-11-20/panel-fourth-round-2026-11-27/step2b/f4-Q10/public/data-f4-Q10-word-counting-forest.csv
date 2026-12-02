@@ -1,0 +1,13 @@
+# Exploratory; not a test of H1-H10.
+# The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# F-Q10-3: each word-counting contrast, re-implemented from its published definition, with every recognized word and without the words that step 2's filter rule flags (a word in a 1-s block with no nucleus, digital silence or near the floor, or tone or music frames), paired; 90% t intervals on creator values; described, no reading word. Acoustic block statistics describe the sound, never a speaker's state or a source.
+# Made 2026-12-02T20:41:58Z (UTC, from the clock) by the step-2b publication code.
+contrast,creators,status,with_flagged,with_low,with_high,without_flagged,without_low,without_high,paired_difference,difference_low,difference_high
+"I1-like: recognized syllables per second of interior time, claimed over own (log ratio)",40 to 49,computed,-0.092,-0.132,-0.051,-0.095,-0.138,-0.052,-0.0036,-0.0085,0.0012
+"E5-like: fillers per 1,000 words, claimed minus own",40 to 49,computed,-0.188,-0.597,0.221,-0.207,-0.617,0.204,-0.0190,-0.0647,0.0268
+"E5-like: gaps of 1 s or more per 100 words, claimed minus own",40 to 49,computed,0.258,0.026,0.491,0.493,0.159,0.827,0.2345,0.1048,0.3642
+"MR-18c's unit rate: mean log syllables per minute of unit time, claimed minus own",40 to 49,computed,-0.080,-0.116,-0.043,-0.083,-0.121,-0.045,-0.0036,-0.0097,0.0026

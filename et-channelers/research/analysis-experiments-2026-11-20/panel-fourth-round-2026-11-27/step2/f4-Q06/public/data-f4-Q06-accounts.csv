@@ -1,0 +1,17 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q06: authority placement and discernment, by voice. Families are named by what is said, never as a reply or a sign of anything. Margin log 0.223 (0.80 to 1.25); no direction is named.
+# Made 2026-12-02T20:42:25Z (UTC, from the clock) by the step-2 publication code.
+account,forbids,cell
+self-authority (Heelas 1996),"the primary less than the own voice, beyond the margin",not readable
+social authority (Wood 2007),"the primary more than the own voice, beyond the margin",not readable
+the insider norm of discernment (emic),"listener-authority frames confined to own-voice openings and pages, with the claimed-voice rate at or below the placebo band",not readable (own-voice openings and pages are not read in step 2)
+"the defensive-reply reading (Laycock 2012, Park 2019)",a rate inside the claimed voice and at closings beyond the rate at own-voice openings and on pages,not readable (not computed in this round)
+the learning account (U25),spontaneous narratives without development talk,not readable (T-Q06-1 and the page-base origin narratives: not computed in this round)
+the market account (U25),learned narratives that are rare among creators who sell teaching,not readable (T-Q06-1 and the page-base origin narratives: not computed in this round)
+the emic account (U25),learned and spontaneous narratives that never co-occur within a creator,not readable (T-Q06-1 and the page-base origin narratives: not computed in this round)

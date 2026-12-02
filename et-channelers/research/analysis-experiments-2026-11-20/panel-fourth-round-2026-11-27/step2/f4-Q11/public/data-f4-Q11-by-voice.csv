@@ -1,0 +1,16 @@
+# Exploratory; not a test of H1-H10.
+# Cue counts, sense not resolved, precision unknown. The voice labels are model-coded, not checked by a person; the voice prompts were developed on the 48 development creators.
+# No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.
+# By-voice and label-based rows on the larger voice-eligible set of the 71 (decision 129.6's check passed; rule G0 applied to every narrowed set of 5 or more creators; a smaller set is not checked and its row reads not computed), under the private tuning-pool guard; no row prints by development membership, fold or half.
+# Multiplicity: the fourth panel's primaries that can read beyond a margin or a band number K = 33; if every true effect sat at half its margin, about 0.05 x 33 = 1.65 readings beyond a margin would be expected by chance at the one-sided 5% (the third panel: 56 primaries, about 2.8).
+# Privacy: no cell, bar or plotted group rests on fewer than 5 creators; no per-creator row or point; creator counts print as bands; shares of creators print as word bands; terms are named only from the deposited lists and only where 5 or more creators of the row's set use them; no fold, half or development-part value.
+# Intervals: 90% t interval on creator values, fixed in advance (r3-P30 version 2's choice: not yet run).
+# f4-Q11: media metaphors for contact, claimed over own by generation (F-Q11-1, T-Q11-1's by-voice columns). 'channel' is never counted; literal platform senses are flagged and never counted. Radio prints 'undated' wherever a date would print (decision 137.4). Margin log 0.223; no named direction.
+# Made 2026-12-02T20:42:26Z (UTC, from the clock) by the step-2 publication code.
+# The flagged literal-platform forms are a sensitivity row: their rates per voice print apart, never pooled, no ratio read.
+family,generation,status,creators_with_hit,terms_used_by_5,claimed_rate_per_10000,own_rate_per_10000,log_ratio,low,high,reading,labeller_note,flagged_claimed_rate_per_10000,flagged_own_rate_per_10000
+G1-WIRE,wire and signal,computed,30 to 39,signal; transmission,2.466,3.863,0.107,-0.180,0.393,undetermined,the contrast is partly built by the labeller,,
+G2-RADIO,radio,computed,40 to 49,radio; frequency (radio sense); tuning; broadcast; wavelength and static,12.780,8.731,0.319,0.020,0.618,undetermined,,2.882,1.930
+G3-RECORDING,recording and playback,not computed (too few terms or creators),,,,,,,,not computed (too few terms or creators),the contrast is partly built by the labeller,,
+G4-SCREEN,screen and programme,not computed (too few terms or creators),,,,,,,,not computed (too few terms or creators),,,
+G5-NETWORK,computing and network,computed,40 to 49,"download; data and software; update, reboot, glitch; network",4.980,3.919,0.322,0.022,0.622,undetermined,,1.141,0.944
