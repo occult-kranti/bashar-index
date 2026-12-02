@@ -792,3 +792,21 @@ number macro, generated file or builder changed.
   main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing citation, no
   undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no placeholder in the
   PDF. No independent check of this stage has run yet.
+
+## The fourth panel's runs, stage 2 (2026-12-02; clock at the first build: 20:51 UTC)
+
+Made from the files of pull request 145 (commit `f431374`: `panel-fourth-round-2026-11-27/step2/`, `step2b/`,
+`deposits/deposit-5/addendum-2/`, `lead-decisions.md` to decision 184, and `step1/README.md` with its correction of 2
+December), read before its merge. C.10 gains steps 2 and 2b (`tab:panel4-step2`, with the rows described only), r3-P30
+version 2's battery (`tab:panel4-battery`; no earlier interval changes), the list of what is not computed in this round
+(decision 184) and, in the files' words, what was and was not independently checked. Step 1's closing paragraph takes the
+correction of 2 December (r3-P50's shift row). C.9's guard sentence no longer names a row (decision 181.3) and says that
+the battery has run. Section 8's and Section 9's sentences on the fourth panel are rewritten for the outcome so far; the
+abstract and the conclusion name no outcome of the fourth panel and are unchanged. f4-Q02's label-based reruns, which
+step 1 left to step 2, have no row in steps 2 and 2b, and C.10 says so. The step-3 slot stays a comment. No work is cited;
+every numeral is copied from those files; no number macro, generated file or builder changed.
+- **Build state.** `bash build.sh` (typeset only): 102 pages (100 before); no LaTeX error, no undefined reference,
+  citation or macro, no float too large for its page; the same nine table cells as before run up to 3.7 pt over their
+  column. The main text and the conclusion end on page 9; the references start on page 10. Paper check: no missing
+  citation, no undefined macro, no privacy-name, code or id hit, no nested creator-count pair, no risky phrase, no
+  placeholder in the PDF. No independent check of this stage has run.
