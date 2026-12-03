@@ -47,7 +47,7 @@ registered tests.
 The same tab compares the two recognizer models on 36 recordings transcribed by both, and links to the corrected
 first-round results file (corrections of 25 and 26 November 2026; no verdict changes).
 The tab "Exploratory round" shows the exploratory release of 26 November 2026 (exploratory; not a test of H1-H10)
-from its public files only, read from the repository's main branch (bf2700d): the
+from its public files only, read from the repository's main branch (6fdec28): the
 outputs by status and by plan section (the status table's rows, counted; counts of outputs, never of creators), links to
 the release, its status table and its gallery, the third-round panel's programme, rulings and step-0 deposits, and a
 small set of headline figures picked by a printed rule: every released gallery figure whose place includes both M (the paper's main text) and W (this dashboard), read from the gallery's manifest.json, in the gallery's order. The figures in `figures/` are
@@ -56,7 +56,7 @@ rest on a method that the calibration entry (CAL) did not test for its estimate 
 was chosen after the results were seen (the lead's step-1 decision 27a); r3-P33 prints a selection rule (S1 to S12)
 for the release's headline descriptions and audits them.
 The tab "Third-round panel" shows the panel programme from its public files on main
-(bf2700d): step 0's deposits 1 and 2; step 1, published,
+(6fdec28): step 0's deposits 1 and 2; step 1, published,
 as a table of its 17 entries with each entry's question and its reading
 in the entry's own words, copied from the step-1 index (no entry is picked as a headline, and nothing the index withholds
 is added; square brackets mark the page's own words where the index uses a word the page does not); r3-P20's registered
@@ -97,12 +97,12 @@ tables (14 rows: what the row is and its reading in the index's own words), with
 independently checked, and from addendum 2 (PR #145) the calibration battery's choice per cell (18
 rows). The tab "Third-round panel" marks r3-P42's row with its correction
 (the lead's decision 154, PR #139) and the entries that point to it. A run-status table
-gives the lead's estimates as of 2 Dec 2026, 21:11 UTC, labelled as estimates, with the GPU re-decode's state read
-from its progress file when the page was built (the file's time: 2026-12-02T21:06:06Z).
+gives the lead's estimates as of 3 Dec 2026, 15:10 UTC, labelled as estimates, with the GPU re-decode's state read
+from its progress file when the page was built (the file's time: 2026-12-03T14:43:56Z).
 Every view carries the sentence: "No measure in this study can tell whether a non-human source speaks; every measure
 describes the speech in these recordings and how the creators present it."
 The budget card shows the spend committed for model calls, read from the spend ledger when the page was built
-(2026-12-02T21:11:06Z), against the owner's hard stop, with the warning level.
+(2026-12-03T15:10:49Z), against the owner's hard stop, with the warning level.
 
 The page and its data are built outside the repository from the run's private records, by the same script
-that feeds the hosted copy of this dashboard. Built 2026-12-02T21:11:06Z.
+that feeds the hosted copy of this dashboard. Built 2026-12-03T15:10:49Z.

@@ -11,7 +11,7 @@ Written 2026-11-27 at 19:13 UTC (from `date -u`). The latest-20 download goal is
 - the working paper's Appendices C.6 to C.8;
 - the updated dashboards.
 
-The GPU re-decode runs in the background; what is not run in this round is listed in the fourth panel's decision 184. The latest-50+ download has finished. Its transcription was stopped by the owner and stays stopped.
+The GPU re-decode stopped on 2 December at 22:52 UTC (the archive sign-in expired; the owner must renew it) and starts again by itself after that. The to-be-downloaded list of 3 December holds 158 public videos, none downloaded. What is not run in this round is listed in the fourth panel's decision 184. The latest-50+ download has finished. Its transcription was stopped by the owner and stays stopped.
 
 Read these files for the current state:
 
