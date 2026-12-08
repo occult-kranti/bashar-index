@@ -36,3 +36,25 @@ Add `--embed all-mpnet-base-v2` to use sentence embeddings instead of TF-IDF (ne
 - Every extracted quote is checked against the excerpt; items whose quote is not in the text are dropped, and a year that the excerpt never states is blanked.
 
 The prediction labels are made by a model. Check a random sample by hand before reporting any count.
+
+## From a folder of transcripts to the question dataset
+
+```
+python3 questions_pipeline.py --transcripts DIR --out OUT [--speech] [--meta meta.csv] [--clusters 12] [--try-clusters 8 12 16 20] [--no-embeddings]
+```
+
+Writes `OUT/questions_all.csv`, the same rows split under `by_claimed_source_family/`, `by_medium/`, `by_topic/` and
+`by_question_type/`, cross-tables and `summary.json` under `OUT/summary/`, and the raw extraction under `OUT/extract/`.
+With sentence embeddings it needs `onnxruntime`, `tokenizers` and the model folder named by `MINILM_ONNX_DIR`;
+with `--no-embeddings` it needs only `numpy` and `scikit-learn`.
+
+## Collecting text that creators already publish
+
+```
+python3 crawl_transcripts.py --sites sites.json --out transcripts_from_sites --contact "address or page for site owners" --dry-run
+python3 crawl_transcripts.py --sites sites.json --out transcripts_from_sites --contact "address or page for site owners" --only some-person-id --limit 20
+```
+
+`sites.json` is a list of objects with `person_id`, `site_url`, `listing_method` (`wp-json`, `sitemap`, `rss` or `substack`),
+`listing_url`, `access`, `full_text`, `robots` and `usable`. The site list itself names creators and stays in the private
+archive. `--dry-run` only lists posts. The collected folder has the layout `questions_pipeline.py` reads.

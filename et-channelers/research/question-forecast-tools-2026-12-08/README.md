@@ -1,8 +1,9 @@
 # Question and forecast tools (8 December 2026)
 
-Written 2026-12-08 at 02:46 UTC (from `date -u`). This folder adds three scripts and one background briefing.
-Everything here is **exploratory; not a test of H1-H10**. Nothing here is registered, no count from these scripts has
-been read into any result, and no output of theirs is in this repository.
+Written 2026-12-08 at 02:46 UTC and updated 2026-12-08 at 04:49 UTC (from `date -u`). This folder holds the scripts that turn a folder of
+transcripts into an organised question dataset, and one background briefing.
+Everything here is **exploratory; not a test of H1-H10**. Nothing here is registered, no registered result uses these
+scripts, and no output of theirs is in this repository. The only figures below are checks of the tools themselves.
 
 > No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these
 > recordings and how the creators present it.
@@ -14,11 +15,50 @@ been read into any result, and no output of theirs is in this repository.
 | `extract_questions.py` | Lists the questions in a folder of transcripts, and the numbered questioner turns of the Law of One session pages. |
 | `question_overlap.py` | Scores how far the questions of two or more corpora overlap, against a shuffled baseline, and groups them into topics. |
 | `extract_predictions.py` | Asks a small local language model (7B to 9B class) for the statements about the future in each transcript, checks each quoted item against the text, and draws charts. |
-| `qa_extract.py` | Version 3.0. Pairs each question with its answer across file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, recogniser segments, caption turns), types each question, reads the claimed source from the text itself, and labels the kind of a recording. Revised three times after reading files by hand. |
+| `questions_pipeline.py` | **Start here for new transcripts.** One command from a folder of transcripts to the question dataset: extraction, question type and kind, who asks where known, repeated-wording and language flags, topics with a reproducibility score, and the rows split by family of claimed source, medium, topic and question type. |
+| `qa_extract.py` | Version 3.2. Pairs each question with its answer across file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, recogniser segments, caption turns), types each question, reads the claimed source from the text itself, and labels the kind of a recording. Revised five times after reading files and sampled output by hand. |
+| `topic_prep.py` | Flags non-English questions and removes personal names before topics are fitted, so a topic is not built around who is in the room. |
+| `crawl_transcripts.py` | Collects written transcripts and messages from creators' own websites given a list of sites, so text that already exists is not transcribed again. Obeys robots.txt, waits between requests, never retries a refusal, records the video ids each page embeds. The operator starts it; it makes no call otherwise. |
 | `embed.py` | Sentence embeddings (all-MiniLM-L6-v2, ONNX) with long texts split into chunks and averaged. |
 | `research-questions-2026-12-08.md` | The two research questions set on 7 December (RQ-A and RQ-B), their planned figures, the instruments and the method commitments. |
 | `USAGE.md` | Commands and options. |
 | `background/literature-briefing-2026-12-07.pdf` | A cited literature briefing written for the owner. It names published sources and authors; it holds nothing from the cohort. |
+
+## Running it on transcripts that arrive later
+
+```
+export MINILM_ONNX_DIR=/path/to/all-MiniLM-L6-v2      # folder with model.onnx and tokenizer.json; omit and pass --no-embeddings to cluster on TF-IDF
+python3 questions_pipeline.py --transcripts NEW_TRANSCRIPTS --out OUT --speech --meta meta.csv --clusters 12 --try-clusters 8 12 16 20
+```
+
+`NEW_TRANSCRIPTS` holds one sub-folder per medium or channel and one `.txt` per recording. `--speech` is for speech-to-text
+files. `meta.csv` is optional (`id` or `file`, `title`, `date`); a title that names a known family of source fills in the
+claimed source where the transcript itself does not. The output folder holds transcript text and belongs in the private
+archive. The run prints, for each number of clusters tried, how reproducible the topics are.
+
+The same extractor and the same settings must be used for every batch that is to be compared. Record the extractor version
+printed in `summary/summary.json` with each run.
+
+## What checking the tools by hand found (8 December)
+
+One reader judged samples by eye; there was no second reader, so these are first checks, not validated accuracy.
+
+- **Is it a question?** Of 132 extracted sentences, about 96% were real questions; the rest were speech-to-text run-ons.
+- **Question type.** On a fresh random sample of 70 questions the type label was judged right for 74% under extractor 3.1
+  and 90% under 3.2. Remaining faults: an either-or without a clear shape, a question embedded after "and", and a real
+  question typed as rhetorical in monologue.
+- **Claimed source.** In an independent check of 41 texts the label read from the text was right in 22, debatable in 3 and
+  wrong in 16 (before the fixes in 3.1). Counts by claimed source are not usable until these labels are validated by hand.
+- **Reply pairing.** Replies found by a speaker label were mostly the real answer (7 of 8); "replies" where the same
+  speaker carries on were mostly not answers to a real question (1 of 7).
+- **Topics.** Repeating the clustering six times on each of two samples, 12 clusters on 50 principal components of the
+  sentence embeddings were the most reproducible setting tried (agreement between runs 0.81 and 0.87; 36 clusters on the
+  raw embeddings gave about 0.55). Silhouette stays near 0.07, so topics overlap and are a reading aid, not categories.
+  A first, smaller experiment pointed to 16 clusters and the larger one did not bear it out.
+- **Speech-to-text files have no speaker labels**, so who asks a question in them is not known.
+
+The cohort transcripts were read during this exploratory work. They can no longer serve as an untouched hold-out for these
+tools; a confirmatory test needs recordings collected after 8 December and a registration made before they are counted.
 
 ## Limits
 

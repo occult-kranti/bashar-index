@@ -18,7 +18,7 @@ Outputs two linked tables: questions.csv and answers.csv (joined on pair_id).
 """
 import argparse, csv, hashlib, os, re, sys
 
-VERSION = "3.0"
+VERSION = "3.2"
 BOILER = re.compile(r"(?i)^(?:subscribe to\b.*|continue reading.*|← all transcripts|watch the original video|transcript|summary:?|"
                     r"please see translations into.*|posted by .*|labels?:.*|share this.*|read more.*|watch the episode here.*|"
                     r"click here.*|copyright .*|©.*|all rights reserved.*|email this.*|newer post.*|older post.*|home|"
@@ -39,11 +39,11 @@ END = (".", "!", "?", "…", '"', "”", "’", ")", ":", ";", ",")
 QSTART = r"(?:who|what|when|where|why|how|which|whose|is|are|was|were|do|does|did|can|could|would|will|should|shall|may|might|have|has|had|am|isn't|aren't|don't|doesn't|won't|wouldn't|couldn't)"
 TAG = re.compile(r"(?i)^(?:and |so |but |or )?(?:right|ok(?:ay)?|yes|yeah|no|you know|you see|see|huh|really|correct|all ?right|"
                  r"is(?:n't| it not| not that)? (?:it|that)(?: so| right| true)?|does(?:n't)? it|do(?:n't)? you(?: think| agree| see)?|"
-                 r"does that make sense|make sense|do you understand|understand|you understand|what|why|how|who|you know what i mean|"
-                 r"know what i mean|are(?:n't)? you|can you|shall we|will you|would(?:n't)? you|ready)\W*$")
-CONFIRM = re.compile(r"(?i)\b(?:is (?:that|this|it) (?:correct|right|so|true|accurate|the case)|am i (?:correct|right)|is that what you(?:'re| are) saying|"
+                 r"does that make sense|make sense|do you understand|understand|you understand|you know what i mean|"
+                 r"know what i mean|shall we|ready)\W*$")
+CONFIRM = re.compile(r"(?i)\b(?:is (?:that|this|it) (?:correct|right|true|accurate|the case|so(?=\W*$))|am i (?:correct|right)|is that what you(?:'re| are) saying|"
                      r"would (?:that|this|it) be (?:correct|accurate|right|true)|do i understand|did i (?:hear|understand)|"
-                     r"is this (?:statement )?correct|correct\?\s*$|right\?\s*$|is that right|are you saying|you(?:'re| are) saying)\b")
+                     r"is this (?:statement )?correct|is that right|(?<!what )are you saying|is it true that|am i to understand|so (?:what )?you(?:'re| are) saying)\b")
 REQUEST = re.compile(r"(?i)(?:\b(?:can|could|would|will|may|might) (?:you|we|i)(?: please| kindly| perhaps| guys)? (?:tell|speak|talk|explain|comment|elaborate|"
                      r"share|give|describe|say|address|clarify|expand|go into|offer|help|ask|discuss|touch on|shed)\b|\bplease (?:tell|explain|comment|"
                      r"elaborate|speak|share|describe|clarify)\b|\bi(?: would|'d) like to (?:ask|know|hear)\b|\bmy question (?:is|was|would be)\b|"
@@ -52,15 +52,15 @@ RHET = re.compile(r"(?i)^(?:and |so |but |now,? |well,? |you see,? )*(?:what if|
                   r"wouldn't (?:you|it|that)|couldn't (?:you|it)|how many (?:of you|times)|who (?:among|of) you|who (?:would|wouldn't|doesn't) |"
                   r"what do (?:i|we) mean|what does (?:this|that|it) (?:all )?mean|do you see|can you (?:see|feel|imagine|sense)|do you (?:feel|remember|recall|know) (?:the|that|how|what)|"
                   r"have you (?:ever|not|noticed)|are you (?:ready|willing|beginning|starting|feeling|getting|still)|is it (?:not|any wonder)|why (?:is this|is that|do we say|would you)|"
-                  r"how (?:do you do|can you do|does one do) (?:this|that)|so what (?:does|do|is|are|can)|and what (?:is|are|does|do) )")
+                  r"how (?:do you do|can you do|does one do) (?:this|that))")
 REPORTED = re.compile(r"(?i)\b(?:asks?|asked|wonders?|wants? to know|writes?|wrote|question (?:from|is from|comes from)|next question|first question|"
                       r"last question|another question|a question (?:about|on|from)|someone (?:asks?|asked)|viewer|listener|caller)\b[^?]{0,80}[:,-]")
 PROCEDURAL = re.compile(r"(?i)\b(?:is there (?:another|a further|a final|any other|a follow-?up|any further) (?:query|question)|"
                         r"are there any (?:more|other|further|final) (?:queries|questions)|may we (?:ask|answer|speak|be of)|does that answer|"
                         r"any other questions|is there a(?:nother)? query|next question|are we ready|shall we (?:begin|start|continue)|"
-                        r"can you hear me|is everybody (?:here|ready)|any (?:other )?final thoughts|ready to (?:go|begin)|"
+                        r"can you hear me|does (?:this|that|it) make sense|is everybody (?:here|ready)|any (?:other )?final thoughts|ready to (?:go|begin)|"
                         r"may we (?:further )?(?:attempt|clarify)|how (?:can|may) (?:we|i) (?:be of service|help you|serve))\b")
-TAG_FINAL = re.compile(r"(?i),?\s+(?:right|ok(?:ay)?|yes|no|yeah|correct|you know|you see|huh|is(?:n't| not)? (?:it|that)|does(?:n't)? (?:it|that)|"
+TAG_FINAL = re.compile(r"(?i),?\s+(?:right|remember|ok(?:ay)?|yes|no|yeah|correct|you know|you see|huh|is(?:n't| not)? (?:it|that)|does(?:n't)? (?:it|that)|"
                        r"do(?:n't)? (?:you|we|they)|did(?:n't)? (?:you|we|they|it)|are(?:n't)? (?:you|we|they)|was(?:n't)? it|would(?:n't)? (?:you|it)|"
                        r"would it not|is it not|do we|can(?:'t)? (?:you|we)|shall we|you know what i mean)\W*$")
 WH = re.compile(r"(?i)\b(?:who|what|when|where|why|how|which|whose)\b")
@@ -86,13 +86,13 @@ THROUGH = re.compile(r"(?:^|--|[:–—|]\s*)(?:The\s+)?([A-ZÀ-Ý][\w’' ]{2,4
 SIGNOFF_LOWER = re.compile(r"We are (?:the )?([a-z][a-z-]+(?: [a-z-]+){1,7})\.\s*$")
 OPENING = re.compile(r"\b(?:The\s+)?((?:[A-ZÀ-Ý][\w’'/-]+\s+){0,3}[A-ZÀ-Ý][\w’'/-]+)")
 FAMILIES = [
- ("Arcturian", r"arcturi"), ("Pleiadian", r"pleiad|pleyad|plejar|tayget|swaruu|yazhi|an[ée]eka|laarkmaa"), ("Sirian", r"\bsiri(?:an|us)"),
+ ("Arcturian", r"arcturi"), ("Pleiadian", r"pleiad|pleid|pleyad|plejar|tayget|swaruu|\bmari\b|yazhi|an[ée]eka|laarkmaa"), ("Sirian", r"\bsiri(?:an|us)"),
  ("Andromedan", r"andromed"), ("Lyran", r"\blyra"), ("Orion", r"\borion"), ("Essassani", r"sassani|bashar"),
- ("Federation or council", r"federation|ashtar|galactic council|council of (?:light|nine|twelve)"),
+ ("Federation or council", r"(?<!con)federation|ashtar|galactic council|council of (?:light|nine|twelve)"),
  ("Confederation (Law of One)", r"\bra\b|q[’']uo|hatonn|latwii|laitos|l/?leema|oxal|confederation|yadda|nona|monka|amira"),
- ("Hybrid", r"hybrid|yahyel|ashanti"), ("Angelic", r"archangel|angel|gabriel|michael|metatron|raphael|uriel"),
- ("Ascended master", r"ascended master|st\.? germain|saint germain|thymus|kuthumi|el morya|quan yin|sananda|yeshua|jesus|mary"),
- ("Creator or source", r"\bcreators?\b|source|elohim|\bgod\b"), ("Earth or nature", r"gaia|fae|faer|dragon|elemental|lemuri|atlant|agarth|telos"),
+ ("Hybrid", r"hybrid|yahyel|ashanti"), ("Angelic", r"archangel|\bangels?\b|\bangelic|\bgabriel$|\bmichael$|metatron|\braphael$|\buriel\b"),
+ ("Ascended master", r"ascended master|st\.? germain|saint germain|thymus|kuthumi|el morya|quan yin|sananda|yeshua|\bjesus\b|mother mary|mary magdalene"),
+ ("Creator or source", r"\bcreators?\b|source|elohim|\bgod\b"), ("Earth or nature", r"gaia|\bfae\b|faer|ophelia|dragon|elemental|lemuri|\batlant(?:is|ean)|agarth|\btelos\b"),
 ]
 
 
@@ -110,6 +110,8 @@ def clean_entity(e):
     e = re.sub(r"\s+(?:and|of|the)$", "", e)
     w = e.split()
     if not w or w[0].lower() in NOT_ENTITY or len(e) < 3 or len(e) > 60:
+        return ""
+    if re.fullmatch(r"(?i)(?:(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec)\.?|\d{1,4}(?:st|nd|rd|th)?|part|session|episode|vol(?:ume)?|[,./-]|\s)+", e):
         return ""
     return re.sub(r"^(?:9D|9th Dimensional|The)\s+", "", e)
 
@@ -283,35 +285,68 @@ def sentences(text):
     return [p.strip() for p in parts if p.strip()]
 
 
+CONJ = r"(?:(?:and|so|but|then|now|well|ok|okay|alright|all right|or|also|again|like|um|uh)[, ]+)*"
+PREP = r"(?:(?:in|at|to|for|from|with|on|by|of|about|under|through) )?"
+WH_START = re.compile(r"(?i)^" + CONJ + PREP + r"(?:who|whom|what|when|where|why|how|which|whose)\b")
+AUX_START = re.compile(r"(?i)^" + CONJ + r"(?:is|are|was|were|do|does|did|can|could|would|will|should|shall|may|might|have|has|had|am|isn't|aren't|don't|doesn't|"
+                       r"won't|wouldn't|couldn't|didn't|wasn't|weren't|can't|haven't|hasn't)\b")
+LEADIN = re.compile(r"(?i)^.{0,140}?\b(?:(?P<ask>question (?:is|was|would be)|wondering(?: was| is)?|the question|wonder)[,:]?\s+|"
+                    r"(?P<said>i said|i asked|(?:he|she|they|you|we|people|someone) (?:said|asked|say|ask)|asking|ask(?:ed)?(?: (?:you|them|him|her|myself|yourself))?)[,:]\s+(?:well,? )?)(?=\S)")
+EITHER_OR = re.compile(r"(?i)(?:,\s*or\b|\bor (?:is|are|was|were|do|does|did|will|would|can|could|should|have|has|had|not|just|rather|maybe|perhaps|all of|both|"
+                       r"something|what|how|if|whether|they|you|we|he|she|it|that|this|i)\b|\bor\W*$)")
+WORD_TAG = re.compile(r"(?i)\s(?:right|remember|ok(?:ay)?|yes|no|yeah|correct|you know|you see|huh)\W*$")
+SPEAKER_LEAK = re.compile(r"^(?:Questioner|Question|Q|Interviewer|Host)[:.]?\s+(?=[A-Z])")
+
+
 def qtype(q, pair_type, prev):
     core = re.sub(r"[\"“”‘]", "", q.replace("’", "'")).strip()
+    core = SPEAKER_LEAK.sub("", core)
     lead = re.match(r"^[^:?]{3,90}:\s+(?=\S)", core)                 # "Another question I have: Will ...?"
     if lead and len(core) - lead.end() > 12:
         core = core[lead.end():]
     n = len(core.split())
-    if n > 60:
+    if n > 60 and (len(re.findall(r"[,;:.—]", core)) < n / 22 or re.search(r"[a-z]\.+ [a-z]", core)):   # speech-to-text run-on
         return "runon"
     if PROCEDURAL.search(core):
         return "procedural"
     if CONFIRM.search(core) and n <= 8:
         return "confirmation"
-    if n <= 3 or TAG.match(core):
+    if TAG.match(core):
         return "tag"
-    if TAG_FINAL.search(core):
+    if n <= 3:
+        return "short"
+    if re.search(r"(?i)\bwhat the (?:heck|hell|fuck)\W*$|\byou know what\W*$|\bguess what\W*$", core):
+        return "tag"                                                 # exclamation or filler, not a question
+    m = TAG_FINAL.search(core)
+    if m and n <= 7 and "," not in core and (WH_START.match(core) or AUX_START.match(core)):
+        m = None                                                     # "What problem is that?" is a question, not a statement plus tag
+    if m and not ((AUX_START.match(core) or WH_START.match(core)) and WORD_TAG.search(core) and "," not in core[max(0, m.start() - 1):m.start() + 2]):
         return "tag_final"
     if CONFIRM.search(core):
         return "confirmation"
-    if REQUEST.search(core) or REPORTED.search(prev[-160:] + " "):
-        return "request" if REQUEST.search(core) else "reported"
-    if pair_type in ("self", "adjacent") and RHET.match(core):
+    li = LEADIN.match(core)                                          # "my question is, have we met?" -> judge the embedded question
+    if li and len(core) - li.end() > 10 and (WH_START.match(core[li.end():]) or AUX_START.match(core[li.end():])):
+        inner = core[li.end():]
+    else:
+        parts = re.split(r",\s+", core)                              # "So then, in this journey, what is this?" -> last clause that starts a question
+        inner = next((", ".join(parts[i:]) for i in range(len(parts) - 1, 0, -1)
+                      if len(parts[i].split()) >= 3 and (WH_START.match(parts[i]) or AUX_START.match(parts[i]))), core)
+        if WH_START.match(core) or AUX_START.match(core):
+            inner = core
+        li = None
+    if REQUEST.search(inner) and not (li and inner is not core):
+        return "request"
+    if REPORTED.search(prev[-160:] + " ") or (li and li.group("said")):
+        return "reported"
+    if REQUEST.search(inner):
+        return "request"
+    if pair_type in ("self", "adjacent") and RHET.match(inner):
         return "rhetorical"
-    if re.match(r"(?i)^(?:and |so |but |then |now,? |well,? )*" + QSTART + r"\b", core) and re.search(r"(?i)\bor\b", core) and not WH.match(core):
-        return "choice"
-    if WH.search(" ".join(core.split()[:4])):
+    if AUX_START.match(inner):
+        return "choice" if EITHER_OR.search(re.sub(r"(?i)\bwhether or not\b|\bor (?:not|so|something)\W*$", " ", inner)) else "yes_no"
+    if WH_START.match(inner):
         return "open"
-    if re.match(r"(?i)^(?:and |so |but |then |now,? |well,? )*" + QSTART + r"\b", core):
-        return "yes_no"
-    return "open" if WH.search(core) else "declarative"
+    return "declarative"
 
 
 def is_question(s):
