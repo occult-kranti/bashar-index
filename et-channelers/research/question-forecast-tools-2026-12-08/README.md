@@ -20,7 +20,8 @@ scripts, and no output of theirs is in this repository. The only figures below a
 | `topic_prep.py` | Flags non-English questions and removes personal names before topics are fitted, so a topic is not built around who is in the room. |
 | `crawl_transcripts.py` | Collects written transcripts and messages from creators' own websites given a list of sites, so text that already exists is not transcribed again. Obeys robots.txt, waits between requests, never retries a refusal, records the video ids each page embeds. The operator starts it; it makes no call otherwise. |
 | `embed.py` | Sentence embeddings (all-MiniLM-L6-v2, ONNX) with long texts split into chunks and averaged. |
-| `research-questions-2026-12-08.md` | The two research questions set on 7 December (RQ-A and RQ-B), their planned figures, the instruments and the method commitments. |
+| `research-questions-2026-12-08.md` | The two research questions set on 7 December (RQ-A and RQ-B), their planned figures, the instruments and the method commitments, with an amendment of 8 December: the cohort has been read and is no longer the hold-out. |
+| `draft-registration-new-recordings-2026-12-08.md` | **Draft, not registered.** The hypotheses, gates and tests for recordings published after 8 December, with the tool hashes. It binds nobody until hashed and merged under the registry's rules, before any count. |
 | `USAGE.md` | Commands and options. |
 | `background/literature-briefing-2026-12-07.pdf` | A cited literature briefing written for the owner. It names published sources and authors; it holds nothing from the cohort. |
 

@@ -101,6 +101,19 @@ Taken from how measurement papers in this field are expected to work (see Refere
 10. **Report coverage.** For every figure: how many creators, recordings and words it rests on, how many were left
     out and why, and which labels were pattern-coded.
 
+## Amendment of 8 December: commitment 8 no longer holds as written
+
+Added 2026-12-08 at 05:04 UTC. Commitment 8 above says the cohort transcripts had not been run through these instruments and were the
+hold-out. Later on 8 December, at the owner's request, the instruments were run on the cohort transcripts for
+exploratory description. The original wording is left in place so that the change is visible. From this point the
+cohort is development material like the text archive, nothing counted on it is confirmatory, and the hold-out is
+recordings published after 8 December that no person or tool of the project has read. The confirmatory version of
+RQ-A is drafted in `draft-registration-new-recordings-2026-12-08.md`; it is not registered.
+
+Two instrument changes since this document was written: the extractor is at version 3.2 after two rounds of hand
+checking, and topics use 12 clusters on 50 principal components with names removed, the most reproducible setting in a
+six-run, two-sample comparison.
+
 ## Threats to validity
 
 - Text volume is very uneven: a few sources hold most of the archive.
