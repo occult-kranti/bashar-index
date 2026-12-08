@@ -75,14 +75,16 @@ def main():
             ent = hit.group(0) if hit else ''
         fam = qa.family(ent) if ent else 'No source named'
         files[r['file']] = dict(medium=r['source'], doc=r['file'], title=title[:200], date=m.get('date', ''), year=m.get('date', '')[:4], claimed_source=ent, family=fam,
-                                speech_kind=r['speech_kind'], words=int(r['words']), questions=0)
+                                speech_kind=r['speech_kind'], words=int(r['words']), questions=0, structure=r.get('structure', ''),
+                                opening_words=r.get('opening_words', ''), transition_from=r.get('transition_from', ''))
     ans = {r['pair_id']: int(r['answer_words']) for r in rd(os.path.join(ex, 'answers.csv'))}
     rows = []
     for r in rd(os.path.join(ex, 'questions.csv')):
         f = files[r['file']]; f['questions'] += 1
         rows.append(dict(question_id=r['pair_id'], medium=f['medium'], doc=f['doc'], title=f['title'], date=f['date'], year=f['year'], claimed_source=f['claimed_source'], family=f['family'],
                          speaker=r['speaker'], question=r['question'], q_words=int(r['q_words']), q_type=r['q_type'], q_group=GROUP(r['q_type']), pair_type=r['pair_type'],
-                         asker=ASKER.get(r['pair_type'], 'not known (no speaker labels)'), has_answer=r['has_answer'], answer_words=ans.get(r['pair_id'], ''), lang=topic_prep.lang(r['question'])))
+                         asker=ASKER.get(r['pair_type'], 'not known (no speaker labels)'), has_answer=r['has_answer'], answer_words=ans.get(r['pair_id'], ''), lang=topic_prep.lang(r['question']),
+                         segment=r.get('segment', ''), word_at=r.get('word_at', ''), structure=f['structure']))
     docs_of = collections.defaultdict(set)
     key = lambda q: re.sub(r'\W+', ' ', q.lower()).strip()
     for r in rows: docs_of[key(r['question'])].add(r['doc'])
@@ -138,7 +140,7 @@ def main():
         r.setdefault('topic', 0); r.setdefault('topic_label', 'not placed (procedural, tag, short, run-on or not English)'); r.setdefault('topic_weight', '')
     # ---- write
     cols = ['question_id', 'medium', 'claimed_source', 'family', 'title', 'date', 'year', 'doc', 'speaker', 'question', 'q_words', 'q_type', 'q_group', 'pair_type', 'asker', 'has_answer',
-            'answer_words', 'repeated', 'lang', 'topic', 'topic_label', 'topic_weight']
+            'answer_words', 'repeated', 'lang', 'topic', 'topic_label', 'topic_weight', 'segment', 'word_at', 'structure']
     write(os.path.join(a.out, 'questions_all.csv'), rows, cols)
     for folder, keyf in (('by_claimed_source_family', lambda r: r['family']), ('by_medium', lambda r: r['medium']), ('by_question_type', lambda r: r['q_type']),
                          ('by_topic', lambda r: 'topic-%02d-%s' % (r['topic'], slug(r['topic_label'])[:40]))):

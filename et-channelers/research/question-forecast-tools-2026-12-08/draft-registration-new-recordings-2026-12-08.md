@@ -30,8 +30,8 @@ them alone and reported beside the main result.
 
 | Tool | Version | SHA-256 |
 | --- | --- | --- |
-| `qa_extract.py` | 3.2 | `eb6276267b7472992eb94eb979ba5de0b692110d30a08c724e3d08b48e4b144b` |
-| `questions_pipeline.py` | 8 December 2026 | `a9651906f6ca671112e0bf962620aec678495bf75e950365120d8d73f0255b88` |
+| `qa_extract.py` | 3.3 | `af9e99330e54ff5bd8da2cdc481786f4dcbd44f1f5062356b767dc83264fd97e` |
+| `questions_pipeline.py` | 8 December 2026 | `04ab27ce771aa9fa142f69b52381f7f4f191aa6a6cae768ae814b3ad123c897f` |
 | `topic_prep.py` | 8 December 2026 | `5100675af2408eb5ee597aaee40db476310e5db133dec1a929eac4829a6ecba3` |
 
 Sentence embeddings: all-MiniLM-L6-v2, texts split into chunks of at most 180 words and averaged. A second embedding
@@ -81,6 +81,12 @@ creators; recordings of one creator are never treated as independent.
 Reported whatever the outcome: how many creators, recordings and words each test rests on, how many were left out and
 why, every test that was not determinable, and every result that goes against its hypothesis.
 
+## A further secondary question, added with extractor 3.3
+
+- **Q6, descriptive, no test unless gate 3 is passed.** Among recordings whose turns are known, how many open with a talk of 150 words or more
+  before the first listener turn, and how long that talk is. On recordings without known turns the pattern-only start point is reported
+  only beside its measured error, never as a count of recordings. Updated 2026-12-08 at 05:33 UTC; the tool table above carries the 3.3 hashes.
+
 ## What must not happen
 
 - No count on the covered recordings before this draft is registered.
@@ -94,4 +100,4 @@ why, every test that was not determinable, and every result that goes against it
 python3 questions_pipeline.py --transcripts NEW_RECORDINGS --out OUT --speech --meta meta.csv --clusters 12
 ```
 
-`OUT/summary/summary.json` records the extractor version; it must read 3.2.
+`OUT/summary/summary.json` records the extractor version; it must read 3.3.

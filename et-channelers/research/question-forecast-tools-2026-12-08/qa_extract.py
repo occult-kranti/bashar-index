@@ -18,7 +18,7 @@ Outputs two linked tables: questions.csv and answers.csv (joined on pair_id).
 """
 import argparse, csv, hashlib, os, re, sys
 
-VERSION = "3.2"
+VERSION = "3.3"
 BOILER = re.compile(r"(?i)^(?:subscribe to\b.*|continue reading.*|← all transcripts|watch the original video|transcript|summary:?|"
                     r"please see translations into.*|posted by .*|labels?:.*|share this.*|read more.*|watch the episode here.*|"
                     r"click here.*|copyright .*|©.*|all rights reserved.*|email this.*|newer post.*|older post.*|home|"
@@ -107,8 +107,12 @@ def trim(text):
 
 def clean_entity(e):
     e = re.sub(r"\s+", " ", e).strip(" .,:;–—-“”\"'")
+    e = re.sub(r"(?i)^(?:(?:and|so|now|well|okay|ok|again|yes|hello|hi),?\s+)*(?:here(?:'s|’s| is| we have)|this is|it(?:'s|’s| is)|we have)\s+", "", e)   # "Now, here's X" -> "X"
     e = re.sub(r"\s+(?:and|of|the)$", "", e)
     w = e.split()
+    if w and (re.match(r"(?i)^(?:are|is|was|were|am|be|been|not|of|in|on|to|at|a|an|here|there|going|very|so|all|also|just|oh|take|thank|thanks|please|let)$", w[0])
+              or re.search(r"(?i)\b(?:i(?:'m|’m| am)|and i|you(?:'re|’re| are)|thank you)\b", e)):
+        return ""                                         # a clause, not a name: "are not of God", "Sarah and I'm"
     if not w or w[0].lower() in NOT_ENTITY or len(e) < 3 or len(e) > 60:
         return ""
     if re.fullmatch(r"(?i)(?:(?:january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sept?|oct|nov|dec)\.?|\d{1,4}(?:st|nd|rd|th)?|part|session|episode|vol(?:ume)?|[,./-]|\s)+", e):
@@ -279,6 +283,78 @@ def read_units(text, speech=False):
     return "para", [("", l) for l in lines]
 
 
+# ---- where the opening talk ends and the questions start (added in 3.3) ----
+TRANSITION = re.compile(r"(?i)\b(?:(?:is|are) there (?:a|any|another|any further|further) (?:quer(?:y|ies)|questions?)\b|"
+                        r"(?:ask|asking) if (?:there (?:are|is|may be|might be)|we (?:may|might)) (?:any |a |further |speak to )?(?:any |another )?(?:quer(?:y|ies)|questions?)|"
+                        r"(?:begin|start) with (?:a|the|your|any|the first|your first) (?:quer(?:y|ies)|questions?)\b|"
+                        r"open(?:ing)? (?:up )?(?:the floor |it up |this up |this meeting |this session |the meeting |this circle )?(?:to|for) (?:your |any |the |some )?(?:quer(?:y|ies)|questions?)\b|"
+                        r"(?:take|taking|go to|move (?:on )?to|proceed (?:to|with)|ready for|invite) (?:your |the |some |any |a few )(?:first )?(?:questions?|quer(?:y|ies))\b|"
+                        r"(?:the |our |your |a )?first (?:question|query|questioner)\b|"
+                        r"questions? (?:and|&) answers?\b|\bq ?& ?a\b|"
+                        r"how (?:may|can|might) (?:i|we) (?:be of (?:service|assistance)|serve|assist)\b|"
+                        r"(?:do you|does anyone|does anybody|who) ha(?:ve|s) (?:a|any|the first|some) (?:questions?|quer(?:y|ies))\b|"
+                        r"what (?:is|would be|are) your (?:first )?questions?\b|you may (?:begin|proceed|ask)\b|"
+                        r"what would you (?:like|wish) to (?:talk|speak|ask|know|discuss) about)")
+ASKED = re.compile(r"(?i)(?:\bmy (?:first |next |second |last |other )?question\b|\bi(?: was|'m|’m| am) wondering\b|\bi(?:'d|’d| would) like to (?:ask|know)\b|"
+                   r"\bi (?:wanted|want) to (?:ask|know)\b|^(?:and |so |okay,? |yes,? |well,? |um,? )*(?:can|could|would|will) you (?:please |perhaps |kindly |maybe )?"
+                   r"(?:tell|speak|talk|explain|comment|elaborate|say|share|give|describe|clarify|help|expand|address)\b|\bthank you (?:so much )?for (?:taking|answering|being)\b)")
+REPLY_ONSET = re.compile(r"(?i)^(?:(?:i am|we are) [\w’' ]{2,24},? and (?:i |we )?(?:am|are|believe|feel)\b.{0,40}\b(?:query|question)|"
+                         r"(?:thank you|we thank you|i thank you) for (?:your|the|that|this) (?:query|question))")
+
+
+def structure(layout, units):
+    """For a transcript with speaker labels: the word position of the first turn by a second speaker (a listener),
+    the words said before it, and the shape of the transcript."""
+    words = [len(t.split()) for _, t in units]; total = sum(words) or 1
+    by = {}
+    for (s, _), w in zip(units, words):
+        by[s] = by.get(s, 0) + w
+    main = max(by, key=by.get) if by else ""
+    off, at, first_reply, others = 0, -1, 0, 0
+    for i, ((s, t), w) in enumerate(zip(units, words)):
+        if s and s != main and w <= 200:                       # a listener's turn: short, and not the main voice
+            if "?" in t:
+                others += 1
+            if at < 0 and ("?" in t or w >= 8):
+                at = off
+                first_reply = next((words[j] for j in range(i + 1, len(units)) if units[j][0] == main), 0)
+        off += w
+    opening = max(at, 0)
+    if others < 2:
+        kind = "no questions from others"
+    elif opening >= 150:
+        kind = "monologue, then questions"
+    elif first_reply >= 500:
+        kind = "question first, long reply, then questions"
+    else:
+        kind = "questions throughout"
+    return {"main": main, "words": total, "transition_at": at, "transition_share": round(opening / total, 3), "opening_words": opening,
+            "first_reply_words": first_reply, "other_questions": others, "structure": kind}
+
+
+def find_transition(text, skip=40):
+    """Without speaker labels: the word position where questions from a listener seem to start, or -1.
+    A mark is an invitation to ask, a question worded the way a listener asks, or a question whose next sentence
+    opens like a reply. One mark alone is not enough: a second one has to follow within 600 words."""
+    sents = sentences(text); off = 0; marks = []
+    for i, s in enumerate(sents):
+        n = len(s.split()); isq = s.rstrip("\"”’) ").endswith("?"); kind = ""
+        if TRANSITION.search(s):
+            kind = "announcement"
+        elif isq and ASKED.search(s) and s[:1] not in "“\"‘'":
+            kind = "listener wording"
+        elif isq and i + 1 < len(sents) and (ANSWER_ONSET.match(sents[i + 1]) or REPLY_ONSET.match(sents[i + 1])):
+            kind = "answered question"
+        if kind and off >= skip:
+            marks.append((off, kind, off + n))
+        off += n
+    for j, (o, k, e) in enumerate(marks):
+        nxt = [m for m in marks[j + 1:] if m[0] - o <= 600]
+        if nxt:
+            return {"at": e if k == "announcement" else o, "from": k}
+    return {"at": -1, "from": ""}
+
+
 def sentences(text):
     text = re.sub(r"\s+", " ", text).strip()
     parts = re.split(r"(?<=[.!?…])[\"”’)]*\s+(?=[\"“‘(\[]?[A-Z0-9])", text)
@@ -355,8 +431,10 @@ def is_question(s):
 
 def pairs_from(layout, units, max_answer_words):
     """Yield dicts for every question found."""
+    start = 0
     for ui, (spk, text) in enumerate(units):
         sents = sentences(text)
+        ustart = start; start += len(text.split())
         qi = [i for i, s in enumerate(sents) if is_question(s)]
         if not qi:
             continue
@@ -379,7 +457,8 @@ def pairs_from(layout, units, max_answer_words):
             words = ans.split()
             yield {"speaker": spk, "question": q, "pair_type": ptype, "answer_speaker": aspk,
                    "answer": " ".join(words[:max_answer_words]), "answer_words": len(words),
-                   "context": " ".join(sents[max(0, i - 1):i]), "unit": ui, "sent": i}
+                   "context": " ".join(sents[max(0, i - 1):i]), "unit": ui, "sent": i,
+                   "word_at": ustart + sum(len(x.split()) for x in sents[:i])}
 
 
 def run(root, out_dir, max_answer_words=250, files=None, speech_all=False):
@@ -388,10 +467,10 @@ def run(root, out_dir, max_answer_words=250, files=None, speech_all=False):
     af = open(os.path.join(out_dir, "answers.csv"), "w", newline="", encoding="utf-8")
     ff = open(os.path.join(out_dir, "files.csv"), "w", newline="", encoding="utf-8")
     qw = csv.writer(qf); aw = csv.writer(af); fw = csv.writer(ff)
-    qw.writerow(["pair_id", "source", "kind", "file", "layout", "speaker", "question", "q_words", "q_type", "pair_type", "has_answer"])
+    qw.writerow(["pair_id", "source", "kind", "file", "layout", "speaker", "question", "q_words", "q_type", "pair_type", "has_answer", "word_at", "segment"])
     aw.writerow(["pair_id", "source", "kind", "file", "answer_speaker", "answer", "answer_words", "truncated"])
     fw.writerow(["source", "kind", "file", "layout", "words", "units", "speakers", "questions", "title", "entity", "entity_from", "family",
-                 "speech_kind", "deixis", "meditation", "promo", "backchannel"])
+                 "speech_kind", "deixis", "meditation", "promo", "backchannel", "structure", "opening_words", "transition_at", "transition_from"])
     if files is None:
         files = sorted(os.path.join(r, n) for r, _, fs in os.walk(root) for n in fs if n.endswith(".txt"))
     n = 0
@@ -405,17 +484,23 @@ def run(root, out_dir, max_answer_words=250, files=None, speech_all=False):
         body = trim(text)
         meta = doc_meta(body); sk = speech_kind(body) if speech or layout in ("single", "wrapped") else {}
         nq = 0
+        if layout in ("inline", "ownline"):                   # speaker labels say where a listener first speaks
+            stc = structure(layout, units); t_at, t_from, shape = stc["transition_at"], ("speaker labels" if stc["transition_at"] >= 0 else ""), stc["structure"]
+        else:                                                 # no labels: patterns only (checked against labelled transcripts in the README)
+            g = find_transition(" ".join(t for _, t in units)); t_at, t_from = g["at"], g["from"]
+            shape = "no start of questions found" if t_at < 0 else ("opening talk, then questions (by pattern)" if t_at >= 150 else "questions from the start (by pattern)")
         for p in pairs_from(layout, units, max_answer_words):
             pid = hashlib.sha1(("%s|%d|%d" % (rel, p["unit"], p["sent"])).encode()).hexdigest()[:12]
             t = qtype(p["question"], p["pair_type"], p["context"])
             has = int(p["answer_words"] >= 5)
-            qw.writerow([pid, source, kind, rel, layout, p["speaker"], p["question"], len(p["question"].split()), t, p["pair_type"], has])
+            qw.writerow([pid, source, kind, rel, layout, p["speaker"], p["question"], len(p["question"].split()), t, p["pair_type"], has,
+                         p["word_at"], ("" if t_at < 0 else "opening" if p["word_at"] < t_at else "exchange")])
             if has:
                 aw.writerow([pid, source, kind, rel, p["answer_speaker"], p["answer"], p["answer_words"], int(p["answer_words"] > max_answer_words)])
             nq += 1
         fw.writerow([source, kind, rel, layout, len(text.split()), len(units), len({s for s, _ in units if s}), nq,
                      meta["title"], meta["entity"], meta["entity_from"], meta["family"], sk.get("kind", ""), sk.get("deixis", ""),
-                     sk.get("meditation", ""), sk.get("promo", ""), sk.get("backchannel", "")])
+                     sk.get("meditation", ""), sk.get("promo", ""), sk.get("backchannel", ""), shape, max(t_at, 0), t_at, t_from])
         n += nq
     for f in (qf, af, ff):
         f.close()

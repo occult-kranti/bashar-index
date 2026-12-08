@@ -58,3 +58,7 @@ python3 crawl_transcripts.py --sites sites.json --out transcripts_from_sites --c
 `sites.json` is a list of objects with `person_id`, `site_url`, `listing_method` (`wp-json`, `sitemap`, `rss` or `substack`),
 `listing_url`, `access`, `full_text`, `robots` and `usable`. The site list itself names creators and stays in the private
 archive. `--dry-run` only lists posts. The collected folder has the layout `questions_pipeline.py` reads.
+
+Since extractor 3.3 each question also carries `segment` (`opening` before the point where questions from a listener start, `exchange` after it,
+empty when no start was found), `word_at` (its word position in the text) and `structure` (the shape of the text). On text without speaker
+labels these come from wording alone and are a rough guess; see the README.

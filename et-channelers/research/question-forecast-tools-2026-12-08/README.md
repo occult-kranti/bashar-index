@@ -16,7 +16,7 @@ scripts, and no output of theirs is in this repository. The only figures below a
 | `question_overlap.py` | Scores how far the questions of two or more corpora overlap, against a shuffled baseline, and groups them into topics. |
 | `extract_predictions.py` | Asks a small local language model (7B to 9B class) for the statements about the future in each transcript, checks each quoted item against the text, and draws charts. |
 | `questions_pipeline.py` | **Start here for new transcripts.** One command from a folder of transcripts to the question dataset: extraction, question type and kind, who asks where known, repeated-wording and language flags, topics with a reproducibility score, and the rows split by family of claimed source, medium, topic and question type. |
-| `qa_extract.py` | Version 3.2. Pairs each question with its answer across file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, recogniser segments, caption turns), types each question, reads the claimed source from the text itself, and labels the kind of a recording. Revised five times after reading files and sampled output by hand. |
+| `qa_extract.py` | Version 3.3 (3.2 plus the opening-talk finder below; question detection and question ids are unchanged). Pairs each question with its answer across file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, recogniser segments, caption turns), types each question, reads the claimed source from the text itself, and labels the kind of a recording. Revised five times after reading files and sampled output by hand. |
 | `topic_prep.py` | Flags non-English questions and removes personal names before topics are fitted, so a topic is not built around who is in the room. |
 | `crawl_transcripts.py` | Collects written transcripts and messages from creators' own websites given a list of sites, so text that already exists is not transcribed again. Obeys robots.txt, waits between requests, never retries a refusal, records the video ids each page embeds. The operator starts it; it makes no call otherwise. |
 | `embed.py` | Sentence embeddings (all-MiniLM-L6-v2, ONNX) with long texts split into chunks and averaged. |
@@ -60,6 +60,32 @@ One reader judged samples by eye; there was no second reader, so these are first
 
 The cohort transcripts were read during this exploratory work. They can no longer serve as an untouched hold-out for these
 tools; a confirmatory test needs recordings collected after 8 December and a registration made before they are counted.
+
+## Opening talk, then questions (extractor 3.3, added 2026-12-08 at 05:33 UTC)
+
+An observation from the owner: after the channeling starts, the source often talks for some minutes and only then takes questions. Version 3.3
+records this for every transcript, because a question inside the opening talk is the speaker's own and a question after it may be a listener's.
+
+- `structure(layout, units)`: for a transcript **with speaker labels**, the word position of the first turn by a listener (a turn of 200 words
+  or fewer by a speaker other than the one with the most words), and the shape of the transcript: a talk first, a question first with a
+  long reply, questions throughout, or no questions from others.
+- `find_transition(text)`: for a transcript **without labels**, a guess from wording alone: an invitation to ask, a question worded the way
+  a listener asks, or a question whose next sentence opens like a reply. One mark is not enough; a second has to follow within 600 words.
+- New columns: `segment` (`opening`, `exchange`, or empty), `word_at` and `structure` in `questions_all.csv`; `structure`, `opening_words`,
+  `transition_at` and `transition_from` in `files.csv`. Shapes found by pattern end in "(by pattern)".
+
+How well the pattern-only guess works, measured on labelled transcripts with the labels removed (1,624 transcripts with questions from a
+listener): a start was found in 88%; it was within 150 words of the labelled start in 49%; the middle miss was 78 words; it was late more
+often than early; and in 44% of transcripts with no listener question it still reported a start. As a sign of who asks it is weak: 32% of the
+questions it placed in the opening talk were a listener's, against 59% after the start. So on speech without labels the split is a rough
+guess, and its accuracy on speech-to-text is not measured, because no speech transcript with hand-marked turns was available.
+
+The labelled check set comes from fewer than five publishers, so nothing about how recordings are built is reported in this repository; only
+the accuracy of the tool is.
+
+Does the split help the topic clusters? It was tested and it does not: agreement between six runs was 0.816 on all content questions and
+0.756 on questions after the start, against 0.84 for a random set of the same size. Topics are therefore still fitted on all content questions,
+and `segment` is kept as a separate variable.
 
 ## Limits
 
