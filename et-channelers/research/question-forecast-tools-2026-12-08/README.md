@@ -16,6 +16,7 @@ scripts, and no output of theirs is in this repository. The only figures below a
 | `question_overlap.py` | Scores how far the questions of two or more corpora overlap, against a shuffled baseline, and groups them into topics. |
 | `extract_predictions.py` | Asks a small local language model (7B to 9B class) for the statements about the future in each transcript, checks each quoted item against the text, and draws charts. |
 | `questions_pipeline.py` | **Start here for new transcripts.** One command from a folder of transcripts to the question dataset: extraction, question type and kind, who asks where known, repeated-wording and language flags, topics with a reproducibility score, and the rows split by family of claimed source, medium, topic and question type. |
+| `political_search.py`, `public_figures.csv` | Counts political themes (word lists) and named public figures (name patterns) in a question dataset and its transcripts. Described below. |
 | `qa_extract.py` | Version 3.3 (3.2 plus the opening-talk finder below; question detection and question ids are unchanged). Pairs each question with its answer across file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, recogniser segments, caption turns), types each question, reads the claimed source from the text itself, and labels the kind of a recording. Revised five times after reading files and sampled output by hand. |
 | `topic_prep.py` | Flags non-English questions and removes personal names before topics are fitted, so a topic is not built around who is in the room. |
 | `crawl_transcripts.py` | Collects written transcripts and messages from creators' own websites given a list of sites, so text that already exists is not transcribed again. Obeys robots.txt, waits between requests, never retries a refusal, records the video ids each page embeds. The operator starts it; it makes no call otherwise. |
@@ -86,6 +87,27 @@ the accuracy of the tool is.
 Does the split help the topic clusters? It was tested and it does not: agreement between six runs was 0.816 on all content questions and
 0.756 on questions after the start, against 0.84 for a random set of the same size. Topics are therefore still fitted on all content questions,
 and `segment` is kept as a separate variable.
+
+## Political themes and named public figures (added 8 December)
+
+`political_search.py` reads the `questions_all.csv` written by the pipeline and, if given, the folder of transcripts.
+
+- **Themes.** Eight word lists. Five count as political: government and politicians, elections and voting, war and armed conflict, hidden
+  power and control, and protest, law and rights. Three are reported beside them as adjacent and do not count: economy and the financial
+  system, disclosure and government secrecy, and pandemic measures. A question is political if it matches a political list. A text is
+  political with three or more political mentions and at least one per 1,000 words.
+- **Named public figures.** `public_figures.csv` holds a name, a group and a pattern for each person: politicians of the United States and
+  of other countries, present and historical and chosen across parties, with business, technology and science figures. It holds no
+  creator, channeller or being. Names are matched with their capitals as written. A row is written only if five or more mediums name the
+  person, so no small cell leaves the tool.
+- **What it is not.** It counts what texts talk about. It does not judge whether anything said is true, and it makes no judgement of any
+  person named. A mention says nothing about what was said.
+- **How blunt it is.** On the first run a reader looked at 24 questions the lists marked political and found about 17 on topic. Misses
+  were a word used as a figure of speech, the same word in a non-political sense, and a speech-to-text spelling that looked like a
+  country. Surnames shared with other people, and companies named after a person, are counted with the person. Treat counts as rough and
+  read a sample before using any of them.
+
+No count from the private archive is published here.
 
 ## Limits
 
