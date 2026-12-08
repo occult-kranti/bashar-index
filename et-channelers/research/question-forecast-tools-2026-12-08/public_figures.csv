@@ -1,0 +1,73 @@
+name,group,pattern
+Donald Trump,Politics: United States,\bTrump(?:'s|’s|s)?\b
+Joe Biden,Politics: United States,\bBiden(?:'s|’s)?\b
+Kamala Harris,Politics: United States,\bKamala\b|\bVice President Harris\b
+Barack Obama,Politics: United States,\bObamas?\b
+Clinton (Bill or Hillary),Politics: United States,\bClintons?\b
+George Bush (either),Politics: United States,\bGeorge (?:W\.? |H\.? ?W\.? )?Bush\b|\bPresident Bush\b
+JD Vance,Politics: United States,\bJ\.?D\.? Vance\b|\bVance\b
+Robert F. Kennedy Jr.,Politics: United States,\bRFK\b|\bRobert F\.? Kennedy\b|\bBobby Kennedy\b
+John F. Kennedy,Politics: United States,\bJFK\b|\bJohn F\.? Kennedy\b|\bPresident Kennedy\b
+Ronald Reagan,Politics: United States,\bReagan\b
+Abraham Lincoln,Politics: United States,\bAbraham Lincoln\b|\bPresident Lincoln\b
+Richard Nixon,Politics: United States,\bNixon\b
+Bernie Sanders,Politics: United States,\bBernie Sanders\b
+Nancy Pelosi,Politics: United States,\bPelosi\b
+Gavin Newsom,Politics: United States,\bNewsom\b
+Ron DeSantis,Politics: United States,\bDeSantis\b
+Marco Rubio,Politics: United States,\bRubio\b
+Tulsi Gabbard,Politics: United States,\bTulsi\b|\bGabbard\b
+Pete Hegseth,Politics: United States,\bHegseth\b
+Zohran Mamdani,Politics: United States,\bMamdani\b
+Charlie Kirk,Politics: United States,\bCharlie Kirk\b
+Anthony Fauci,Politics: United States,\bFauci\b
+Vladimir Putin,Politics: other countries and history,\bPutin(?:'s|’s)?\b
+Volodymyr Zelensky,Politics: other countries and history,\bZelensk(?:y|yy|iy)\b
+Xi Jinping,Politics: other countries and history,\bXi Jinping\b|\bPresident Xi\b
+Benjamin Netanyahu,Politics: other countries and history,\bNetanyahu\b
+Narendra Modi,Politics: other countries and history,\bModi\b
+Kim Jong Un,Politics: other countries and history,\bKim Jong\b
+Emmanuel Macron,Politics: other countries and history,\bMacron\b
+Keir Starmer,Politics: other countries and history,\bStarmer\b
+Boris Johnson,Politics: other countries and history,\bBoris Johnson\b
+Justin Trudeau,Politics: other countries and history,\bTrudeau\b
+Mark Carney,Politics: other countries and history,\bMark Carney\b
+Angela Merkel,Politics: other countries and history,\bMerkel\b
+Javier Milei,Politics: other countries and history,\bMilei\b
+Viktor Orbán,Politics: other countries and history,\bOrb[aá]n\b
+Recep Tayyip Erdoğan,Politics: other countries and history,\bErdo[gğ]an\b
+Ali Khamenei,Politics: other countries and history,\bKhamenei\b
+Nicolás Maduro,Politics: other countries and history,\bMaduro\b
+Giorgia Meloni,Politics: other countries and history,\bMeloni\b
+Adolf Hitler,Politics: other countries and history,\bHitler\b
+Joseph Stalin,Politics: other countries and history,\bStalin\b
+Winston Churchill,Politics: other countries and history,\bChurchill\b
+Mahatma Gandhi,Politics: other countries and history,\bGandhi\b
+Nelson Mandela,Politics: other countries and history,\bMandela\b
+Napoleon,Politics: other countries and history,\bNapoleon\b
+Queen Elizabeth II,Politics: other countries and history,\bQueen Elizabeth\b
+King Charles III,Politics: other countries and history,\bKing Charles\b
+Princess Diana,Politics: other countries and history,\bPrincess Diana\b|\bLady Diana\b
+The Pope (any),Politics: other countries and history,\bPope (?:Francis|Leo|Benedict|John Paul)\b|\bthe Pope\b
+Dalai Lama,Politics: other countries and history,\bDalai Lama\b
+Elon Musk,"Business, finance and technology",\bMusk(?:'s|’s)?\b|\bElon\b
+Bill Gates,"Business, finance and technology",\bBill Gates\b|\bGates Foundation\b
+Jeff Bezos,"Business, finance and technology",\bBezos\b
+Mark Zuckerberg,"Business, finance and technology",\bZuckerberg\b
+Steve Jobs,"Business, finance and technology",\bSteve Jobs\b
+Sam Altman,"Business, finance and technology",\bSam Altman\b|\bAltman\b
+George Soros,"Business, finance and technology",\bSoros\b
+Klaus Schwab,"Business, finance and technology",\bSchwab\b
+Rockefeller family,"Business, finance and technology",\bRockefellers?\b
+Rothschild family,"Business, finance and technology",\bRothschilds?\b
+Warren Buffett,"Business, finance and technology",\bBuffett\b
+Peter Thiel,"Business, finance and technology",\bThiel\b
+Jeffrey Epstein,"Business, finance and technology",\bEpstein\b
+Nikola Tesla (or the company),Science and medicine,\bTesla(?:'s|’s)?\b
+Albert Einstein,Science and medicine,\bEinstein(?:'s|’s)?\b
+Stephen Hawking,Science and medicine,\bHawking\b
+Carl Sagan,Science and medicine,\bSagan\b
+Isaac Newton,Science and medicine,\bIsaac Newton\b|\bNewtonian\b
+Charles Darwin,Science and medicine,\bDarwin(?:ian|ism)?\b
+Carl Jung,Science and medicine,\bJung(?:ian)?\b
+Sigmund Freud,Science and medicine,\bFreud(?:ian)?\b
