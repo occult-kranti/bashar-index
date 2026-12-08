@@ -92,6 +92,19 @@ why, every test that was not determinable, and every result that goes against it
   questions is read by two readers first; if fewer than 80 are on topic the lists are reported as failed, not tuned. Added 2026-12-08 at 06:19 UTC, after an
   exploratory run on already-read material (`political-plots-2026-12-08.png`), which is why this can only be descriptive.
 
+- **Q8, secondary. Repeated questions draw scattered replies, and the scatter follows the creator.** Among recordings whose turns are known, content
+  questions are grouped when their sentence embeddings are nearly the same (cosine of 0.72 or more, generic follow-ups removed) and the group
+  spans two or more creators. For each group the replies are placed in the answer topics fitted beforehand. Two predictions: (a) the spread of
+  a group's replies over answer topics is no smaller than that of random groups of replies of the same size (so the same question does not
+  bring the same kind of reply); (b) within a group, two replies from the same creator are more alike than two replies from different
+  creators. Test for (b): the difference in mean reply likeness, with an interval from resampling creators; it counts against (b) if the
+  interval includes zero. Reported only if at least 30 groups span five or more creators; otherwise reported as not determinable.
+  Added 2026-12-08 at 06:45 UTC, after an exploratory look at ten small groups in already-read material, which is why the thresholds above are fixed here
+  before any new recording is read.
+- **A caution carried into every family comparison (from the review of 8 December).** In the material read so far a single creator supplies
+  most of the text of each large family of claimed source. Any result stated "by family" is therefore reported beside the number of
+  creators behind the family and the largest creator's share, and beside the same result with that creator left out.
+
 ## What must not happen
 
 - No count on the covered recordings before this draft is registered.
