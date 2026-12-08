@@ -14,7 +14,9 @@ been read into any result, and no output of theirs is in this repository.
 | `extract_questions.py` | Lists the questions in a folder of transcripts, and the numbered questioner turns of the Law of One session pages. |
 | `question_overlap.py` | Scores how far the questions of two or more corpora overlap, against a shuffled baseline, and groups them into topics. |
 | `extract_predictions.py` | Asks a small local language model (7B to 9B class) for the statements about the future in each transcript, checks each quoted item against the text, and draws charts. |
-| `qa_extract.py` | Version 2.3. Pairs each question with its answer across five file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, one-line speech-to-text), types each question, and writes linked question and answer tables. Its patterns were revised twice after reading two files per source. |
+| `qa_extract.py` | Version 3.0. Pairs each question with its answer across file layouts (inline labels, labels on their own line, paragraphs, hard-wrapped text, recogniser segments, caption turns), types each question, reads the claimed source from the text itself, and labels the kind of a recording. Revised three times after reading files by hand. |
+| `embed.py` | Sentence embeddings (all-MiniLM-L6-v2, ONNX) with long texts split into chunks and averaged. |
+| `research-questions-2026-12-08.md` | The two research questions set on 7 December (RQ-A and RQ-B), their planned figures, the instruments and the method commitments. |
 | `USAGE.md` | Commands and options. |
 | `background/literature-briefing-2026-12-07.pdf` | A cited literature briefing written for the owner. It names published sources and authors; it holds nothing from the cohort. |
 

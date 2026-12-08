@@ -18,7 +18,7 @@ Outputs two linked tables: questions.csv and answers.csv (joined on pair_id).
 """
 import argparse, csv, hashlib, os, re, sys
 
-VERSION = "2.3"
+VERSION = "3.0"
 BOILER = re.compile(r"(?i)^(?:subscribe to\b.*|continue reading.*|← all transcripts|watch the original video|transcript|summary:?|"
                     r"please see translations into.*|posted by .*|labels?:.*|share this.*|read more.*|watch the episode here.*|"
                     r"click here.*|copyright .*|©.*|all rights reserved.*|email this.*|newer post.*|older post.*|home|"
@@ -66,8 +66,143 @@ TAG_FINAL = re.compile(r"(?i),?\s+(?:right|ok(?:ay)?|yes|no|yeah|correct|you kno
 WH = re.compile(r"(?i)\b(?:who|what|when|where|why|how|which|whose)\b")
 
 
-def read_units(text):
+# ---------------------------------------------------------------- document level (v3)
+FOOTER = re.compile(r"(?im)^(?:related posts|posted by|subscribe to:?|share this:?|translations?:?|read translation|translated by .*|"
+                    r"tags?:.*|filed under.*|leave a (?:reply|comment).*|previous post.*|next post.*|you may also like.*|"
+                    r"love these quotes\??.*|watch the (?:original )?video.*|more from .*)$")
+NONSPEECH = re.compile(r"\[(?:music|applause|laughter|laughs|clears throat|silence|inaudible|noise|sighs|coughs)[^\]]*\]|\((?:music|applause|laughter)\)", re.I)
+HALLUCINATED = re.compile(r"(?i)^(?:subtitles? by (?:the )?amara\.org.*|thanks? for watching[.!]*|thank you for watching[.!]*|"
+                          r"please subscribe.*|transcribed by .*|www\.\S+)$")
+SIGNON = re.compile(r"(?:\b|[“\"])(?:I am|I’m|I'm|We are|We’re|We're|This is)\s+(?:the\s+|those of\s+|those known as\s+|known to you as\s+|"
+                    r"the ones? (?:known|called) as\s+|the one you (?:know|call) as\s+)?"
+                    r"([A-ZÀ-Ý][\w’'/.-]*(?:\s+(?:of|the|and|[A-ZÀ-Ý0-9][\w’'/.-]*)){0,6})")
+NOT_ENTITY = set("pleased happy here glad delighted honored honoured grateful very so now always with not also all one aware sure "
+                 "going able ready excited back just in on at your a an and the that this what who you we they he she it there "
+                 "currently today tonight still sorry afraid speaking coming talking sending love light source god creator "
+                 "your host joined".split())
+TITLE_ENTITY = re.compile(r"(?:∞|–|—|\|)\s*(?:channell?ing\s+)?(The\s+)?([A-ZÀ-Ý0-9][\w’'/.: -]{2,60}?)\s*(?:,\s*channell?ed by.*|–.*)?$")
+TITLE_LEAD = re.compile(r"^Channell?ing\s+([A-ZÀ-Ý][\w’' .-]{2,40}?)\s*[–—-]")
+THROUGH = re.compile(r"(?:^|--|[:–—|]\s*)(?:The\s+)?([A-ZÀ-Ý][\w’' ]{2,40}?)\s+through\s+[A-ZÀ-Ý][\w.’' -]{2,30}$")
+SIGNOFF_LOWER = re.compile(r"We are (?:the )?([a-z][a-z-]+(?: [a-z-]+){1,7})\.\s*$")
+OPENING = re.compile(r"\b(?:The\s+)?((?:[A-ZÀ-Ý][\w’'/-]+\s+){0,3}[A-ZÀ-Ý][\w’'/-]+)")
+FAMILIES = [
+ ("Arcturian", r"arcturi"), ("Pleiadian", r"pleiad|pleyad|plejar|tayget|swaruu|yazhi|an[ée]eka|laarkmaa"), ("Sirian", r"\bsiri(?:an|us)"),
+ ("Andromedan", r"andromed"), ("Lyran", r"\blyra"), ("Orion", r"\borion"), ("Essassani", r"sassani|bashar"),
+ ("Federation or council", r"federation|ashtar|galactic council|council of (?:light|nine|twelve)"),
+ ("Confederation (Law of One)", r"\bra\b|q[’']uo|hatonn|latwii|laitos|l/?leema|oxal|confederation|yadda|nona|monka|amira"),
+ ("Hybrid", r"hybrid|yahyel|ashanti"), ("Angelic", r"archangel|angel|gabriel|michael|metatron|raphael|uriel"),
+ ("Ascended master", r"ascended master|st\.? germain|saint germain|thymus|kuthumi|el morya|quan yin|sananda|yeshua|jesus|mary"),
+ ("Creator or source", r"\bcreators?\b|source|elohim|\bgod\b"), ("Earth or nature", r"gaia|fae|faer|dragon|elemental|lemuri|atlant|agarth|telos"),
+]
+
+
+def trim(text):
+    """Cut site footers, strip non-speech tags and known speech-to-text artefacts."""
+    m = FOOTER.search(text, max(0, int(len(text) * 0.5)))
+    if m:
+        text = text[:m.start()]
+    text = NONSPEECH.sub(" ", text)
+    return "\n".join(l for l in text.split("\n") if not HALLUCINATED.match(l.strip()))
+
+
+def clean_entity(e):
+    e = re.sub(r"\s+", " ", e).strip(" .,:;–—-“”\"'")
+    e = re.sub(r"\s+(?:and|of|the)$", "", e)
+    w = e.split()
+    if not w or w[0].lower() in NOT_ENTITY or len(e) < 3 or len(e) > 60:
+        return ""
+    return re.sub(r"^(?:9D|9th Dimensional|The)\s+", "", e)
+
+
+def family(entity):
+    low = entity.lower()
+    for name, pat in FAMILIES:
+        if re.search(pat, low):
+            return name
+    return "Other or unknown" if entity else ""
+
+
+def doc_meta(text):
+    """Title, the entity the text itself says is speaking, how that was found, and its family."""
+    lines = [l.strip() for l in text.split("\n") if l.strip() and not BOILER.match(l.strip())]
+    title = lines[0] if lines else ""
+    ent, how = "", ""
+    for l in lines[:3]:                                   # 1. the title line names the source
+        if re.match(r"^(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,|^\d", l):
+            continue
+        m = TITLE_LEAD.search(l) or THROUGH.search(l) or (TITLE_ENTITY.search(l) if re.search(r"[∞–—|]", l) else None)
+        if m:
+            ent, how = clean_entity(m.group(m.lastindex)), "title"
+            if ent:
+                break
+    if not ent:                                           # 2. a label line straight after a channeling marker
+        for i, l in enumerate(lines[:6]):
+            if CHANNELING.match(l) and i + 1 < len(lines) and len(lines[i + 1].split()) <= 3:
+                ent, how = clean_entity(lines[i + 1]), "marker"
+                break
+    body = " ".join(lines)
+    if not ent:                                           # 3. a short byline, or the first speaker label, that names a known family
+        for l in lines[:8]:
+            m = INLINE.match(l)
+            cand = m.group(1) if m else (l if len(l.split()) <= 5 else "")
+            if cand and family(cand) not in ("", "Other or unknown"):
+                ent, how = clean_entity(cand) or cand.strip(), ("speaker label" if m else "byline")
+                break
+    if not ent:                                           # 4. a sign-on at the start, or a collective sign-off at the end
+        for m in SIGNON.finditer(body[:500]):
+            e = clean_entity(m.group(1).split(". ")[0])
+            if e and len(e.split()) <= 6:
+                ent, how = e, "sign-on"
+                break
+        if not ent:
+            tail = body[-300:]
+            m = re.search(r"We are (?:the |those of )?([A-ZÀ-Ý][\w’'/-]*(?:\s+(?:of|the|[A-ZÀ-Ý0-9][\w’'/-]*)){0,6})[.!”\"]*\s*$", tail) or SIGNOFF_LOWER.search(tail)
+            if m:
+                ent, how = clean_entity(m.group(1)[:1].upper() + m.group(1)[1:]), "sign-off"
+    if not ent:                                           # 5. a known family named in the opening words
+        for m in OPENING.finditer(body[:300]):
+            if family(m.group(1)) not in ("", "Other or unknown"):
+                ent, how = clean_entity(m.group(1)), "opening"
+                break
+    return {"title": title[:160], "entity": ent, "entity_from": how, "family": family(ent)}
+
+
+DEIXIS = re.compile(r"(?i)\b(?:your (?:planet|world|society|societies|species|civili[sz]ation|present (?:year|day|time)|reality|"
+                    r"earth|governments?|scientists?|language|time ?(?:frame|line)|collective|physical (?:reality|body)|"
+                    r"upcoming|terms|calendar|planetary)|you (?:humans|call|would call|term)|upon your|as you (?:say|call it|count))\b")
+MEDITATE = re.compile(r"(?i)\b(?:breathe|inhale|exhale|close your eyes|relax|visuali[sz]e|imagine|bring to mind|allow (?:the|your|this)|"
+                      r"let(?:'s| us) (?:send|thank|invite|call|bring)|feel the (?:light|energy)|ground(?:ing)? your)\b")
+PROMO = re.compile(r"(?i)\b(?:subscribe|membership|sign up|my website|link (?:in|below)|patreon|workshop|course|book a|discount|"
+                   r"head on over|like this video|join (?:us|me) (?:for|on|at)|tickets?|livestream event)\b")
+BACKCH = re.compile(r"(?:^|(?<=[.!?])\s)(?:Yeah|Yes|Right|Okay|Mm-?hmm|Uh-?huh|Exactly|Wow|Sure|Totally)[.!]")
+ANSWER_ONSET = re.compile(r"(?i)^(?:yes|no|well|it is|it's|that is|that's|we would|we will|i would|in a sense|not exactly|not quite|"
+                          r"absolutely|of course|indeed|correct|sure|okay|so,? (?:the|what|it)|the answer|to answer|great question|good question)\b")
+
+
+def speech_kind(text):
+    """Rule-based kind of a spoken recording, with the rates that decided it (per 1,000 words)."""
+    w = max(1, len(text.split())); k = 1000.0 / w
+    r = {"deixis": round(len(DEIXIS.findall(text)) * k, 2), "meditation": round(len(MEDITATE.findall(text)) * k, 2),
+         "promo": round(len(PROMO.findall(text)) * k, 2), "backchannel": round(len(BACKCH.findall(text)) * k, 2),
+         "questions": round(text.count("?") * k, 2), "words": w}
+    sign = bool(doc_meta(text)["entity_from"] in ("sign-on", "sign-off"))
+    if w < 260 and r["promo"] >= 4:
+        kind = "promo or trailer"
+    elif r["meditation"] >= 6 and r["questions"] < 2:
+        kind = "guided meditation"
+    elif r["deixis"] >= 1.5 or (sign and r["deixis"] >= 0.8):
+        kind = "entity-voice channeling"
+    elif r["backchannel"] >= 2.5 or r["questions"] >= 9:
+        kind = "conversation or interview"
+    else:
+        kind = "own-voice talk"
+    r["kind"] = kind
+    return r
+
+
+def read_units(text, speech=False):
     """Return (layout, [(speaker, text)])."""
+    text = trim(text)
     raw = [l.strip() for l in text.replace("\r", "").split("\n")]
     lines = [l for l in raw if l and not BOILER.match(l)]
     # numbered session turns such as "16.48 Questioner Who ...?" and bare "Ra I am Ra." become inline labels
@@ -76,6 +211,11 @@ def read_units(text):
     lines = [re.sub(r"^(Questioner|Ra):$", r"\1", l.strip()) for l in lines]
     if not lines:
         return "empty", []
+    if speech:                                            # recogniser segments: one stream; ">>" marks a new speaker in captions
+        joined = " ".join(lines)
+        if joined.count(">>") >= 3:
+            return "caption-turns", [("", t.strip()) for t in joined.split(">>") if t.strip()]
+        return "single", [("", joined.replace(">>", " "))]
     if len(lines) <= 2 and sum(len(l) for l in lines) > 1500:
         return "single", [("", " ".join(lines))]
     # inline labels
@@ -197,13 +337,17 @@ def pairs_from(layout, units, max_answer_words):
                 stop = qi[k + 1] if k + 1 < len(qi) else len(sents)
                 ans = " ".join(sents[i + 1:stop])
                 ptype, aspk = ("adjacent" if layout in ("single", "wrapped") else "self"), spk
+                if ptype == "adjacent" and ANSWER_ONSET.match(ans):
+                    ptype = "adjacent_marked"
+            if layout == "caption-turns" and last_block and nxt:
+                ptype, ans, aspk = "dialogue", nxt[1], ""
             words = ans.split()
             yield {"speaker": spk, "question": q, "pair_type": ptype, "answer_speaker": aspk,
                    "answer": " ".join(words[:max_answer_words]), "answer_words": len(words),
                    "context": " ".join(sents[max(0, i - 1):i]), "unit": ui, "sent": i}
 
 
-def run(root, out_dir, max_answer_words=250, files=None):
+def run(root, out_dir, max_answer_words=250, files=None, speech_all=False):
     os.makedirs(out_dir, exist_ok=True)
     qf = open(os.path.join(out_dir, "questions.csv"), "w", newline="", encoding="utf-8")
     af = open(os.path.join(out_dir, "answers.csv"), "w", newline="", encoding="utf-8")
@@ -211,7 +355,8 @@ def run(root, out_dir, max_answer_words=250, files=None):
     qw = csv.writer(qf); aw = csv.writer(af); fw = csv.writer(ff)
     qw.writerow(["pair_id", "source", "kind", "file", "layout", "speaker", "question", "q_words", "q_type", "pair_type", "has_answer"])
     aw.writerow(["pair_id", "source", "kind", "file", "answer_speaker", "answer", "answer_words", "truncated"])
-    fw.writerow(["source", "kind", "file", "layout", "words", "units", "speakers", "questions"])
+    fw.writerow(["source", "kind", "file", "layout", "words", "units", "speakers", "questions", "title", "entity", "entity_from", "family",
+                 "speech_kind", "deixis", "meditation", "promo", "backchannel"])
     if files is None:
         files = sorted(os.path.join(r, n) for r, _, fs in os.walk(root) for n in fs if n.endswith(".txt"))
     n = 0
@@ -220,7 +365,10 @@ def run(root, out_dir, max_answer_words=250, files=None):
         parts = rel.split(os.sep)
         source, kind = parts[0], (parts[1] if len(parts) > 2 else "")
         text = open(path, encoding="utf-8", errors="ignore").read()
-        layout, units = read_units(text)
+        speech = kind == "made-here" or speech_all
+        layout, units = read_units(text, speech)
+        body = trim(text)
+        meta = doc_meta(body); sk = speech_kind(body) if speech or layout in ("single", "wrapped") else {}
         nq = 0
         for p in pairs_from(layout, units, max_answer_words):
             pid = hashlib.sha1(("%s|%d|%d" % (rel, p["unit"], p["sent"])).encode()).hexdigest()[:12]
@@ -230,7 +378,9 @@ def run(root, out_dir, max_answer_words=250, files=None):
             if has:
                 aw.writerow([pid, source, kind, rel, p["answer_speaker"], p["answer"], p["answer_words"], int(p["answer_words"] > max_answer_words)])
             nq += 1
-        fw.writerow([source, kind, rel, layout, len(text.split()), len(units), len({s for s, _ in units if s}), nq])
+        fw.writerow([source, kind, rel, layout, len(text.split()), len(units), len({s for s, _ in units if s}), nq,
+                     meta["title"], meta["entity"], meta["entity_from"], meta["family"], sk.get("kind", ""), sk.get("deixis", ""),
+                     sk.get("meditation", ""), sk.get("promo", ""), sk.get("backchannel", "")])
         n += nq
     for f in (qf, af, ff):
         f.close()
@@ -242,5 +392,6 @@ if __name__ == "__main__":
     ap.add_argument("--dir", required=True, help="root folder: <source>/<kind>/<file>.txt or <source>/<file>.txt")
     ap.add_argument("--outdir", required=True)
     ap.add_argument("--max-answer-words", type=int, default=250)
+    ap.add_argument("--speech", action="store_true", help="every file is speech-to-text or captions (segment lines are joined)")
     a = ap.parse_args()
-    print("questions:", run(a.dir, a.outdir, a.max_answer_words))
+    print("questions:", run(a.dir, a.outdir, a.max_answer_words, speech_all=a.speech))
