@@ -1,0 +1,53 @@
+chart,label,value,unit,mediums_behind_the_row
+questions matching a theme,Government and politicians,179,questions,50
+questions matching a theme,Elections and voting,33,questions,15
+questions matching a theme,War and armed conflict,366,questions,48
+questions matching a theme,Hidden power and control,167,questions,22
+questions matching a theme,"Protest, law and rights",44,questions,13
+questions matching a theme,"Economy, money and the financial system (adjacent)",66,questions,27
+questions matching a theme,Disclosure and government secrecy (adjacent),124,questions,23
+questions matching a theme,Pandemic and public health measures (adjacent),177,questions,22
+political share of texts and videos,YouTube speech,13.33,percent,100
+political share of texts and videos,Written archive,8.57,percent,29
+political share by kind of recording,Own-voice talk,13.8,percent,102
+political share by kind of recording,Entity-voice channeling,13.58,percent,65
+political share by kind of recording,Conversation or interview,9.34,percent,69
+political share by kind of recording,Guided meditation,4.76,percent,22
+"political share of questions, by part of the recording",After questions start,0.85,percent,all
+"political share of questions, by part of the recording",Inside the opening talk,0.48,percent,all
+cluster of political questions,"cabal, federation, illuminati, invasion, abortion, earth",175,questions,23
+cluster of political questions,"government, political, politics, governments, world, president",162,questions,40
+cluster of political questions,"war, wars, peace, world, planet, end",156,questions,32
+cluster of political questions,"military, government, nuclear, cia, secret, cabal",130,questions,25
+cluster of political questions,"lockdown, phase, economy, financial, money, second",78,questions,21
+cluster of political questions,"disclosure, disclosure happening, group meditation, happening, meditation, movie",58,questions,16
+cluster of political questions,"covid, pandemic, long, quarantine, feel, experience",56,questions,13
+"public figure named, by number of mediums",Donald Trump,29,mediums,29
+"public figure named, by number of mediums",Nikola Tesla (or the company),23,mediums,23
+"public figure named, by number of mediums",Jeffrey Epstein,19,mediums,19
+"public figure named, by number of mediums",Adolf Hitler,18,mediums,18
+"public figure named, by number of mediums",Elon Musk,17,mediums,17
+"public figure named, by number of mediums",Nelson Mandela,17,mediums,17
+"public figure named, by number of mediums",Albert Einstein,16,mediums,16
+"public figure named, by number of mediums",Mahatma Gandhi,14,mediums,14
+"public figure named, by number of mediums",Charles Darwin,11,mediums,11
+"public figure named, by number of mediums",Carl Jung,10,mediums,10
+"public figure named, by number of mediums",Vladimir Putin,10,mediums,10
+"public figure named, by number of mediums",Isaac Newton,10,mediums,10
+"public figure named, by number of mediums",Bill Gates,9,mediums,9
+"public figure named, by number of mediums",Sigmund Freud,9,mediums,9
+"public figure named, by number of mediums",The Pope (any),9,mediums,9
+"public figure named, by number of mediums",Napoleon,8,mediums,8
+"public figure named, by number of mediums",Joe Biden,8,mediums,8
+"public figure named, by number of mediums",Stephen Hawking,7,mediums,7
+"public figure named, by number of mediums",Barack Obama,7,mediums,7
+"public figure named, by number of mediums",Anthony Fauci,7,mediums,7
+"public figure named, by number of mediums",Clinton (Bill or Hillary),6,mediums,6
+"public figure named, by number of mediums",Dalai Lama,6,mediums,6
+"public figure named, by number of mediums",Jeff Bezos,6,mediums,6
+"public figure named, by number of mediums",Princess Diana,5,mediums,5
+"public figure named, by number of mediums",John F. Kennedy,5,mediums,5
+totals,questions read,98672,questions,102
+totals,political questions,763,questions,71
+totals,texts and videos read,12737,texts,102
+totals,political texts and videos,1141,texts,71

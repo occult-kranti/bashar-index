@@ -107,7 +107,18 @@ and `segment` is kept as a separate variable.
   country. Surnames shared with other people, and companies named after a person, are counted with the person. Treat counts as rough and
   read a sample before using any of them.
 
-No count from the private archive is published here.
+### First exploratory plots of political themes (added 2026-12-08 at 06:19 UTC)
+
+![Political themes and named public figures](political-plots-2026-12-08.png)
+
+`political-plots-2026-12-08.png` and `political-aggregates-2026-12-08.csv` hold aggregates only, from the owner's first run of
+`political_search.py`: 763 of 98,672 questions and 1,141 of 12,737 texts and videos (9.0%) match the political word lists, from
+71 of 102 mediums and channels. Every row rests on five or more mediums (the last column of the CSV says how many); rows with fewer,
+any breakdown by medium, and any breakdown by claimed source are left out. This is exploratory: no hypothesis about it was registered
+before the count, so it supports no claim beyond description. The lists are blunt (about 17 of 24 sampled questions were on topic).
+
+> No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the
+> creators present it.
 
 ## Limits
 

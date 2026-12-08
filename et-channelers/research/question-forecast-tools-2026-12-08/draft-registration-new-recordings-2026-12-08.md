@@ -87,6 +87,11 @@ why, every test that was not determinable, and every result that goes against it
   before the first listener turn, and how long that talk is. On recordings without known turns the pattern-only start point is reported
   only beside its measured error, never as a count of recordings. Updated 2026-12-08 at 05:33 UTC; the tool table above carries the 3.3 hashes.
 
+- **Q7, descriptive, no test.** On the covered recordings: the share of recordings and of questions that match the political word lists of
+  `political_search.py` (hash fixed at registration), and the public figures named by five or more creators. A sample of 100 matched
+  questions is read by two readers first; if fewer than 80 are on topic the lists are reported as failed, not tuned. Added 2026-12-08 at 06:19 UTC, after an
+  exploratory run on already-read material (`political-plots-2026-12-08.png`), which is why this can only be descriptive.
+
 ## What must not happen
 
 - No count on the covered recordings before this draft is registered.
