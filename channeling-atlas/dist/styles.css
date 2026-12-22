@@ -18,6 +18,10 @@
 @media(max-width:720px){.analysis-transcript-section>h3{font-size:28px}.analysis-transcript-stats{gap:15px 23px}.analysis-detail-actions{gap:10px}.analysis-detail-actions button{width:100%;min-height:43px}.analysis-transcript-section .analysis-data table{min-width:650px}}
 .analysis-top-links{display:flex;gap:15px 25px;flex-wrap:wrap;margin:-8px 0 25px;font-size:11px;color:var(--moss)}
 
+/* Research update tables keep their own keyboard-accessible scroll area. */
+#research-update-results{min-width:0}#research-update-results .analysis-table-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}#research-update-results .analysis-table-scroll:focus-visible{outline:2px solid var(--moss);outline-offset:3px}
+#batch-transcript-analysis .batch-figure-grid{display:grid;grid-template-columns:1fr;gap:20px}#batch-transcript-analysis .analysis-figure{margin:0;background:#fff}#batch-transcript-analysis .analysis-figure img{width:100%;height:auto}#batch-transcript-analysis .analysis-figure a:focus-visible{outline:2px solid var(--moss);outline-offset:4px}#batch-transcript-analysis>p{max-width:850px}
+#batch-collection .batch-timing-note{display:inline-block;color:#70421c;background:#f9e8d6;border-left:3px solid #a75d1d;padding:6px 8px;margin-top:7px;max-width:260px;line-height:1.5}
 /* Dated relationship directory: historical dataset and measures remain separate. */
 .entity-page-intro{display:grid;grid-template-columns:1fr 1.1fr;align-items:end;gap:12px 35px;padding:30px 0 25px}.entity-page-intro>.eyebrow{grid-column:1/-1}.entity-page-intro h1{font-size:52px;margin:0}.entity-page-intro p{font-size:14px;line-height:1.75}
 .entity-edition{border-block:1px solid var(--moss);padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:25px;align-items:center}
