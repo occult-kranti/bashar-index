@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Collection · Channeling research archive</title>
-<meta name="description" content="The closed latest-20 YouTube collection: verified audio and metadata, the final download failures, the finished transcription run and the historical research archive.">
+<meta name="description" content="The full-archive audio collection of December 2026 (counts, pace and finish estimate as of 22 December, with a link to the live dashboard), then the earlier latest-20 collection: verified audio and metadata, the final download failures, the finished transcription run and the historical research archive.">
 <link rel="stylesheet" href="../../../assets/research-nav.css">
 <script defer src="../../../assets/research-nav.js" data-page="collection"></script>
 <style>
@@ -42,7 +42,7 @@ table { border-collapse: collapse; } th, td { padding: 4px 8px; text-align: left
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 </head>
 <body>
-<a class="cc-skip" href="#collection-current">Skip to collection status</a>
+<a class="cc-skip" href="#full-archive">Skip to the full-archive collection</a>
 <script>
 (function () {
   const BASE = "../../plan/";
@@ -458,7 +458,7 @@ table { border-collapse: collapse; } th, td { padding: 4px 8px; text-align: left
         const stages = [
           ['Latest 20 per channel', number(selection.recordings) + ' recordings', number(d.archived_with_verified_audio) + ' archived · ' + number(d.final_failures) + ' final failures · closed', d.archived_with_verified_audio, selection.recordings],
           ['Speech to text', (whole(t.audio_files) ? number(t.audio_files) : '—') + ' audio files', finished ? number(t.audio_files_transcribed) + ' transcribed · finished ' + utc(t.finished_at_utc, {day:'numeric', month:'short'}) + ', ' + clock(t.finished_at_utc) : 'Not finished', finished ? t.audio_files_transcribed : 0, whole(t.audio_files) ? t.audio_files : 1],
-          ['Extend to 50', 'Downloaded', 'Reopened by the owner on 26 Nov; download finished 27 Nov, 04:12 UTC (2,681 of 2,681 on Drive; recounted once per recording 27 Nov, 16:33 UTC: 2,681 of 2,681); descriptive material, outside the frozen corpus; transcription stopped by the owner at 14:56 UTC on 26 Nov, with 245 recordings transcribed and 21 skipped (channels not in English), to complete the latest-20+ analysis first, and still stopped; counts above', null, null],
+          ['Extend to 50', 'Downloaded', 'Reopened by the owner on 26 Nov; download finished 27 Nov, 04:12 UTC (2,681 of 2,681 on Drive; recounted once per recording 27 Nov, 16:33 UTC: 2,681 of 2,681); descriptive material, outside the frozen corpus; transcription stopped by the owner at 14:56 UTC on 26 Nov, with 245 recordings transcribed and 21 skipped (channels not in English), to complete the latest-20+ analysis first, and still stopped on 3 Dec; counts above', null, null],
         ];
         stages.forEach(([label, total, caption, value, max], i) => {
           const item = document.createElement('li'); item.className = 'cc-stage'; item.dataset.state = value === null ? 'waiting' : 'complete';
@@ -719,29 +719,101 @@ table { border-collapse: collapse; } th, td { padding: 4px 8px; text-align: left
 @media(max-width:360px) { .cc-current { padding:16px; } .cc-current-metrics { gap:18px 12px; } .cc-current-metrics>div { padding-inline-start:12px; } .cc-metric-number { font-size:30px; } .cc-tile-num { font-size:28px; } }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }
 
+/* Full-archive collection (December 2026): a dated snapshot written here; current numbers live on the linked dashboard. */
+.cc-full { --cc-seg-pairs:#00875f; --cc-seg-older:#3f9be0; --cc-seg-left:#eea300; --cc-seg-closed:#a8a49a; padding:28px; border:1px solid var(--color-border-line); border-top:3px solid var(--color-ok); background:var(--color-panel); scroll-margin-top:20px; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .cc-full { --cc-seg-pairs:#0a9a68; --cc-seg-older:#4a98e0; --cc-seg-left:#d28e05; --cc-seg-closed:#7a7c82; } }
+:root[data-theme="dark"] .cc-full { --cc-seg-pairs:#0a9a68; --cc-seg-older:#4a98e0; --cc-seg-left:#d28e05; --cc-seg-closed:#7a7c82; }
+.cc-full-top { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+.cc-full h2 { margin:6px 0 0; font:400 30px/1.2 var(--font-anthropic-serif); letter-spacing:-.02em; text-wrap:balance; }
+.cc-operation[data-state="running"] { color:var(--color-ok); border-color:var(--color-ok); }
+.cc-full-lede { margin:14px 0 18px; font-size:14px; line-height:1.6; max-width:80ch; }
+.cc-live { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 16px; margin:0 0 26px; padding:14px 18px; border-radius:3px; background:var(--color-ok); color:var(--color-panel); text-decoration:none; }
+.cc-live b { font-size:15px; font-weight:650; }
+.cc-live small { font-size:12px; line-height:1.5; }
+.cc-live:hover { background:color-mix(in srgb,var(--color-ok) 86%,#000); }
+.cc-live:focus-visible { outline:3px solid var(--color-fg); outline-offset:3px; }
+.cc-full .cc-current-metrics { padding-bottom:22px; }
+.cc-full .cc-metric-label { max-width:26ch; }
+.cc-split { display:grid; gap:16px; padding:20px 0; border-block:1px solid var(--color-border-line); }
+.cc-split-bar { display:flex; gap:2px; height:8px; }
+.cc-full-seg { display:block; min-width:3px; height:100%; }
+.cc-full-seg:first-child { border-radius:999px 0 0 999px; }
+.cc-full-seg:last-child { border-radius:0 999px 999px 0; }
+.cc-full-seg.cc-c-pairs { flex:83690 1 0; } .cc-full-seg.cc-c-older { flex:4918 1 0; } .cc-full-seg.cc-c-left { flex:8662 1 0; } .cc-full-seg.cc-c-closed { flex:1728 1 0; }
+.cc-c-pairs { background:var(--cc-seg-pairs); } .cc-c-older { background:var(--cc-seg-older); } .cc-c-left { background:var(--cc-seg-left); } .cc-c-closed { background:var(--cc-seg-closed); }
+.cc-split-list { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px 20px; }
+.cc-split-list li { display:grid; grid-template-columns:10px minmax(0,1fr); gap:2px 8px; align-items:baseline; align-content:start; min-width:0; font-size:12px; line-height:1.45; color:var(--color-fg-muted); }
+.cc-split-list .cc-swatch { width:10px; height:10px; border-radius:2px; align-self:center; }
+.cc-split-list b { grid-column:2; grid-row:1; color:var(--color-fg); font:400 24px/1.2 var(--font-anthropic-serif); font-variant-numeric:tabular-nums; }
+.cc-split-list li > span:not(.cc-swatch), .cc-split-list small { grid-column:2; }
+.cc-split-list small { font-size:11px; }
+.cc-full-detail { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; padding-top:20px; }
+.cc-full-detail h3 { margin:0 0 6px; font-size:15px; font-weight:650; }
+.cc-full-detail p { margin:0; font-size:13.5px; line-height:1.6; color:var(--color-fg-muted); max-width:62ch; }
+.cc-full-detail b { color:var(--color-fg); font-weight:600; font-variant-numeric:tabular-nums; }
+.cc-full-note { margin:20px 0 0; padding-top:12px; border-top:1px solid var(--color-border-line); font-size:11.5px; line-height:1.6; color:var(--color-fg-muted); }
+.cc-earlier-corpus { padding-top:22px; border-top:3px double var(--color-border-line); scroll-margin-top:20px; }
+.cc-earlier-corpus h2 { margin:6px 0 0; font:400 26px/1.2 var(--font-anthropic-serif); letter-spacing:-.015em; text-wrap:balance; }
+.cc-earlier-corpus p:not(.cc-eyebrow) { margin:10px 0 0; max-width:80ch; font-size:13.5px; line-height:1.6; color:var(--color-fg-muted); }
+@media(max-width:1050px) { .cc-split-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:760px) { .cc-full { padding:20px; } .cc-full-top { flex-direction:column; align-items:start; gap:12px; } .cc-full h2 { font-size:27px; } .cc-full-detail { grid-template-columns:1fr; gap:18px; } }
+@media(max-width:360px) { .cc-full { padding:16px; } .cc-split-list { grid-template-columns:1fr; } }
+
 </style>
 
 <div class="cc-page">
   <header class="cc-hero" id="top">
     <p class="cc-eyebrow">Channeling research archive / Collection</p>
-    <div class="cc-hero-row"><h1 class="cc-title">What the archive holds.</h1><p class="cc-lede">What reached Drive from the latest-20 selection, what could not be downloaded, and where the research corpus stands.</p></div>
-    <p class="cc-hero-note">Native audio, source metadata and available English captions. Archived audio without usable text was transcribed on a local GPU.</p>
+    <div class="cc-hero-row"><h1 class="cc-title">What the archive holds.</h1><p class="cc-lede">The full-archive audio collection of December 2026, then the earlier latest-20 and latest-50+ collections behind the analysis: what reached Drive, what could not be downloaded, and where transcription stands.</p></div>
+    <p class="cc-hero-note">Full archive: native audio and source metadata, with engagement counts, saved to the owner&rsquo;s Drive. Earlier corpus: native audio, source metadata and available English captions; archived audio without usable text was transcribed on a local GPU.</p>
   </header>
   <div class="cc-workspace">
-    <aside class="cc-rail"><nav class="cc-nav" aria-label="Collection sections"><div class="cc-nav-group"><p>Collection</p><a class="cc-nav-link" href="#collection-current" data-go="collection-current">Current collection</a><a class="cc-nav-link" href="#channel-downloads" data-go="channel-downloads">Channel downloads</a><a class="cc-nav-link" href="#archive-overview" data-go="archive-overview">Historical archive</a></div><div class="cc-nav-group"><p>Archive & sources</p><a class="cc-nav-link" href="#people-states" data-go="people-states">Coverage by state</a><a class="cc-nav-link" href="#sources" data-go="sources">Sources & links</a><a class="cc-nav-link" href="#methods" data-go="methods">Collection methods</a><a class="cc-nav-link" href="#everyone" data-go="everyone">People & groups</a><a class="cc-nav-link" href="#bashar" data-go="bashar">Bashar recordings</a><a class="cc-nav-link" href="#interviews" data-go="interviews">Interviews</a><a class="cc-nav-link" href="#per-person" data-go="per-person">Texts by person</a><a class="cc-nav-link" href="#audio-behind" data-go="audio-behind">Audio & transcripts</a></div><div class="cc-nav-group"><p>Research</p><a class="cc-nav-link" href="#predictions" data-go="predictions">Prediction candidates</a><a class="cc-nav-link" href="#keywords" data-go="keywords">Title keywords</a><a class="cc-nav-link" href="#blackouts" data-go="blackouts">Blackout references</a><a class="cc-nav-link" href="#contacts" data-go="contacts">Websites & contacts</a></div></nav><a class="cc-rail-top" href="#top">Back to top &uarr;</a></aside>
+    <aside class="cc-rail"><nav class="cc-nav" aria-label="Collection sections"><div class="cc-nav-group"><p>Full archive</p><a class="cc-nav-link" href="#full-archive" data-go="full-archive">December 2026 collection</a><a class="cc-nav-link" href="https://claude.ai/artifact/Rsp1Fk1YhWV4qe4jkwz8zQ" rel="noreferrer">Live dashboard &#8599;</a></div><div class="cc-nav-group"><p>Earlier analysis corpus</p><a class="cc-nav-link" href="#earlier-corpus" data-go="earlier-corpus">Latest-20 and latest-50+</a><a class="cc-nav-link" href="#collection-current" data-go="collection-current">Latest-20 collection</a><a class="cc-nav-link" href="#channel-downloads" data-go="channel-downloads">Channel downloads</a><a class="cc-nav-link" href="#archive-overview" data-go="archive-overview">Historical archive</a></div><div class="cc-nav-group"><p>Archive & sources</p><a class="cc-nav-link" href="#people-states" data-go="people-states">Coverage by state</a><a class="cc-nav-link" href="#sources" data-go="sources">Sources & links</a><a class="cc-nav-link" href="#methods" data-go="methods">Collection methods</a><a class="cc-nav-link" href="#everyone" data-go="everyone">People & groups</a><a class="cc-nav-link" href="#bashar" data-go="bashar">Bashar recordings</a><a class="cc-nav-link" href="#interviews" data-go="interviews">Interviews</a><a class="cc-nav-link" href="#per-person" data-go="per-person">Texts by person</a><a class="cc-nav-link" href="#audio-behind" data-go="audio-behind">Audio & transcripts</a></div><div class="cc-nav-group"><p>Research</p><a class="cc-nav-link" href="#predictions" data-go="predictions">Prediction candidates</a><a class="cc-nav-link" href="#keywords" data-go="keywords">Title keywords</a><a class="cc-nav-link" href="#blackouts" data-go="blackouts">Blackout references</a><a class="cc-nav-link" href="#contacts" data-go="contacts">Websites & contacts</a></div></nav><a class="cc-rail-top" href="#top">Back to top &uarr;</a></aside>
     <main class="cc-main" id="collection-content">
+      <section class="cc-full" id="full-archive" tabindex="-1" aria-labelledby="cc-full-heading">
+        <div class="cc-full-top"><div><p class="cc-eyebrow">Full-archive collection &middot; December 2026</p><h2 id="cc-full-heading">Whole public catalogues: audio and metadata.</h2></div><span class="cc-operation" data-state="running">Downloading at this snapshot</span></div>
+        <p class="cc-full-lede">In December the collection widened from each channel&rsquo;s newest uploads to its whole public catalogue. The aim is the audio and a metadata file for every public video, saved to the owner&rsquo;s Drive; the metadata holds the engagement counts (views, likes, comments and the channel&rsquo;s followers) where the platform shows them. Of the 88,608 videos with audio on Drive, 83,690 have their metadata file and 4,918 older items have audio only. A check of the pairs on 22 December found views and followers for nearly all, likes for about 96% and comments for about 86%; hidden counts stay blank. The counts here are a fixed snapshot of <time datetime="2026-12-22T23:34:20Z">22 December 2026, 23:34 UTC</time>.</p>
+        <a class="cc-live" href="https://claude.ai/artifact/Rsp1Fk1YhWV4qe4jkwz8zQ" rel="noreferrer"><b>Open the live collection dashboard <span aria-hidden="true">&#8599;</span></b><small>Current counts, hourly rates and finish estimates; no titles, channel names or recordings. Its numbers show to readers signed in to claude.ai; this dated snapshot is readable by everyone.</small></a>
+        <div class="cc-current-metrics cc-full-metrics">
+          <div class="cc-primary-metric"><span class="cc-metric-number">88,608</span><span class="cc-metric-label">videos with audio on Drive: 89.5% of the 98,998 in the catalogue</span></div>
+          <div><span class="cc-metric-number">8,662</span><span class="cc-metric-label">still downloadable</span></div>
+          <div><span class="cc-metric-number">24 Dec</span><span class="cc-metric-label">all downloadable audio expected, about 02:10&ndash;05:40 UTC</span></div>
+          <div><span class="cc-metric-number">33,550</span><span class="cc-metric-label">run through speech recognition in the cloud run of 10&ndash;13 December (32,755 with speech)</span></div>
+        </div>
+        <div class="cc-split">
+          <div class="cc-split-bar" role="img" aria-label="The catalogue of 98,998 videos: 83,690 audio and metadata pairs on Drive (84.5%), 4,918 older audio-only items on Drive (5.0%), 8,662 still downloadable (8.7%) and 1,728 not downloadable at this snapshot: private, removed, members-only, held or excluded (1.7%).">
+            <span class="cc-full-seg cc-c-pairs" title="Audio + metadata pairs on Drive: 83,690 (84.5%)"></span><span class="cc-full-seg cc-c-older" title="Older audio-only items on Drive: 4,918 (5.0%)"></span><span class="cc-full-seg cc-c-left" title="Still downloadable: 8,662 (8.7%)"></span><span class="cc-full-seg cc-c-closed" title="Not downloadable now (private, removed, members-only, held or excluded): 1,728 (1.7%)"></span>
+          </div>
+          <ul class="cc-split-list" aria-label="The catalogue of 98,998 videos, by state">
+            <li><span class="cc-swatch cc-c-pairs" aria-hidden="true"></span><b>83,690</b><span>Audio + metadata pairs on Drive</span><small>84.5% of the catalogue</small></li>
+            <li><span class="cc-swatch cc-c-older" aria-hidden="true"></span><b>4,918</b><span>Older audio-only items on Drive</span><small>5.0%</small></li>
+            <li><span class="cc-swatch cc-c-left" aria-hidden="true"></span><b>8,662</b><span>Still downloadable</span><small>8.7%</small></li>
+            <li><span class="cc-swatch cc-c-closed" aria-hidden="true"></span><b>1,728</b><span>Not downloadable now</span><small>1.7% &middot; private, removed, members-only, held or excluded</small></li>
+          </ul>
+        </div>
+        <div class="cc-full-detail">
+          <div><h3>Pace and finish estimate</h3><p>The laptop downloads <b>288</b> recordings an hour averaged over the last 24 hours and <b>333</b> in the last hour. At the pace of the last 3 hours (<b>326</b> an hour) the <b>8,662</b> downloadable recordings are done on <b>24 December at about 02:10 UTC</b>; at the 24-hour pace, at about <b>05:40 UTC</b>. These are projections from measured rates, not guaranteed dates. The <b>10,390</b> videos not yet on Drive include <b>1,728</b> that could not be downloaded at this snapshot (private, removed, members-only, held or excluded); the estimate covers only the downloadable ones.</p></div>
+          <div><h3>Transcription</h3><p><b>33,550</b> recordings went through speech recognition in the cloud run of 10&ndash;13 December; <b>32,755</b> of them hold speech. About <b>50,140</b> audio and metadata pairs on Drive await transcription: an estimate that counts the pairs without a transcript from that run. Transcription of the new audio on rented GPUs was being prepared; none was running at this snapshot.</p></div>
+        </div>
+        <p class="cc-full-note">This section publishes counts, rates, dates and estimates only. Neither it nor the live dashboard carries creator or channel names, titles, video links or per-recording rows. The full archive is descriptive material outside the frozen analysis corpus; that corpus and its published results, below, do not change.</p>
+      </section>
+      <section class="cc-earlier-corpus" id="earlier-corpus" aria-labelledby="cc-earlier-corpus-heading">
+        <p class="cc-eyebrow">Earlier analysis corpus &middot; November 2026</p>
+        <h2 id="cc-earlier-corpus-heading">The latest-20 and latest-50+ collections</h2>
+        <p>Everything below is the earlier, smaller collection behind the analysis: the latest-20 selection that forms the frozen analysis corpus (1,976 recordings from 101 channels; 1,946 archived with verified audio when the owner closed it on 20 November 2026) and the latest-50+ batch (2,681 further recordings, all on Drive on 27 November 2026, descriptive material outside the frozen corpus). Its numbers are kept as published, with their dates. They describe that corpus, not the current state of the collection, which is the full-archive section above.</p>
+      </section>
       <section class="cc-closure" id="cc-closure" aria-labelledby="cc-closure-heading" hidden>
-        <p class="cc-eyebrow">Collection record</p>
+        <p class="cc-eyebrow">Earlier analysis corpus &middot; collection record</p>
         <h2 id="cc-closure-heading">Reading the collection record&hellip;</h2>
         <p id="cc-closure-summary"></p>
         <div class="cc-reopened" id="cc-reopened">
           <h3>New recordings, outside the frozen corpus</h3>
-          <p>Downloads reopened by the owner on 25 and 26 November; descriptive material, outside the frozen corpus. The latest-20 goal stays closed, and the frozen corpus and its analysis do not change. A wave of the same creators tests persistence, not confirmation.</p>
+          <p>Downloads reopened by the owner on 25 and 26 November; descriptive material, outside the frozen corpus. The latest-20 goal stays closed, and the frozen corpus and its analysis do not change. A wave of the same creators tests persistence, not confirmation. These counts date from 26 November to 3 December 2026; the current state of downloading is the full-archive section at the top of this page.</p>
           <ul>
             <li><b>102</b> new uploads since 19 November are archived, and <b>84</b> of them are transcribed in English with the corpus settings (as recorded at 07:45 UTC on 26 November 2026).</li>
             <li>A listing scan of the 101 channels' public Videos tabs at 15:05 UTC on 3 December 2026 found <b>156</b> new videos on <b>57</b> channels since the scan of 25 November (listings only; Shorts and live streams are not counted). The to-be-downloaded list holds <b>158</b> public videos, about <b>62</b> hours; it also holds videos that the scan's rule misses. None of them is downloaded, and the downloads listed here are complete.</li>
             <li>The latest-50+ batch (<b>2,681</b> further recordings within each channel's latest 50) is downloaded: all <b>2,681</b> were on Drive when the download finished, at 04:12 UTC on 27 November 2026, and all <b>2,681</b> still were when counted again, once per recording, at 16:33 UTC that day.</li>
-            <li>The owner stopped the latest-50+ transcription at 14:56 UTC on 26 November 2026, with <b>245</b> recordings transcribed and <b>21</b> skipped (channels not in English), to complete the latest-20+ analysis first; it stays stopped.</li>
+            <li>The owner stopped the latest-50+ transcription at 14:56 UTC on 26 November 2026, with <b>245</b> recordings transcribed and <b>21</b> skipped (channels not in English), to complete the latest-20+ analysis first; it was still stopped when this list was last updated, on 3 December 2026.</li>
             <li>The new-files round, a descriptive persistence check on these new recordings of the seen creators (not a confirmation), was published on 27 November 2026: see the <a href="../findings/#newfiles">findings dashboard</a>.</li>
           </ul>
           <p class="cc-reopened-note">The latest-50+ count is read from the download's record of what reached Drive: each recording is counted once, by its latest status, when it is verified on Drive (whether or not its local copy has been removed yet). The count of 888 given earlier for 07:45 UTC was too high: it added up each run's own count, and a restarted run reports again recordings already on Drive. The transcription counts are those of the transcription's own record when the owner stopped it, as the new-files round's <a href="https://github.com/occult-kranti/bashar-index/blob/main/et-channelers/research/analysis-experiments-2026-11-20/new-files-round-2026-11-26/plan.public.md">public plan</a> prints them; the count of 246 given here on 26 November was one too many (corrected 27 November 2026). The counts of archived and transcribed new uploads were recorded by the project lead at 07:45 UTC on 26 November 2026; the counts of 3 December are those of that day's scan, compared with the archive's own receipts. None of these counts is read from the collection record below. The state of this work is in the <a href="https://github.com/occult-kranti/bashar-index/blob/main/et-channelers/ROADMAP.md">roadmap</a>. No measure in this study can tell whether a non-human source speaks; every measure describes the speech in these recordings and how the creators present it.</p>

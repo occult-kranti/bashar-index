@@ -35,7 +35,7 @@ HEAD = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Collection · Channeling research archive</title>
-<meta name="description" content="The closed latest-20 YouTube collection: verified audio and metadata, the final download failures, the finished transcription run and the historical research archive.">
+<meta name="description" content="The full-archive audio collection of December 2026 (counts, pace and finish estimate as of 22 December, with a link to the live dashboard), then the earlier latest-20 collection: verified audio and metadata, the final download failures, the finished transcription run and the historical research archive.">
 <link rel="stylesheet" href="../../../assets/research-nav.css">
 <script defer src="../../../assets/research-nav.js" data-page="collection"></script>
 <style>
@@ -73,7 +73,7 @@ table { border-collapse: collapse; } th, td { padding: 4px 8px; text-align: left
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 </head>
 <body>
-<a class="cc-skip" href="#collection-current">Skip to collection status</a>
+<a class="cc-skip" href="#full-archive">Skip to the full-archive collection</a>
 <script>
 (function () {
   const BASE = __BASE_JSON__;
@@ -489,7 +489,7 @@ table { border-collapse: collapse; } th, td { padding: 4px 8px; text-align: left
         const stages = [
           ['Latest 20 per channel', number(selection.recordings) + ' recordings', number(d.archived_with_verified_audio) + ' archived · ' + number(d.final_failures) + ' final failures · closed', d.archived_with_verified_audio, selection.recordings],
           ['Speech to text', (whole(t.audio_files) ? number(t.audio_files) : '—') + ' audio files', finished ? number(t.audio_files_transcribed) + ' transcribed · finished ' + utc(t.finished_at_utc, {day:'numeric', month:'short'}) + ', ' + clock(t.finished_at_utc) : 'Not finished', finished ? t.audio_files_transcribed : 0, whole(t.audio_files) ? t.audio_files : 1],
-          ['Extend to 50', 'Downloaded', 'Reopened by the owner on 26 Nov; download finished 27 Nov, 04:12 UTC (2,681 of 2,681 on Drive; recounted once per recording 27 Nov, 16:33 UTC: 2,681 of 2,681); descriptive material, outside the frozen corpus; transcription stopped by the owner at 14:56 UTC on 26 Nov, with 245 recordings transcribed and 21 skipped (channels not in English), to complete the latest-20+ analysis first, and still stopped; counts above', null, null],
+          ['Extend to 50', 'Downloaded', 'Reopened by the owner on 26 Nov; download finished 27 Nov, 04:12 UTC (2,681 of 2,681 on Drive; recounted once per recording 27 Nov, 16:33 UTC: 2,681 of 2,681); descriptive material, outside the frozen corpus; transcription stopped by the owner at 14:56 UTC on 26 Nov, with 245 recordings transcribed and 21 skipped (channels not in English), to complete the latest-20+ analysis first, and still stopped on 3 Dec; counts above', null, null],
         ];
         stages.forEach(([label, total, caption, value, max], i) => {
           const item = document.createElement('li'); item.className = 'cc-stage'; item.dataset.state = value === null ? 'waiting' : 'complete';

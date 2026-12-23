@@ -1,6 +1,8 @@
 (() => {
   'use strict';
-  // The strip reads the published collection record (et-channelers/pipeline/collection_state.py), not a live process.
+  // The full-archive strip is a dated snapshot written in index.html; current counts are on the live collection dashboard.
+  // The earlier-corpus line reads the published latest-20 collection record (et-channelers/pipeline/collection_state.py),
+  // not a live process. Its static text holds the same record's counts for readers whose scripts do not run.
   const text = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value; };
   const whole = value => Number.isInteger(value) && value >= 0;
   const number = value => whole(value) ? value.toLocaleString('en-US') : '—';
@@ -15,15 +17,11 @@
           || ![selection.recordings, selection.creators, downloads.archived_with_verified_audio, downloads.final_failures].every(whole)
           || downloads.archived_with_verified_audio + downloads.final_failures !== selection.recordings) throw new Error('Unexpected record');
       const finished = run.state === 'finished' && whole(run.audio_files_transcribed) && whole(run.audio_files);
-      text('run-state', finished ? 'Latest-20 downloads closed · transcription finished' : 'Latest-20 downloads closed');
-      text('run-date', number(selection.creators) + ' channels · closed by the owner ' + day(downloads.closed_at_utc)
-        + (finished ? ' · transcription finished ' + day(run.finished_at_utc) + ', ' + clock(run.finished_at_utc) : '') + '.');
-      text('archived-count', number(downloads.archived_with_verified_audio));
-      text('archived-label', 'of ' + number(selection.recordings) + ' selected recordings archived with verified audio');
-      text('failure-count', number(downloads.final_failures));
-      text('failure-label', 'final download failures, not retried');
-      text('transcribed-count', finished ? number(run.audio_files_transcribed) : '—');
-      text('transcribed-label', finished ? 'of ' + number(run.audio_files) + ' audio files transcribed'
-        + (Number.isFinite(run.hours_transcribed) ? ', ' + run.hours_transcribed.toFixed(1) + ' hours' : '') : 'audio files transcribed');
-    }).catch(() => text('run-date', 'Collection record unavailable. Open the collection dashboard for its dated tables.'));
+      text('run-date', 'Latest-20 downloads closed by the owner ' + day(downloads.closed_at_utc)
+        + ' · ' + number(downloads.archived_with_verified_audio) + ' of ' + number(selection.recordings) + ' recordings from '
+        + number(selection.creators) + ' channels archived with verified audio · ' + number(downloads.final_failures) + ' final failures, not retried'
+        + (finished ? ' · transcription finished ' + day(run.finished_at_utc) + ', ' + clock(run.finished_at_utc) + ': '
+          + number(run.audio_files_transcribed) + ' of ' + number(run.audio_files) + ' audio files'
+          + (Number.isFinite(run.hours_transcribed) ? ', ' + run.hours_transcribed.toFixed(1) + ' hours' : '') : '') + '.');
+    }).catch(() => text('run-date', 'The latest-20 collection record is unavailable. Open the collection dashboard for its dated tables.'));
 })();
