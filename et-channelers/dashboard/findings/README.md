@@ -44,6 +44,13 @@ language models and no person checked it, so every verdict is model-coded. Each 
 printed form, except where it would lie one to four from a count of hold-out creators of H3 printed here; such a
 count is stated against its minimum. Beyond the counts of the whole run, the hold-out creators enter only the
 registered tests.
+Dated note, 25 December 2026: the owner lifted the project's former 8 December 2026 boundary, under which the
+content of recordings published after that date was not read, for preliminary descriptive work on the whole
+collection. That work pools every channel, including the hold-out creators and the fourth panel's sealed half B,
+so the sentence above held until that date. Half B is no longer sealed, and the pools kept unread for later checks,
+by date or by later transcripts, are no longer unseen; any later check of the registered forecasts (deposit 5a) is
+no longer blind to these transcripts and will say so. No registered test was run in that work; the registered
+verdicts and every count on the page are unchanged.
 The same tab compares the two recognizer models on 36 recordings transcribed by both, and links to the corrected
 first-round results file (corrections of 25 and 26 November 2026; no verdict changes).
 The tab "Exploratory round" shows the exploratory release of 26 November 2026 (exploratory; not a test of H1-H10)

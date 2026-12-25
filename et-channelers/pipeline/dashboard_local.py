@@ -35,7 +35,7 @@ HEAD = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Collection · Channeling research archive</title>
-<meta name="description" content="The full-archive audio collection of December 2026 (counts, pace and finish estimate as of 22 December, with a link to the live dashboard), then the earlier latest-20 collection: verified audio and metadata, the final download failures, the finished transcription run and the historical research archive.">
+<meta name="description" content="The full-archive audio collection of December 2026 (its final counts of 25 December, with a link to the live dashboard), then the earlier latest-20 collection: verified audio and metadata, the final download failures, the finished transcription run and the historical research archive.">
 <link rel="stylesheet" href="../../../assets/research-nav.css">
 <script defer src="../../../assets/research-nav.js" data-page="collection"></script>
 <style>
